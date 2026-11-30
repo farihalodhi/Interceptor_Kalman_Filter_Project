@@ -173,6 +173,29 @@ See `results/control_window_summary.txt`.
 - Very high radar noise lowers hit rate for every method.
 - The simulation is 2D and uses simulated data only.
 
+## Automated Testing
+
+The project uses **Pytest** for automated testing of its components.
+
+### Run Tests
+
+```bash
+pytest
+```
+
+### Generate HTML Test Report
+
+```bash
+pytest --html=report.html --self-contained-html
+```
+
+The HTML report provides a detailed overview of test execution, including passed, failed, and skipped test cases.
+
+The test suite verifies the correctness of the implemented components and their expected behavior.
+
+### Testing Evidence
+
+The generated HTML report and screenshots of successful test execution are included as testing evidence.
 ## Project structure
 
 | File | Purpose |
