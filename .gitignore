@@ -3,4 +3,8 @@ __pycache__/
 .venv/
 .idea/
 .DS_Store
-scores.json
+scores.json__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+test_results.xml
