@@ -1,0 +1,69 @@
+"""The whole 3D world, with no graphics code."""
+import numpy as np
+
+from core import config as c
+from core.entities import Drone3D, Radar3D, Turret3D
+from core.estimators import (KalmanFilter3D, LeastSquaresEstimator,
+                             RawEstimator)
+
+
+def default_turrets(noise):
+    # one shared position, so only the tracking method differs
+    site = (c.SIZE_X * 0.6, 40, 0)
+    return [Turret3D("Raw radar", site, RawEstimator()),
+            Turret3D("Least squares", site, LeastSquaresEstimator(1.0)),
+            Turret3D("Kalman", site, KalmanFilter3D(noise))]
+
+
+def segment_hit(a0, a1, b0, b1, radius):
+    """Did two points moving in straight lines come within radius this step?"""
+    start = a0 - b0
+    move = (a1 - b1) - start
+    length = move @ move
+    s = 0.0 if length == 0 else np.clip(-(start @ move) / length, 0, 1)
+    return np.linalg.norm(start + s * move) <= radius
+
+
+class Simulation:
+    def __init__(self, noise=15, seed=1, pattern="straight",
+                 speed=c.DRONE_SPEED, auto_reset=True, turrets=None):
+        self.drone = Drone3D(pattern, speed)
+        self.radar = Radar3D(noise, seed)
+        self.turrets = default_turrets(noise) if turrets is None else turrets
+        self.auto_reset = auto_reset
+        self.readings = []
+        self.frames = 0
+
+    def reset_round(self):
+        self.drone.reset()
+        self.readings = []
+        self.frames = 0
+        for turret in self.turrets:
+            turret.estimator.reset()
+            turret.aim_point = None
+
+    def update(self, dt=c.DT):
+        old_drone = self.drone.position
+        self.drone.update(dt)
+        reading = self.radar.measure(self.drone)
+        self.readings = (self.readings + [reading])[-30:]
+        self.frames += 1
+        hit = False
+        for turret in self.turrets:
+            turret.estimator.step(reading, dt)
+            turret.timer -= dt
+            if (self.frames >= c.KALMAN_WARMUP_FRAMES
+                    and self.drone.position[0] > 0):
+                turret.aim_point = turret.lead_point()
+                turret.fire_at(turret.aim_point)
+            for p in turret.projectiles:
+                old = p.position
+                p.update(dt)
+                if segment_hit(old, p.position, old_drone, self.drone.position,
+                               c.DRONE_RADIUS + c.PROJECTILE_RADIUS):
+                    p.alive = False
+                    turret.hits += 1
+                    hit = True
+            turret.projectiles = [p for p in turret.projectiles if p.alive]
+        if self.auto_reset and (hit or self.drone.is_out()):
+            self.reset_round()

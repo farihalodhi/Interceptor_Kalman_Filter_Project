@@ -1,3 +1,4 @@
 pygame-ce
 numpy
 matplotlib
+panda3d==1.10.16
