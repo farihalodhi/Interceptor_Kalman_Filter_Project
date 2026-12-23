@@ -1,0 +1,1351 @@
+pattern,noise,seed,turret,hits,shots
+straight,15,1,Raw radar,0,14
+straight,15,1,Least squares,7,14
+straight,15,1,Kalman,10,14
+straight,15,2,Raw radar,0,14
+straight,15,2,Least squares,8,14
+straight,15,2,Kalman,9,14
+straight,15,3,Raw radar,0,14
+straight,15,3,Least squares,6,14
+straight,15,3,Kalman,9,14
+straight,15,4,Raw radar,0,14
+straight,15,4,Least squares,8,14
+straight,15,4,Kalman,9,14
+straight,15,5,Raw radar,0,14
+straight,15,5,Least squares,10,14
+straight,15,5,Kalman,9,14
+straight,15,6,Raw radar,0,14
+straight,15,6,Least squares,9,14
+straight,15,6,Kalman,10,14
+straight,15,7,Raw radar,0,14
+straight,15,7,Least squares,6,14
+straight,15,7,Kalman,9,14
+straight,15,8,Raw radar,0,14
+straight,15,8,Least squares,9,14
+straight,15,8,Kalman,10,14
+straight,15,9,Raw radar,0,14
+straight,15,9,Least squares,10,14
+straight,15,9,Kalman,10,14
+straight,15,10,Raw radar,0,14
+straight,15,10,Least squares,10,14
+straight,15,10,Kalman,10,14
+straight,15,11,Raw radar,0,14
+straight,15,11,Least squares,8,14
+straight,15,11,Kalman,10,14
+straight,15,12,Raw radar,0,14
+straight,15,12,Least squares,9,14
+straight,15,12,Kalman,9,14
+straight,15,13,Raw radar,0,14
+straight,15,13,Least squares,9,14
+straight,15,13,Kalman,10,14
+straight,15,14,Raw radar,0,14
+straight,15,14,Least squares,8,14
+straight,15,14,Kalman,11,14
+straight,15,15,Raw radar,0,14
+straight,15,15,Least squares,11,14
+straight,15,15,Kalman,10,14
+straight,15,16,Raw radar,0,14
+straight,15,16,Least squares,10,14
+straight,15,16,Kalman,11,14
+straight,15,17,Raw radar,0,14
+straight,15,17,Least squares,10,14
+straight,15,17,Kalman,10,14
+straight,15,18,Raw radar,0,14
+straight,15,18,Least squares,9,14
+straight,15,18,Kalman,11,14
+straight,15,19,Raw radar,0,14
+straight,15,19,Least squares,8,14
+straight,15,19,Kalman,10,14
+straight,15,20,Raw radar,0,14
+straight,15,20,Least squares,8,14
+straight,15,20,Kalman,11,14
+straight,15,21,Raw radar,0,14
+straight,15,21,Least squares,10,14
+straight,15,21,Kalman,9,14
+straight,15,22,Raw radar,0,14
+straight,15,22,Least squares,6,14
+straight,15,22,Kalman,9,14
+straight,15,23,Raw radar,0,14
+straight,15,23,Least squares,9,14
+straight,15,23,Kalman,10,14
+straight,15,24,Raw radar,0,14
+straight,15,24,Least squares,8,14
+straight,15,24,Kalman,9,14
+straight,15,25,Raw radar,0,14
+straight,15,25,Least squares,10,14
+straight,15,25,Kalman,10,14
+straight,15,26,Raw radar,0,14
+straight,15,26,Least squares,7,14
+straight,15,26,Kalman,9,14
+straight,15,27,Raw radar,0,14
+straight,15,27,Least squares,8,14
+straight,15,27,Kalman,10,14
+straight,15,28,Raw radar,0,14
+straight,15,28,Least squares,10,14
+straight,15,28,Kalman,10,14
+straight,15,29,Raw radar,0,14
+straight,15,29,Least squares,9,14
+straight,15,29,Kalman,9,14
+straight,15,30,Raw radar,0,14
+straight,15,30,Least squares,10,14
+straight,15,30,Kalman,10,14
+straight,40,1,Raw radar,0,14
+straight,40,1,Least squares,3,14
+straight,40,1,Kalman,6,14
+straight,40,2,Raw radar,0,14
+straight,40,2,Least squares,3,14
+straight,40,2,Kalman,6,14
+straight,40,3,Raw radar,0,14
+straight,40,3,Least squares,3,14
+straight,40,3,Kalman,7,14
+straight,40,4,Raw radar,0,14
+straight,40,4,Least squares,1,14
+straight,40,4,Kalman,8,14
+straight,40,5,Raw radar,0,14
+straight,40,5,Least squares,5,14
+straight,40,5,Kalman,9,14
+straight,40,6,Raw radar,0,14
+straight,40,6,Least squares,1,14
+straight,40,6,Kalman,9,14
+straight,40,7,Raw radar,0,14
+straight,40,7,Least squares,2,14
+straight,40,7,Kalman,5,14
+straight,40,8,Raw radar,0,14
+straight,40,8,Least squares,0,14
+straight,40,8,Kalman,7,14
+straight,40,9,Raw radar,0,14
+straight,40,9,Least squares,4,14
+straight,40,9,Kalman,8,14
+straight,40,10,Raw radar,0,14
+straight,40,10,Least squares,6,14
+straight,40,10,Kalman,8,14
+straight,40,11,Raw radar,0,14
+straight,40,11,Least squares,2,14
+straight,40,11,Kalman,7,14
+straight,40,12,Raw radar,0,14
+straight,40,12,Least squares,3,14
+straight,40,12,Kalman,5,14
+straight,40,13,Raw radar,0,14
+straight,40,13,Least squares,2,14
+straight,40,13,Kalman,7,14
+straight,40,14,Raw radar,0,14
+straight,40,14,Least squares,1,14
+straight,40,14,Kalman,8,14
+straight,40,15,Raw radar,0,14
+straight,40,15,Least squares,2,14
+straight,40,15,Kalman,8,14
+straight,40,16,Raw radar,0,14
+straight,40,16,Least squares,4,14
+straight,40,16,Kalman,8,14
+straight,40,17,Raw radar,1,14
+straight,40,17,Least squares,4,14
+straight,40,17,Kalman,8,14
+straight,40,18,Raw radar,1,14
+straight,40,18,Least squares,4,14
+straight,40,18,Kalman,7,14
+straight,40,19,Raw radar,0,14
+straight,40,19,Least squares,2,14
+straight,40,19,Kalman,7,14
+straight,40,20,Raw radar,0,14
+straight,40,20,Least squares,5,14
+straight,40,20,Kalman,9,14
+straight,40,21,Raw radar,0,14
+straight,40,21,Least squares,5,14
+straight,40,21,Kalman,7,14
+straight,40,22,Raw radar,1,14
+straight,40,22,Least squares,1,14
+straight,40,22,Kalman,6,14
+straight,40,23,Raw radar,0,14
+straight,40,23,Least squares,2,14
+straight,40,23,Kalman,6,14
+straight,40,24,Raw radar,0,14
+straight,40,24,Least squares,1,14
+straight,40,24,Kalman,5,14
+straight,40,25,Raw radar,0,14
+straight,40,25,Least squares,3,14
+straight,40,25,Kalman,7,14
+straight,40,26,Raw radar,0,14
+straight,40,26,Least squares,2,14
+straight,40,26,Kalman,8,14
+straight,40,27,Raw radar,0,14
+straight,40,27,Least squares,2,14
+straight,40,27,Kalman,6,14
+straight,40,28,Raw radar,0,14
+straight,40,28,Least squares,3,14
+straight,40,28,Kalman,9,14
+straight,40,29,Raw radar,0,14
+straight,40,29,Least squares,0,14
+straight,40,29,Kalman,6,14
+straight,40,30,Raw radar,0,14
+straight,40,30,Least squares,4,14
+straight,40,30,Kalman,7,14
+straight,60,1,Raw radar,0,14
+straight,60,1,Least squares,1,14
+straight,60,1,Kalman,5,14
+straight,60,2,Raw radar,0,14
+straight,60,2,Least squares,2,14
+straight,60,2,Kalman,5,14
+straight,60,3,Raw radar,0,14
+straight,60,3,Least squares,1,14
+straight,60,3,Kalman,4,14
+straight,60,4,Raw radar,1,14
+straight,60,4,Least squares,1,14
+straight,60,4,Kalman,7,14
+straight,60,5,Raw radar,0,14
+straight,60,5,Least squares,4,14
+straight,60,5,Kalman,9,14
+straight,60,6,Raw radar,0,14
+straight,60,6,Least squares,1,14
+straight,60,6,Kalman,5,14
+straight,60,7,Raw radar,0,14
+straight,60,7,Least squares,0,14
+straight,60,7,Kalman,4,14
+straight,60,8,Raw radar,1,14
+straight,60,8,Least squares,0,14
+straight,60,8,Kalman,3,14
+straight,60,9,Raw radar,0,14
+straight,60,9,Least squares,0,14
+straight,60,9,Kalman,7,14
+straight,60,10,Raw radar,0,14
+straight,60,10,Least squares,2,14
+straight,60,10,Kalman,8,14
+straight,60,11,Raw radar,0,14
+straight,60,11,Least squares,1,14
+straight,60,11,Kalman,5,14
+straight,60,12,Raw radar,0,14
+straight,60,12,Least squares,1,14
+straight,60,12,Kalman,4,14
+straight,60,13,Raw radar,1,14
+straight,60,13,Least squares,1,14
+straight,60,13,Kalman,5,14
+straight,60,14,Raw radar,0,14
+straight,60,14,Least squares,1,14
+straight,60,14,Kalman,7,14
+straight,60,15,Raw radar,0,14
+straight,60,15,Least squares,1,14
+straight,60,15,Kalman,7,14
+straight,60,16,Raw radar,0,14
+straight,60,16,Least squares,4,14
+straight,60,16,Kalman,6,14
+straight,60,17,Raw radar,1,14
+straight,60,17,Least squares,1,14
+straight,60,17,Kalman,5,14
+straight,60,18,Raw radar,0,14
+straight,60,18,Least squares,4,14
+straight,60,18,Kalman,4,14
+straight,60,19,Raw radar,0,14
+straight,60,19,Least squares,1,14
+straight,60,19,Kalman,6,14
+straight,60,20,Raw radar,0,14
+straight,60,20,Least squares,2,14
+straight,60,20,Kalman,6,14
+straight,60,21,Raw radar,0,14
+straight,60,21,Least squares,2,14
+straight,60,21,Kalman,7,14
+straight,60,22,Raw radar,1,14
+straight,60,22,Least squares,0,14
+straight,60,22,Kalman,5,14
+straight,60,23,Raw radar,0,14
+straight,60,23,Least squares,1,14
+straight,60,23,Kalman,5,14
+straight,60,24,Raw radar,0,14
+straight,60,24,Least squares,0,14
+straight,60,24,Kalman,4,14
+straight,60,25,Raw radar,0,14
+straight,60,25,Least squares,1,14
+straight,60,25,Kalman,6,14
+straight,60,26,Raw radar,0,14
+straight,60,26,Least squares,1,14
+straight,60,26,Kalman,6,14
+straight,60,27,Raw radar,0,14
+straight,60,27,Least squares,1,14
+straight,60,27,Kalman,4,14
+straight,60,28,Raw radar,0,14
+straight,60,28,Least squares,1,14
+straight,60,28,Kalman,8,14
+straight,60,29,Raw radar,0,14
+straight,60,29,Least squares,0,14
+straight,60,29,Kalman,6,14
+straight,60,30,Raw radar,0,14
+straight,60,30,Least squares,2,14
+straight,60,30,Kalman,6,14
+straight,80,1,Raw radar,0,14
+straight,80,1,Least squares,0,14
+straight,80,1,Kalman,5,14
+straight,80,2,Raw radar,0,14
+straight,80,2,Least squares,0,14
+straight,80,2,Kalman,4,14
+straight,80,3,Raw radar,0,14
+straight,80,3,Least squares,1,14
+straight,80,3,Kalman,3,14
+straight,80,4,Raw radar,0,14
+straight,80,4,Least squares,1,14
+straight,80,4,Kalman,6,14
+straight,80,5,Raw radar,0,14
+straight,80,5,Least squares,4,14
+straight,80,5,Kalman,7,14
+straight,80,6,Raw radar,0,14
+straight,80,6,Least squares,1,14
+straight,80,6,Kalman,5,14
+straight,80,7,Raw radar,0,14
+straight,80,7,Least squares,0,14
+straight,80,7,Kalman,3,14
+straight,80,8,Raw radar,1,14
+straight,80,8,Least squares,0,14
+straight,80,8,Kalman,1,14
+straight,80,9,Raw radar,1,14
+straight,80,9,Least squares,0,14
+straight,80,9,Kalman,5,14
+straight,80,10,Raw radar,0,14
+straight,80,10,Least squares,1,14
+straight,80,10,Kalman,7,14
+straight,80,11,Raw radar,1,14
+straight,80,11,Least squares,1,14
+straight,80,11,Kalman,6,14
+straight,80,12,Raw radar,0,14
+straight,80,12,Least squares,0,14
+straight,80,12,Kalman,3,14
+straight,80,13,Raw radar,0,14
+straight,80,13,Least squares,0,14
+straight,80,13,Kalman,4,14
+straight,80,14,Raw radar,0,14
+straight,80,14,Least squares,0,14
+straight,80,14,Kalman,5,14
+straight,80,15,Raw radar,0,14
+straight,80,15,Least squares,1,14
+straight,80,15,Kalman,4,14
+straight,80,16,Raw radar,0,14
+straight,80,16,Least squares,4,14
+straight,80,16,Kalman,5,14
+straight,80,17,Raw radar,0,14
+straight,80,17,Least squares,1,14
+straight,80,17,Kalman,4,14
+straight,80,18,Raw radar,0,14
+straight,80,18,Least squares,2,14
+straight,80,18,Kalman,2,14
+straight,80,19,Raw radar,0,14
+straight,80,19,Least squares,1,14
+straight,80,19,Kalman,4,14
+straight,80,20,Raw radar,0,14
+straight,80,20,Least squares,1,14
+straight,80,20,Kalman,4,14
+straight,80,21,Raw radar,0,14
+straight,80,21,Least squares,2,14
+straight,80,21,Kalman,4,14
+straight,80,22,Raw radar,0,14
+straight,80,22,Least squares,0,14
+straight,80,22,Kalman,3,14
+straight,80,23,Raw radar,0,14
+straight,80,23,Least squares,0,14
+straight,80,23,Kalman,4,14
+straight,80,24,Raw radar,0,14
+straight,80,24,Least squares,0,14
+straight,80,24,Kalman,1,14
+straight,80,25,Raw radar,0,14
+straight,80,25,Least squares,1,14
+straight,80,25,Kalman,3,14
+straight,80,26,Raw radar,0,14
+straight,80,26,Least squares,0,14
+straight,80,26,Kalman,4,14
+straight,80,27,Raw radar,0,14
+straight,80,27,Least squares,0,14
+straight,80,27,Kalman,2,14
+straight,80,28,Raw radar,1,14
+straight,80,28,Least squares,0,14
+straight,80,28,Kalman,5,14
+straight,80,29,Raw radar,0,14
+straight,80,29,Least squares,0,14
+straight,80,29,Kalman,4,14
+straight,80,30,Raw radar,1,14
+straight,80,30,Least squares,2,14
+straight,80,30,Kalman,6,14
+straight,100,1,Raw radar,0,14
+straight,100,1,Least squares,0,14
+straight,100,1,Kalman,4,14
+straight,100,2,Raw radar,0,14
+straight,100,2,Least squares,0,14
+straight,100,2,Kalman,4,14
+straight,100,3,Raw radar,0,14
+straight,100,3,Least squares,1,14
+straight,100,3,Kalman,3,14
+straight,100,4,Raw radar,1,14
+straight,100,4,Least squares,1,14
+straight,100,4,Kalman,6,14
+straight,100,5,Raw radar,0,14
+straight,100,5,Least squares,1,14
+straight,100,5,Kalman,5,14
+straight,100,6,Raw radar,0,14
+straight,100,6,Least squares,1,14
+straight,100,6,Kalman,4,14
+straight,100,7,Raw radar,0,14
+straight,100,7,Least squares,0,14
+straight,100,7,Kalman,2,14
+straight,100,8,Raw radar,0,14
+straight,100,8,Least squares,0,14
+straight,100,8,Kalman,1,14
+straight,100,9,Raw radar,1,14
+straight,100,9,Least squares,0,14
+straight,100,9,Kalman,3,14
+straight,100,10,Raw radar,0,14
+straight,100,10,Least squares,0,14
+straight,100,10,Kalman,7,14
+straight,100,11,Raw radar,1,14
+straight,100,11,Least squares,1,14
+straight,100,11,Kalman,5,14
+straight,100,12,Raw radar,0,14
+straight,100,12,Least squares,0,14
+straight,100,12,Kalman,3,14
+straight,100,13,Raw radar,0,14
+straight,100,13,Least squares,0,14
+straight,100,13,Kalman,3,14
+straight,100,14,Raw radar,1,14
+straight,100,14,Least squares,0,14
+straight,100,14,Kalman,5,14
+straight,100,15,Raw radar,0,14
+straight,100,15,Least squares,1,14
+straight,100,15,Kalman,4,14
+straight,100,16,Raw radar,0,14
+straight,100,16,Least squares,2,14
+straight,100,16,Kalman,3,14
+straight,100,17,Raw radar,0,14
+straight,100,17,Least squares,0,14
+straight,100,17,Kalman,1,14
+straight,100,18,Raw radar,0,14
+straight,100,18,Least squares,2,14
+straight,100,18,Kalman,1,14
+straight,100,19,Raw radar,0,14
+straight,100,19,Least squares,1,14
+straight,100,19,Kalman,4,14
+straight,100,20,Raw radar,0,14
+straight,100,20,Least squares,0,14
+straight,100,20,Kalman,2,14
+straight,100,21,Raw radar,0,14
+straight,100,21,Least squares,1,14
+straight,100,21,Kalman,4,14
+straight,100,22,Raw radar,0,14
+straight,100,22,Least squares,0,14
+straight,100,22,Kalman,3,14
+straight,100,23,Raw radar,0,14
+straight,100,23,Least squares,0,14
+straight,100,23,Kalman,4,14
+straight,100,24,Raw radar,0,14
+straight,100,24,Least squares,0,14
+straight,100,24,Kalman,2,14
+straight,100,25,Raw radar,0,14
+straight,100,25,Least squares,1,14
+straight,100,25,Kalman,3,14
+straight,100,26,Raw radar,0,14
+straight,100,26,Least squares,0,14
+straight,100,26,Kalman,1,14
+straight,100,27,Raw radar,0,14
+straight,100,27,Least squares,0,14
+straight,100,27,Kalman,1,14
+straight,100,28,Raw radar,0,14
+straight,100,28,Least squares,0,14
+straight,100,28,Kalman,4,14
+straight,100,29,Raw radar,0,14
+straight,100,29,Least squares,0,14
+straight,100,29,Kalman,3,14
+straight,100,30,Raw radar,1,14
+straight,100,30,Least squares,2,14
+straight,100,30,Kalman,4,14
+diagonal,15,1,Raw radar,0,14
+diagonal,15,1,Least squares,6,14
+diagonal,15,1,Kalman,10,14
+diagonal,15,2,Raw radar,0,14
+diagonal,15,2,Least squares,8,14
+diagonal,15,2,Kalman,9,14
+diagonal,15,3,Raw radar,0,14
+diagonal,15,3,Least squares,6,14
+diagonal,15,3,Kalman,9,14
+diagonal,15,4,Raw radar,0,14
+diagonal,15,4,Least squares,7,14
+diagonal,15,4,Kalman,10,14
+diagonal,15,5,Raw radar,0,14
+diagonal,15,5,Least squares,10,14
+diagonal,15,5,Kalman,9,14
+diagonal,15,6,Raw radar,0,14
+diagonal,15,6,Least squares,8,14
+diagonal,15,6,Kalman,10,14
+diagonal,15,7,Raw radar,0,14
+diagonal,15,7,Least squares,6,14
+diagonal,15,7,Kalman,9,14
+diagonal,15,8,Raw radar,0,14
+diagonal,15,8,Least squares,8,14
+diagonal,15,8,Kalman,10,14
+diagonal,15,9,Raw radar,0,14
+diagonal,15,9,Least squares,10,14
+diagonal,15,9,Kalman,10,14
+diagonal,15,10,Raw radar,0,14
+diagonal,15,10,Least squares,9,14
+diagonal,15,10,Kalman,10,14
+diagonal,15,11,Raw radar,0,14
+diagonal,15,11,Least squares,9,14
+diagonal,15,11,Kalman,11,14
+diagonal,15,12,Raw radar,0,14
+diagonal,15,12,Least squares,9,14
+diagonal,15,12,Kalman,9,14
+diagonal,15,13,Raw radar,0,14
+diagonal,15,13,Least squares,9,14
+diagonal,15,13,Kalman,10,14
+diagonal,15,14,Raw radar,0,14
+diagonal,15,14,Least squares,7,14
+diagonal,15,14,Kalman,11,14
+diagonal,15,15,Raw radar,0,14
+diagonal,15,15,Least squares,10,14
+diagonal,15,15,Kalman,10,14
+diagonal,15,16,Raw radar,0,14
+diagonal,15,16,Least squares,9,14
+diagonal,15,16,Kalman,11,14
+diagonal,15,17,Raw radar,0,14
+diagonal,15,17,Least squares,9,14
+diagonal,15,17,Kalman,10,14
+diagonal,15,18,Raw radar,0,14
+diagonal,15,18,Least squares,9,14
+diagonal,15,18,Kalman,11,14
+diagonal,15,19,Raw radar,0,14
+diagonal,15,19,Least squares,8,14
+diagonal,15,19,Kalman,9,14
+diagonal,15,20,Raw radar,0,14
+diagonal,15,20,Least squares,8,14
+diagonal,15,20,Kalman,11,14
+diagonal,15,21,Raw radar,0,14
+diagonal,15,21,Least squares,10,14
+diagonal,15,21,Kalman,9,14
+diagonal,15,22,Raw radar,0,14
+diagonal,15,22,Least squares,6,14
+diagonal,15,22,Kalman,9,14
+diagonal,15,23,Raw radar,0,14
+diagonal,15,23,Least squares,8,14
+diagonal,15,23,Kalman,10,14
+diagonal,15,24,Raw radar,0,14
+diagonal,15,24,Least squares,8,14
+diagonal,15,24,Kalman,9,14
+diagonal,15,25,Raw radar,0,14
+diagonal,15,25,Least squares,10,14
+diagonal,15,25,Kalman,10,14
+diagonal,15,26,Raw radar,0,14
+diagonal,15,26,Least squares,7,14
+diagonal,15,26,Kalman,9,14
+diagonal,15,27,Raw radar,0,14
+diagonal,15,27,Least squares,8,14
+diagonal,15,27,Kalman,9,14
+diagonal,15,28,Raw radar,0,14
+diagonal,15,28,Least squares,9,14
+diagonal,15,28,Kalman,10,14
+diagonal,15,29,Raw radar,0,14
+diagonal,15,29,Least squares,8,14
+diagonal,15,29,Kalman,9,14
+diagonal,15,30,Raw radar,0,14
+diagonal,15,30,Least squares,8,14
+diagonal,15,30,Kalman,10,14
+diagonal,40,1,Raw radar,0,14
+diagonal,40,1,Least squares,3,14
+diagonal,40,1,Kalman,6,14
+diagonal,40,2,Raw radar,0,14
+diagonal,40,2,Least squares,3,14
+diagonal,40,2,Kalman,5,14
+diagonal,40,3,Raw radar,0,14
+diagonal,40,3,Least squares,2,14
+diagonal,40,3,Kalman,7,14
+diagonal,40,4,Raw radar,0,14
+diagonal,40,4,Least squares,1,14
+diagonal,40,4,Kalman,8,14
+diagonal,40,5,Raw radar,0,14
+diagonal,40,5,Least squares,5,14
+diagonal,40,5,Kalman,8,14
+diagonal,40,6,Raw radar,0,14
+diagonal,40,6,Least squares,2,14
+diagonal,40,6,Kalman,8,14
+diagonal,40,7,Raw radar,0,14
+diagonal,40,7,Least squares,0,14
+diagonal,40,7,Kalman,4,14
+diagonal,40,8,Raw radar,0,14
+diagonal,40,8,Least squares,0,14
+diagonal,40,8,Kalman,7,14
+diagonal,40,9,Raw radar,0,14
+diagonal,40,9,Least squares,2,14
+diagonal,40,9,Kalman,8,14
+diagonal,40,10,Raw radar,0,14
+diagonal,40,10,Least squares,6,14
+diagonal,40,10,Kalman,8,14
+diagonal,40,11,Raw radar,0,14
+diagonal,40,11,Least squares,2,14
+diagonal,40,11,Kalman,7,14
+diagonal,40,12,Raw radar,0,14
+diagonal,40,12,Least squares,1,14
+diagonal,40,12,Kalman,5,14
+diagonal,40,13,Raw radar,0,14
+diagonal,40,13,Least squares,2,14
+diagonal,40,13,Kalman,7,14
+diagonal,40,14,Raw radar,0,14
+diagonal,40,14,Least squares,1,14
+diagonal,40,14,Kalman,8,14
+diagonal,40,15,Raw radar,0,14
+diagonal,40,15,Least squares,2,14
+diagonal,40,15,Kalman,8,14
+diagonal,40,16,Raw radar,0,14
+diagonal,40,16,Least squares,4,14
+diagonal,40,16,Kalman,7,14
+diagonal,40,17,Raw radar,0,14
+diagonal,40,17,Least squares,4,14
+diagonal,40,17,Kalman,7,14
+diagonal,40,18,Raw radar,0,14
+diagonal,40,18,Least squares,4,14
+diagonal,40,18,Kalman,7,14
+diagonal,40,19,Raw radar,0,14
+diagonal,40,19,Least squares,1,14
+diagonal,40,19,Kalman,7,14
+diagonal,40,20,Raw radar,0,14
+diagonal,40,20,Least squares,4,14
+diagonal,40,20,Kalman,9,14
+diagonal,40,21,Raw radar,0,14
+diagonal,40,21,Least squares,4,14
+diagonal,40,21,Kalman,7,14
+diagonal,40,22,Raw radar,1,14
+diagonal,40,22,Least squares,0,14
+diagonal,40,22,Kalman,6,14
+diagonal,40,23,Raw radar,0,14
+diagonal,40,23,Least squares,2,14
+diagonal,40,23,Kalman,5,14
+diagonal,40,24,Raw radar,0,14
+diagonal,40,24,Least squares,0,14
+diagonal,40,24,Kalman,5,14
+diagonal,40,25,Raw radar,0,14
+diagonal,40,25,Least squares,3,14
+diagonal,40,25,Kalman,6,14
+diagonal,40,26,Raw radar,0,14
+diagonal,40,26,Least squares,2,14
+diagonal,40,26,Kalman,8,14
+diagonal,40,27,Raw radar,0,14
+diagonal,40,27,Least squares,2,14
+diagonal,40,27,Kalman,4,14
+diagonal,40,28,Raw radar,0,14
+diagonal,40,28,Least squares,3,14
+diagonal,40,28,Kalman,9,14
+diagonal,40,29,Raw radar,0,14
+diagonal,40,29,Least squares,0,14
+diagonal,40,29,Kalman,6,14
+diagonal,40,30,Raw radar,0,14
+diagonal,40,30,Least squares,4,14
+diagonal,40,30,Kalman,7,14
+diagonal,60,1,Raw radar,1,14
+diagonal,60,1,Least squares,0,14
+diagonal,60,1,Kalman,5,14
+diagonal,60,2,Raw radar,0,14
+diagonal,60,2,Least squares,1,14
+diagonal,60,2,Kalman,5,14
+diagonal,60,3,Raw radar,0,14
+diagonal,60,3,Least squares,1,14
+diagonal,60,3,Kalman,4,14
+diagonal,60,4,Raw radar,0,14
+diagonal,60,4,Least squares,1,14
+diagonal,60,4,Kalman,6,14
+diagonal,60,5,Raw radar,0,14
+diagonal,60,5,Least squares,4,14
+diagonal,60,5,Kalman,7,14
+diagonal,60,6,Raw radar,0,14
+diagonal,60,6,Least squares,1,14
+diagonal,60,6,Kalman,5,14
+diagonal,60,7,Raw radar,0,14
+diagonal,60,7,Least squares,0,14
+diagonal,60,7,Kalman,3,14
+diagonal,60,8,Raw radar,1,14
+diagonal,60,8,Least squares,0,14
+diagonal,60,8,Kalman,2,14
+diagonal,60,9,Raw radar,0,14
+diagonal,60,9,Least squares,0,14
+diagonal,60,9,Kalman,5,14
+diagonal,60,10,Raw radar,0,14
+diagonal,60,10,Least squares,2,14
+diagonal,60,10,Kalman,8,14
+diagonal,60,11,Raw radar,0,14
+diagonal,60,11,Least squares,1,14
+diagonal,60,11,Kalman,5,14
+diagonal,60,12,Raw radar,0,14
+diagonal,60,12,Least squares,0,14
+diagonal,60,12,Kalman,4,14
+diagonal,60,13,Raw radar,1,14
+diagonal,60,13,Least squares,1,14
+diagonal,60,13,Kalman,4,14
+diagonal,60,14,Raw radar,0,14
+diagonal,60,14,Least squares,0,14
+diagonal,60,14,Kalman,7,14
+diagonal,60,15,Raw radar,0,14
+diagonal,60,15,Least squares,1,14
+diagonal,60,15,Kalman,8,14
+diagonal,60,16,Raw radar,0,14
+diagonal,60,16,Least squares,3,14
+diagonal,60,16,Kalman,6,14
+diagonal,60,17,Raw radar,1,14
+diagonal,60,17,Least squares,1,14
+diagonal,60,17,Kalman,5,14
+diagonal,60,18,Raw radar,1,14
+diagonal,60,18,Least squares,2,14
+diagonal,60,18,Kalman,3,14
+diagonal,60,19,Raw radar,0,14
+diagonal,60,19,Least squares,1,14
+diagonal,60,19,Kalman,6,14
+diagonal,60,20,Raw radar,0,14
+diagonal,60,20,Least squares,2,14
+diagonal,60,20,Kalman,4,14
+diagonal,60,21,Raw radar,0,14
+diagonal,60,21,Least squares,2,14
+diagonal,60,21,Kalman,6,14
+diagonal,60,22,Raw radar,0,14
+diagonal,60,22,Least squares,0,14
+diagonal,60,22,Kalman,5,14
+diagonal,60,23,Raw radar,0,14
+diagonal,60,23,Least squares,0,14
+diagonal,60,23,Kalman,5,14
+diagonal,60,24,Raw radar,0,14
+diagonal,60,24,Least squares,0,14
+diagonal,60,24,Kalman,2,14
+diagonal,60,25,Raw radar,0,14
+diagonal,60,25,Least squares,1,14
+diagonal,60,25,Kalman,6,14
+diagonal,60,26,Raw radar,0,14
+diagonal,60,26,Least squares,0,14
+diagonal,60,26,Kalman,5,14
+diagonal,60,27,Raw radar,0,14
+diagonal,60,27,Least squares,1,14
+diagonal,60,27,Kalman,4,14
+diagonal,60,28,Raw radar,0,14
+diagonal,60,28,Least squares,1,14
+diagonal,60,28,Kalman,6,14
+diagonal,60,29,Raw radar,0,14
+diagonal,60,29,Least squares,0,14
+diagonal,60,29,Kalman,5,14
+diagonal,60,30,Raw radar,0,14
+diagonal,60,30,Least squares,2,14
+diagonal,60,30,Kalman,6,14
+diagonal,80,1,Raw radar,0,14
+diagonal,80,1,Least squares,0,14
+diagonal,80,1,Kalman,5,14
+diagonal,80,2,Raw radar,0,14
+diagonal,80,2,Least squares,0,14
+diagonal,80,2,Kalman,4,14
+diagonal,80,3,Raw radar,0,14
+diagonal,80,3,Least squares,1,14
+diagonal,80,3,Kalman,3,14
+diagonal,80,4,Raw radar,0,14
+diagonal,80,4,Least squares,1,14
+diagonal,80,4,Kalman,6,14
+diagonal,80,5,Raw radar,0,14
+diagonal,80,5,Least squares,3,14
+diagonal,80,5,Kalman,7,14
+diagonal,80,6,Raw radar,0,14
+diagonal,80,6,Least squares,1,14
+diagonal,80,6,Kalman,4,14
+diagonal,80,7,Raw radar,0,14
+diagonal,80,7,Least squares,0,14
+diagonal,80,7,Kalman,3,14
+diagonal,80,8,Raw radar,0,14
+diagonal,80,8,Least squares,0,14
+diagonal,80,8,Kalman,1,14
+diagonal,80,9,Raw radar,0,14
+diagonal,80,9,Least squares,0,14
+diagonal,80,9,Kalman,3,14
+diagonal,80,10,Raw radar,0,14
+diagonal,80,10,Least squares,0,14
+diagonal,80,10,Kalman,7,14
+diagonal,80,11,Raw radar,0,14
+diagonal,80,11,Least squares,1,14
+diagonal,80,11,Kalman,4,14
+diagonal,80,12,Raw radar,0,14
+diagonal,80,12,Least squares,0,14
+diagonal,80,12,Kalman,3,14
+diagonal,80,13,Raw radar,0,14
+diagonal,80,13,Least squares,0,14
+diagonal,80,13,Kalman,3,14
+diagonal,80,14,Raw radar,0,14
+diagonal,80,14,Least squares,0,14
+diagonal,80,14,Kalman,6,14
+diagonal,80,15,Raw radar,0,14
+diagonal,80,15,Least squares,1,14
+diagonal,80,15,Kalman,5,14
+diagonal,80,16,Raw radar,0,14
+diagonal,80,16,Least squares,3,14
+diagonal,80,16,Kalman,5,14
+diagonal,80,17,Raw radar,0,14
+diagonal,80,17,Least squares,0,14
+diagonal,80,17,Kalman,4,14
+diagonal,80,18,Raw radar,0,14
+diagonal,80,18,Least squares,1,14
+diagonal,80,18,Kalman,2,14
+diagonal,80,19,Raw radar,0,14
+diagonal,80,19,Least squares,1,14
+diagonal,80,19,Kalman,4,14
+diagonal,80,20,Raw radar,0,14
+diagonal,80,20,Least squares,0,14
+diagonal,80,20,Kalman,2,14
+diagonal,80,21,Raw radar,0,14
+diagonal,80,21,Least squares,1,14
+diagonal,80,21,Kalman,4,14
+diagonal,80,22,Raw radar,0,14
+diagonal,80,22,Least squares,0,14
+diagonal,80,22,Kalman,4,14
+diagonal,80,23,Raw radar,0,14
+diagonal,80,23,Least squares,0,14
+diagonal,80,23,Kalman,4,14
+diagonal,80,24,Raw radar,0,14
+diagonal,80,24,Least squares,0,14
+diagonal,80,24,Kalman,1,14
+diagonal,80,25,Raw radar,0,14
+diagonal,80,25,Least squares,1,14
+diagonal,80,25,Kalman,3,14
+diagonal,80,26,Raw radar,0,14
+diagonal,80,26,Least squares,0,14
+diagonal,80,26,Kalman,4,14
+diagonal,80,27,Raw radar,0,14
+diagonal,80,27,Least squares,0,14
+diagonal,80,27,Kalman,2,14
+diagonal,80,28,Raw radar,0,14
+diagonal,80,28,Least squares,0,14
+diagonal,80,28,Kalman,4,14
+diagonal,80,29,Raw radar,0,14
+diagonal,80,29,Least squares,0,14
+diagonal,80,29,Kalman,3,14
+diagonal,80,30,Raw radar,0,14
+diagonal,80,30,Least squares,2,14
+diagonal,80,30,Kalman,4,14
+diagonal,100,1,Raw radar,0,14
+diagonal,100,1,Least squares,0,14
+diagonal,100,1,Kalman,3,14
+diagonal,100,2,Raw radar,0,14
+diagonal,100,2,Least squares,0,14
+diagonal,100,2,Kalman,4,14
+diagonal,100,3,Raw radar,0,14
+diagonal,100,3,Least squares,1,14
+diagonal,100,3,Kalman,2,14
+diagonal,100,4,Raw radar,0,14
+diagonal,100,4,Least squares,1,14
+diagonal,100,4,Kalman,5,14
+diagonal,100,5,Raw radar,0,14
+diagonal,100,5,Least squares,1,14
+diagonal,100,5,Kalman,4,14
+diagonal,100,6,Raw radar,0,14
+diagonal,100,6,Least squares,1,14
+diagonal,100,6,Kalman,3,14
+diagonal,100,7,Raw radar,0,14
+diagonal,100,7,Least squares,0,14
+diagonal,100,7,Kalman,1,14
+diagonal,100,8,Raw radar,0,14
+diagonal,100,8,Least squares,0,14
+diagonal,100,8,Kalman,1,14
+diagonal,100,9,Raw radar,0,14
+diagonal,100,9,Least squares,0,14
+diagonal,100,9,Kalman,3,14
+diagonal,100,10,Raw radar,0,14
+diagonal,100,10,Least squares,0,14
+diagonal,100,10,Kalman,5,14
+diagonal,100,11,Raw radar,1,14
+diagonal,100,11,Least squares,0,14
+diagonal,100,11,Kalman,4,14
+diagonal,100,12,Raw radar,0,14
+diagonal,100,12,Least squares,0,14
+diagonal,100,12,Kalman,3,14
+diagonal,100,13,Raw radar,0,14
+diagonal,100,13,Least squares,0,14
+diagonal,100,13,Kalman,2,14
+diagonal,100,14,Raw radar,0,14
+diagonal,100,14,Least squares,0,14
+diagonal,100,14,Kalman,5,14
+diagonal,100,15,Raw radar,0,14
+diagonal,100,15,Least squares,0,14
+diagonal,100,15,Kalman,3,14
+diagonal,100,16,Raw radar,0,14
+diagonal,100,16,Least squares,2,14
+diagonal,100,16,Kalman,2,14
+diagonal,100,17,Raw radar,0,14
+diagonal,100,17,Least squares,0,14
+diagonal,100,17,Kalman,1,14
+diagonal,100,18,Raw radar,0,14
+diagonal,100,18,Least squares,1,14
+diagonal,100,18,Kalman,0,14
+diagonal,100,19,Raw radar,0,14
+diagonal,100,19,Least squares,0,14
+diagonal,100,19,Kalman,4,14
+diagonal,100,20,Raw radar,0,14
+diagonal,100,20,Least squares,0,14
+diagonal,100,20,Kalman,2,14
+diagonal,100,21,Raw radar,0,14
+diagonal,100,21,Least squares,1,14
+diagonal,100,21,Kalman,4,14
+diagonal,100,22,Raw radar,0,14
+diagonal,100,22,Least squares,0,14
+diagonal,100,22,Kalman,4,14
+diagonal,100,23,Raw radar,0,14
+diagonal,100,23,Least squares,0,14
+diagonal,100,23,Kalman,4,14
+diagonal,100,24,Raw radar,0,14
+diagonal,100,24,Least squares,0,14
+diagonal,100,24,Kalman,1,14
+diagonal,100,25,Raw radar,0,14
+diagonal,100,25,Least squares,1,14
+diagonal,100,25,Kalman,3,14
+diagonal,100,26,Raw radar,0,14
+diagonal,100,26,Least squares,0,14
+diagonal,100,26,Kalman,2,14
+diagonal,100,27,Raw radar,0,14
+diagonal,100,27,Least squares,0,14
+diagonal,100,27,Kalman,1,14
+diagonal,100,28,Raw radar,0,14
+diagonal,100,28,Least squares,0,14
+diagonal,100,28,Kalman,3,14
+diagonal,100,29,Raw radar,0,14
+diagonal,100,29,Least squares,0,14
+diagonal,100,29,Kalman,3,14
+diagonal,100,30,Raw radar,1,14
+diagonal,100,30,Least squares,2,14
+diagonal,100,30,Kalman,4,14
+turning,15,1,Raw radar,0,15
+turning,15,1,Least squares,5,15
+turning,15,1,Kalman,8,15
+turning,15,2,Raw radar,0,15
+turning,15,2,Least squares,8,15
+turning,15,2,Kalman,9,15
+turning,15,3,Raw radar,0,15
+turning,15,3,Least squares,5,15
+turning,15,3,Kalman,9,15
+turning,15,4,Raw radar,0,15
+turning,15,4,Least squares,7,15
+turning,15,4,Kalman,8,15
+turning,15,5,Raw radar,0,15
+turning,15,5,Least squares,8,15
+turning,15,5,Kalman,10,15
+turning,15,6,Raw radar,0,15
+turning,15,6,Least squares,8,15
+turning,15,6,Kalman,9,15
+turning,15,7,Raw radar,0,15
+turning,15,7,Least squares,5,15
+turning,15,7,Kalman,8,15
+turning,15,8,Raw radar,0,15
+turning,15,8,Least squares,8,15
+turning,15,8,Kalman,9,15
+turning,15,9,Raw radar,0,15
+turning,15,9,Least squares,10,15
+turning,15,9,Kalman,10,15
+turning,15,10,Raw radar,0,15
+turning,15,10,Least squares,9,15
+turning,15,10,Kalman,9,15
+turning,15,11,Raw radar,0,15
+turning,15,11,Least squares,8,15
+turning,15,11,Kalman,10,15
+turning,15,12,Raw radar,0,15
+turning,15,12,Least squares,7,15
+turning,15,12,Kalman,8,15
+turning,15,13,Raw radar,0,15
+turning,15,13,Least squares,8,15
+turning,15,13,Kalman,9,15
+turning,15,14,Raw radar,0,15
+turning,15,14,Least squares,7,15
+turning,15,14,Kalman,9,15
+turning,15,15,Raw radar,0,15
+turning,15,15,Least squares,10,15
+turning,15,15,Kalman,10,15
+turning,15,16,Raw radar,0,15
+turning,15,16,Least squares,9,15
+turning,15,16,Kalman,11,15
+turning,15,17,Raw radar,0,15
+turning,15,17,Least squares,9,15
+turning,15,17,Kalman,10,15
+turning,15,18,Raw radar,0,15
+turning,15,18,Least squares,8,15
+turning,15,18,Kalman,10,15
+turning,15,19,Raw radar,0,15
+turning,15,19,Least squares,7,15
+turning,15,19,Kalman,9,15
+turning,15,20,Raw radar,0,15
+turning,15,20,Least squares,7,15
+turning,15,20,Kalman,10,15
+turning,15,21,Raw radar,0,15
+turning,15,21,Least squares,10,15
+turning,15,21,Kalman,9,15
+turning,15,22,Raw radar,0,15
+turning,15,22,Least squares,6,15
+turning,15,22,Kalman,8,15
+turning,15,23,Raw radar,0,15
+turning,15,23,Least squares,9,15
+turning,15,23,Kalman,9,15
+turning,15,24,Raw radar,0,15
+turning,15,24,Least squares,8,15
+turning,15,24,Kalman,9,15
+turning,15,25,Raw radar,0,15
+turning,15,25,Least squares,9,15
+turning,15,25,Kalman,10,15
+turning,15,26,Raw radar,0,15
+turning,15,26,Least squares,6,15
+turning,15,26,Kalman,7,15
+turning,15,27,Raw radar,0,15
+turning,15,27,Least squares,6,15
+turning,15,27,Kalman,10,15
+turning,15,28,Raw radar,0,15
+turning,15,28,Least squares,9,15
+turning,15,28,Kalman,10,15
+turning,15,29,Raw radar,0,15
+turning,15,29,Least squares,7,15
+turning,15,29,Kalman,9,15
+turning,15,30,Raw radar,0,15
+turning,15,30,Least squares,9,15
+turning,15,30,Kalman,10,15
+turning,40,1,Raw radar,0,15
+turning,40,1,Least squares,2,15
+turning,40,1,Kalman,4,15
+turning,40,2,Raw radar,0,15
+turning,40,2,Least squares,3,15
+turning,40,2,Kalman,5,15
+turning,40,3,Raw radar,0,15
+turning,40,3,Least squares,2,15
+turning,40,3,Kalman,4,15
+turning,40,4,Raw radar,0,15
+turning,40,4,Least squares,1,15
+turning,40,4,Kalman,7,15
+turning,40,5,Raw radar,0,15
+turning,40,5,Least squares,4,15
+turning,40,5,Kalman,6,15
+turning,40,6,Raw radar,0,15
+turning,40,6,Least squares,2,15
+turning,40,6,Kalman,6,15
+turning,40,7,Raw radar,0,15
+turning,40,7,Least squares,0,15
+turning,40,7,Kalman,4,15
+turning,40,8,Raw radar,1,15
+turning,40,8,Least squares,0,15
+turning,40,8,Kalman,4,15
+turning,40,9,Raw radar,0,15
+turning,40,9,Least squares,4,15
+turning,40,9,Kalman,6,15
+turning,40,10,Raw radar,0,15
+turning,40,10,Least squares,4,15
+turning,40,10,Kalman,7,15
+turning,40,11,Raw radar,0,15
+turning,40,11,Least squares,3,15
+turning,40,11,Kalman,5,15
+turning,40,12,Raw radar,0,15
+turning,40,12,Least squares,2,15
+turning,40,12,Kalman,3,15
+turning,40,13,Raw radar,1,15
+turning,40,13,Least squares,1,15
+turning,40,13,Kalman,4,15
+turning,40,14,Raw radar,0,15
+turning,40,14,Least squares,1,15
+turning,40,14,Kalman,5,15
+turning,40,15,Raw radar,0,15
+turning,40,15,Least squares,2,15
+turning,40,15,Kalman,8,15
+turning,40,16,Raw radar,0,15
+turning,40,16,Least squares,4,15
+turning,40,16,Kalman,8,15
+turning,40,17,Raw radar,0,15
+turning,40,17,Least squares,5,15
+turning,40,17,Kalman,5,15
+turning,40,18,Raw radar,1,15
+turning,40,18,Least squares,3,15
+turning,40,18,Kalman,5,15
+turning,40,19,Raw radar,0,15
+turning,40,19,Least squares,2,15
+turning,40,19,Kalman,6,15
+turning,40,20,Raw radar,0,15
+turning,40,20,Least squares,4,15
+turning,40,20,Kalman,10,15
+turning,40,21,Raw radar,0,15
+turning,40,21,Least squares,3,15
+turning,40,21,Kalman,6,15
+turning,40,22,Raw radar,1,15
+turning,40,22,Least squares,1,15
+turning,40,22,Kalman,4,15
+turning,40,23,Raw radar,0,15
+turning,40,23,Least squares,1,15
+turning,40,23,Kalman,4,15
+turning,40,24,Raw radar,0,15
+turning,40,24,Least squares,0,15
+turning,40,24,Kalman,6,15
+turning,40,25,Raw radar,0,15
+turning,40,25,Least squares,3,15
+turning,40,25,Kalman,4,15
+turning,40,26,Raw radar,0,15
+turning,40,26,Least squares,2,15
+turning,40,26,Kalman,5,15
+turning,40,27,Raw radar,0,15
+turning,40,27,Least squares,3,15
+turning,40,27,Kalman,4,15
+turning,40,28,Raw radar,0,15
+turning,40,28,Least squares,3,15
+turning,40,28,Kalman,9,15
+turning,40,29,Raw radar,0,15
+turning,40,29,Least squares,0,15
+turning,40,29,Kalman,4,15
+turning,40,30,Raw radar,0,15
+turning,40,30,Least squares,3,15
+turning,40,30,Kalman,5,15
+turning,60,1,Raw radar,0,15
+turning,60,1,Least squares,1,15
+turning,60,1,Kalman,2,15
+turning,60,2,Raw radar,0,15
+turning,60,2,Least squares,0,15
+turning,60,2,Kalman,4,15
+turning,60,3,Raw radar,0,15
+turning,60,3,Least squares,1,15
+turning,60,3,Kalman,3,15
+turning,60,4,Raw radar,1,15
+turning,60,4,Least squares,1,15
+turning,60,4,Kalman,5,15
+turning,60,5,Raw radar,0,15
+turning,60,5,Least squares,3,15
+turning,60,5,Kalman,5,15
+turning,60,6,Raw radar,0,15
+turning,60,6,Least squares,1,15
+turning,60,6,Kalman,3,15
+turning,60,7,Raw radar,0,15
+turning,60,7,Least squares,0,15
+turning,60,7,Kalman,2,15
+turning,60,8,Raw radar,1,15
+turning,60,8,Least squares,0,15
+turning,60,8,Kalman,0,15
+turning,60,9,Raw radar,0,15
+turning,60,9,Least squares,0,15
+turning,60,9,Kalman,0,15
+turning,60,10,Raw radar,0,15
+turning,60,10,Least squares,2,15
+turning,60,10,Kalman,7,15
+turning,60,11,Raw radar,0,15
+turning,60,11,Least squares,1,15
+turning,60,11,Kalman,3,15
+turning,60,12,Raw radar,0,15
+turning,60,12,Least squares,0,15
+turning,60,12,Kalman,2,15
+turning,60,13,Raw radar,1,15
+turning,60,13,Least squares,0,15
+turning,60,13,Kalman,2,15
+turning,60,14,Raw radar,0,15
+turning,60,14,Least squares,0,15
+turning,60,14,Kalman,4,15
+turning,60,15,Raw radar,0,15
+turning,60,15,Least squares,1,15
+turning,60,15,Kalman,8,15
+turning,60,16,Raw radar,0,15
+turning,60,16,Least squares,4,15
+turning,60,16,Kalman,5,15
+turning,60,17,Raw radar,1,15
+turning,60,17,Least squares,2,15
+turning,60,17,Kalman,3,15
+turning,60,18,Raw radar,0,15
+turning,60,18,Least squares,2,15
+turning,60,18,Kalman,3,15
+turning,60,19,Raw radar,0,15
+turning,60,19,Least squares,1,15
+turning,60,19,Kalman,4,15
+turning,60,20,Raw radar,0,15
+turning,60,20,Least squares,3,15
+turning,60,20,Kalman,6,15
+turning,60,21,Raw radar,0,15
+turning,60,21,Least squares,2,15
+turning,60,21,Kalman,5,15
+turning,60,22,Raw radar,0,15
+turning,60,22,Least squares,0,15
+turning,60,22,Kalman,4,15
+turning,60,23,Raw radar,0,15
+turning,60,23,Least squares,0,15
+turning,60,23,Kalman,3,15
+turning,60,24,Raw radar,0,15
+turning,60,24,Least squares,0,15
+turning,60,24,Kalman,5,15
+turning,60,25,Raw radar,0,15
+turning,60,25,Least squares,2,15
+turning,60,25,Kalman,4,15
+turning,60,26,Raw radar,0,15
+turning,60,26,Least squares,0,15
+turning,60,26,Kalman,4,15
+turning,60,27,Raw radar,0,15
+turning,60,27,Least squares,1,15
+turning,60,27,Kalman,2,15
+turning,60,28,Raw radar,1,15
+turning,60,28,Least squares,1,15
+turning,60,28,Kalman,7,15
+turning,60,29,Raw radar,0,15
+turning,60,29,Least squares,0,15
+turning,60,29,Kalman,3,15
+turning,60,30,Raw radar,0,15
+turning,60,30,Least squares,2,15
+turning,60,30,Kalman,2,15
+turning,80,1,Raw radar,0,15
+turning,80,1,Least squares,0,15
+turning,80,1,Kalman,2,15
+turning,80,2,Raw radar,0,15
+turning,80,2,Least squares,0,15
+turning,80,2,Kalman,3,15
+turning,80,3,Raw radar,0,15
+turning,80,3,Least squares,1,15
+turning,80,3,Kalman,1,15
+turning,80,4,Raw radar,1,15
+turning,80,4,Least squares,1,15
+turning,80,4,Kalman,2,15
+turning,80,5,Raw radar,0,15
+turning,80,5,Least squares,2,15
+turning,80,5,Kalman,4,15
+turning,80,6,Raw radar,0,15
+turning,80,6,Least squares,1,15
+turning,80,6,Kalman,2,15
+turning,80,7,Raw radar,0,15
+turning,80,7,Least squares,0,15
+turning,80,7,Kalman,2,15
+turning,80,8,Raw radar,0,15
+turning,80,8,Least squares,0,15
+turning,80,8,Kalman,0,15
+turning,80,9,Raw radar,1,15
+turning,80,9,Least squares,0,15
+turning,80,9,Kalman,0,15
+turning,80,10,Raw radar,0,15
+turning,80,10,Least squares,0,15
+turning,80,10,Kalman,6,15
+turning,80,11,Raw radar,0,15
+turning,80,11,Least squares,1,15
+turning,80,11,Kalman,3,15
+turning,80,12,Raw radar,0,15
+turning,80,12,Least squares,0,15
+turning,80,12,Kalman,0,15
+turning,80,13,Raw radar,0,15
+turning,80,13,Least squares,0,15
+turning,80,13,Kalman,2,15
+turning,80,14,Raw radar,1,15
+turning,80,14,Least squares,0,15
+turning,80,14,Kalman,2,15
+turning,80,15,Raw radar,0,15
+turning,80,15,Least squares,1,15
+turning,80,15,Kalman,2,15
+turning,80,16,Raw radar,0,15
+turning,80,16,Least squares,2,15
+turning,80,16,Kalman,2,15
+turning,80,17,Raw radar,1,15
+turning,80,17,Least squares,0,15
+turning,80,17,Kalman,1,15
+turning,80,18,Raw radar,0,15
+turning,80,18,Least squares,1,15
+turning,80,18,Kalman,2,15
+turning,80,19,Raw radar,0,15
+turning,80,19,Least squares,1,15
+turning,80,19,Kalman,2,15
+turning,80,20,Raw radar,0,15
+turning,80,20,Least squares,1,15
+turning,80,20,Kalman,6,15
+turning,80,21,Raw radar,0,15
+turning,80,21,Least squares,2,15
+turning,80,21,Kalman,4,15
+turning,80,22,Raw radar,0,15
+turning,80,22,Least squares,0,15
+turning,80,22,Kalman,2,15
+turning,80,23,Raw radar,0,15
+turning,80,23,Least squares,0,15
+turning,80,23,Kalman,2,15
+turning,80,24,Raw radar,0,15
+turning,80,24,Least squares,0,15
+turning,80,24,Kalman,2,15
+turning,80,25,Raw radar,0,15
+turning,80,25,Least squares,1,15
+turning,80,25,Kalman,3,15
+turning,80,26,Raw radar,0,15
+turning,80,26,Least squares,0,15
+turning,80,26,Kalman,1,15
+turning,80,27,Raw radar,0,15
+turning,80,27,Least squares,0,15
+turning,80,27,Kalman,3,15
+turning,80,28,Raw radar,1,15
+turning,80,28,Least squares,0,15
+turning,80,28,Kalman,6,15
+turning,80,29,Raw radar,0,15
+turning,80,29,Least squares,0,15
+turning,80,29,Kalman,4,15
+turning,80,30,Raw radar,0,15
+turning,80,30,Least squares,2,15
+turning,80,30,Kalman,1,15
+turning,100,1,Raw radar,0,15
+turning,100,1,Least squares,0,15
+turning,100,1,Kalman,2,15
+turning,100,2,Raw radar,0,15
+turning,100,2,Least squares,0,15
+turning,100,2,Kalman,1,15
+turning,100,3,Raw radar,0,15
+turning,100,3,Least squares,1,15
+turning,100,3,Kalman,1,15
+turning,100,4,Raw radar,1,15
+turning,100,4,Least squares,0,15
+turning,100,4,Kalman,2,15
+turning,100,5,Raw radar,0,15
+turning,100,5,Least squares,2,15
+turning,100,5,Kalman,4,15
+turning,100,6,Raw radar,0,15
+turning,100,6,Least squares,1,15
+turning,100,6,Kalman,2,15
+turning,100,7,Raw radar,0,15
+turning,100,7,Least squares,0,15
+turning,100,7,Kalman,2,15
+turning,100,8,Raw radar,1,15
+turning,100,8,Least squares,0,15
+turning,100,8,Kalman,0,15
+turning,100,9,Raw radar,1,15
+turning,100,9,Least squares,0,15
+turning,100,9,Kalman,0,15
+turning,100,10,Raw radar,0,15
+turning,100,10,Least squares,0,15
+turning,100,10,Kalman,5,15
+turning,100,11,Raw radar,1,15
+turning,100,11,Least squares,1,15
+turning,100,11,Kalman,1,15
+turning,100,12,Raw radar,0,15
+turning,100,12,Least squares,0,15
+turning,100,12,Kalman,0,15
+turning,100,13,Raw radar,0,15
+turning,100,13,Least squares,0,15
+turning,100,13,Kalman,0,15
+turning,100,14,Raw radar,0,15
+turning,100,14,Least squares,0,15
+turning,100,14,Kalman,2,15
+turning,100,15,Raw radar,0,15
+turning,100,15,Least squares,1,15
+turning,100,15,Kalman,2,15
+turning,100,16,Raw radar,0,15
+turning,100,16,Least squares,1,15
+turning,100,16,Kalman,2,15
+turning,100,17,Raw radar,0,15
+turning,100,17,Least squares,0,15
+turning,100,17,Kalman,1,15
+turning,100,18,Raw radar,0,15
+turning,100,18,Least squares,1,15
+turning,100,18,Kalman,2,15
+turning,100,19,Raw radar,0,15
+turning,100,19,Least squares,1,15
+turning,100,19,Kalman,2,15
+turning,100,20,Raw radar,0,15
+turning,100,20,Least squares,0,15
+turning,100,20,Kalman,6,15
+turning,100,21,Raw radar,0,15
+turning,100,21,Least squares,2,15
+turning,100,21,Kalman,2,15
+turning,100,22,Raw radar,0,15
+turning,100,22,Least squares,0,15
+turning,100,22,Kalman,1,15
+turning,100,23,Raw radar,0,15
+turning,100,23,Least squares,0,15
+turning,100,23,Kalman,2,15
+turning,100,24,Raw radar,0,15
+turning,100,24,Least squares,0,15
+turning,100,24,Kalman,2,15
+turning,100,25,Raw radar,0,15
+turning,100,25,Least squares,1,15
+turning,100,25,Kalman,3,15
+turning,100,26,Raw radar,0,15
+turning,100,26,Least squares,0,15
+turning,100,26,Kalman,0,15
+turning,100,27,Raw radar,0,15
+turning,100,27,Least squares,0,15
+turning,100,27,Kalman,2,15
+turning,100,28,Raw radar,1,15
+turning,100,28,Least squares,0,15
+turning,100,28,Kalman,5,15
+turning,100,29,Raw radar,0,15
+turning,100,29,Least squares,0,15
+turning,100,29,Kalman,4,15
+turning,100,30,Raw radar,1,15
+turning,100,30,Least squares,2,15
+turning,100,30,Kalman,1,15
