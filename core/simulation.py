@@ -2,6 +2,7 @@
 import numpy as np
 
 from core import config as c
+from core.city import SITE
 from core.entities import Drone3D, Radar3D, Turret3D
 from core.estimators import (KalmanFilter3D, LeastSquaresEstimator,
                              RawEstimator)
@@ -9,7 +10,7 @@ from core.estimators import (KalmanFilter3D, LeastSquaresEstimator,
 
 def default_turrets(noise):
     # one shared position, so only the tracking method differs
-    site = (c.SIZE_X * 0.6, 40, 0)
+    site = SITE
     return [Turret3D("Raw radar", site, RawEstimator()),
             Turret3D("Least squares", site, LeastSquaresEstimator(1.0)),
             Turret3D("Kalman", site, KalmanFilter3D(noise))]
