@@ -1,0 +1,4 @@
+method,steps,cost,nodes_expanded
+bfs,60,6402,1587
+ucs,89,1641,724
+astar,89,1641,474
