@@ -7,7 +7,8 @@ from direct.showbase.ShowBase import ShowBase
 from panda3d.core import TextNode
 
 import scene3d
-from core import config as c
+from core import config as c, mission
+from core.csp import MAST
 from core.entities import PATTERNS
 from core.simulation import Simulation
 
@@ -21,6 +22,9 @@ class View(ShowBase):
         self.disableMouse()
         self.sim = Simulation(pattern="straight")
         self.pattern = 0
+        self.route = -1
+        _, placement, _, routes = mission.plan()
+        self.placement, self.routes = placement, routes
         self.accumulator = 0.0
         self.angle, self.paused = 0.0, False
         scene3d.build_world(self)
@@ -41,6 +45,12 @@ class View(ShowBase):
                                 align=TextNode.ALeft, mayChange=True)
         self.accept("space", self.toggle_pause)
         self.accept("t", self.next_pattern)
+        self.accept("r", self.next_route)
+        colours = {"bfs": (1, .9, .2), "ucs": (.2, 1, .9), "astar": (1, .3, .9)}
+        for i, m in enumerate(mission.METHODS):
+            line = [tuple(mission.point(n) + (0, 0, i * 3)) for n in routes[m][0]]
+            scene3d.polyline(self.render, line, colours[m])
+        scene3d.make_defences(self, placement, MAST)
         self.accept("c", self.toggle_chase)
         self.accept("b", self.toggle_glow)
         self.accept("f12", self.screenshot, ["shot3d"])
@@ -65,10 +75,19 @@ class View(ShowBase):
     def toggle_chase(self):
         self.chase = not self.chase
 
+    def next_route(self):
+        self.route = (self.route + 1) % len(mission.METHODS)
+        self.use(mission.routed_simulation(mission.METHODS[self.route]))
+
+    def use(self, sim):
+        self.sim, self.trail = sim, []
+        for i, t in enumerate(sim.turrets):
+            self.barrels[t.name].setPos(*(t.position + (i * 9 - 9, 0, 24
+                                        if t.position[2] == 0 else 10)))
+
     def next_pattern(self):
         self.pattern = (self.pattern + 1) % len(PATTERNS)
-        self.sim = Simulation(pattern=PATTERNS[self.pattern])
-        self.trail = []
+        self.use(Simulation(pattern=PATTERNS[self.pattern]))
 
     def tick(self, task):
         dt = self.clock.getDt()
@@ -140,7 +159,7 @@ class View(ShowBase):
         score = "\n".join(f"{t.name}: {t.hits}/{t.shots} ({t.hit_rate():.0f}%)"
                           for t in sim.turrets)
         self.hud.setText(f"Path: {sim.drone.pattern}\n{score}\n"
-                         "Arrows orbit | T path | C camera | B glow | Space pause | F12 screenshot")
+                         "Arrows orbit | T path | R route | C camera | B glow | Space pause | F12 screenshot")
 
 
 if __name__ == "__main__":

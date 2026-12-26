@@ -3,6 +3,7 @@ import numpy as np
 
 from core import config as c
 from core.city import SITE
+from core.search import line_of_sight
 from core.entities import Drone3D, Radar3D, Turret3D
 from core.estimators import (KalmanFilter3D, LeastSquaresEstimator,
                              RawEstimator)
@@ -32,6 +33,7 @@ class Simulation:
         self.radar = Radar3D(noise, seed)
         self.turrets = default_turrets(noise) if turrets is None else turrets
         self.auto_reset = auto_reset
+        self.buildings = []          # set these to make buildings block shots
         self.readings = []
         self.frames = 0
 
@@ -56,7 +58,9 @@ class Simulation:
             if (self.frames >= c.KALMAN_WARMUP_FRAMES
                     and self.drone.position[0] > 0):
                 turret.aim_point = turret.lead_point()
-                turret.fire_at(turret.aim_point)
+                if not self.buildings or line_of_sight(
+                        turret.position, turret.aim_point, self.buildings):
+                    turret.fire_at(turret.aim_point)
             for p in turret.projectiles:
                 old = p.position
                 p.update(dt)

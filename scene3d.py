@@ -134,3 +134,14 @@ def polyline(parent, points, colour):
     node = parent.attachNewNode(lines.create())
     node.setLightOff(1)
     return node
+
+
+def make_defences(base, placement, mast):
+    """Turret masts and the radar at the sites the CSP chose."""
+    root = base.render.attachNewNode("defences")
+    for name, (x, y) in placement.items():
+        colour = (.2, 1, .6) if name == "Radar" else (1, .75, .2)
+        box(base.loader, root, (6, 6, mast), (x, y, mast / 2), (.4, .45, .6))
+        size = (34, 34, 4) if name == "Radar" else (16, 16, 12)
+        box(base.loader, root, size, (x, y, mast), colour, glow=True)
+    return root
