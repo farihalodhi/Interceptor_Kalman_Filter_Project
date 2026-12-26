@@ -1,0 +1,323 @@
+diff --git a/core/config.py b/core/config.py
+index 8997003..4714ad4 100644
+--- a/core/config.py
++++ b/core/config.py
+@@ -8,3 +8,8 @@ DT = 1.0 / 60
+ TEST_SEEDS = range(1, 31)        # final results only
+ TUNE_SEEDS = range(101, 131)     # choosing parameters and windows
+ TRAIN_SEEDS = range(1000, 6000)  # training ML models
++
++# tracker settings, chosen on TUNE_SEEDS (see tune_trackers.py)
++LS_WINDOW = 3.0
++KALMAN_ACCEL = 40
++IMM_PARAMS = {"cruise": 5, "manoeuvre": 100, "stay": 0.998}
+diff --git a/core/estimators.py b/core/estimators.py
+index dc2326d..a702899 100644
+--- a/core/estimators.py
++++ b/core/estimators.py
+@@ -30,19 +30,23 @@ class LeastSquaresEstimator:
+     def reset(self):
+         self.time = 0.0
+         self.data = deque()
++        self.fit = None
+ 
+     def step(self, z, dt):
+         self.time += dt
+         self.data.append((self.time, np.array(z, dtype=float)))
+         while self.data[0][0] < self.time - self.window:
+             self.data.popleft()
++        self.fit = None       # refit once per step, however often it is asked
+ 
+     def predict_ahead(self, t):
+         if len(self.data) < 2:
+             return self.data[-1][1].copy()
+-        times = np.array([d[0] for d in self.data]) - self.time
+-        points = np.array([d[1] for d in self.data])
+-        slope, now = np.polyfit(times, points, 1)
++        if self.fit is None:
++            times = np.array([d[0] for d in self.data]) - self.time
++            points = np.array([d[1] for d in self.data])
++            self.fit = np.polyfit(times, points, 1)
++        slope, now = self.fit
+         return now + slope * t
+ 
+ 
+diff --git a/core/imm.py b/core/imm.py
+new file mode 100644
+index 0000000..dff5230
+--- /dev/null
++++ b/core/imm.py
+@@ -0,0 +1,81 @@
++"""Interacting Multiple Model filter: an HMM over motion modes + Kalman filters.
++
++Hidden mode (HMM state): 'cruise' (small acceleration) or 'manoeuvre' (large).
++Each mode has its own constant-velocity Kalman filter. Every step the filters
++are mixed using the HMM transition matrix, run, and re-weighted by how well
++each one predicted the new radar reading.
++"""
++import numpy as np
++
++from core.estimators import KalmanFilter3D
++
++MODES = ("cruise", "manoeuvre")
++
++
++class IMMEstimator:
++    def __init__(self, noise=15, cruise=5, manoeuvre=200, stay=0.99):
++        # stay = chance of keeping the same mode from one 1/60 s step to the next
++        self.filters = [KalmanFilter3D(noise, cruise),
++                        KalmanFilter3D(noise, manoeuvre)]
++        self.transition = np.array([[stay, 1 - stay],
++                                    [1 - stay, stay]])
++        self.reset()
++
++    def set_noise(self, noise):
++        for f in self.filters:
++            f.set_noise(noise)
++
++    def reset(self):
++        for f in self.filters:
++            f.reset()
++        self.mu = np.full(len(MODES), 1 / len(MODES))   # mode probabilities
++        self.x = np.zeros(6)
++        self.initialized = False
++
++    def step(self, z, dt):
++        z = np.asarray(z, dtype=float)
++        if not self.initialized:
++            for f in self.filters:
++                f.update(z)
++            self.x = self.filters[0].x.copy()
++            self.initialized = True
++            return
++
++        # 1. HMM prediction, then mix the filters' previous estimates
++        prior = self.transition.T @ self.mu
++        mix = self.transition * self.mu[:, None] / prior    # [from, to]
++        states = np.array([f.x for f in self.filters])
++        covs = np.array([f.P for f in self.filters])
++        for j, f in enumerate(self.filters):
++            x = mix[:, j] @ states
++            d = states - x
++            f.x = x
++            f.P = np.einsum("i,ijk->jk", mix[:, j],
++                            covs + d[:, :, None] * d[:, None, :])
++
++        # 2. each filter predicts, is scored against z, then updates
++        log_likelihood = np.empty(len(MODES))
++        for j, f in enumerate(self.filters):
++            f.predict(dt)
++            y = z - f.H @ f.x
++            S = f.H @ f.P @ f.H.T + f.R
++            log_likelihood[j] = -0.5 * (y @ np.linalg.solve(S, y)
++                                        + np.linalg.slogdet(S)[1])
++            f.update(z)
++
++        # 3. HMM update of the mode probabilities (scaled to avoid underflow)
++        self.mu = prior * np.exp(log_likelihood - log_likelihood.max())
++        self.mu /= self.mu.sum()
++        self.x = self.mu @ np.array([f.x for f in self.filters])
++
++    def position(self):
++        return self.x[:3].copy()
++
++    def velocity(self):
++        return self.x[3:].copy()
++
++    def mode_probabilities(self):
++        return dict(zip(MODES, self.mu.tolist()))
++
++    def predict_ahead(self, t):
++        return self.x[:3] + self.x[3:] * t
+diff --git a/core/mission.py b/core/mission.py
+index 0f42343..ff6517d 100644
+--- a/core/mission.py
++++ b/core/mission.py
+@@ -5,11 +5,9 @@ import numpy as np
+ 
+ from core import city, config as c
+ from core.csp import PlacementCSP, position
+-from core.entities import Drone3D, Turret3D
+-from core.estimators import (KalmanFilter3D, LeastSquaresEstimator,
+-                             RawEstimator)
++from core.entities import Drone3D
+ from core.search import Grid, point, search
+-from core.simulation import Simulation
++from core.simulation import Simulation, default_turrets
+ 
+ START, GOAL = (0, 20), (60, 20)
+ METHODS = ("bfs", "ucs", "astar")
+@@ -55,12 +53,10 @@ class RoutedDrone(Drone3D):
+ 
+ 
+ def routed_simulation(method, noise=15, seed=1, auto_reset=True):
+-    """The three trackers share the CSP's first turret site."""
++    """The trackers share the CSP's first turret site."""
+     buildings, placement, _, routes = plan()
+     site = position(placement["T1"])
+-    turrets = [Turret3D("Raw radar", site, RawEstimator()),
+-               Turret3D("Least squares", site, LeastSquaresEstimator(1.0)),
+-               Turret3D("Kalman", site, KalmanFilter3D(noise))]
++    turrets = default_turrets(noise, site)
+     sim = Simulation(noise, seed, auto_reset=auto_reset, turrets=turrets)
+     sim.drone = RoutedDrone(routes[method][0], method)
+     sim.buildings = buildings
+diff --git a/core/simulation.py b/core/simulation.py
+index 17e82fb..f2eae6b 100644
+--- a/core/simulation.py
++++ b/core/simulation.py
+@@ -7,14 +7,15 @@ from core.search import line_of_sight
+ from core.entities import Drone3D, Radar3D, Turret3D
+ from core.estimators import (KalmanFilter3D, LeastSquaresEstimator,
+                              RawEstimator)
++from core.imm import IMMEstimator
+ 
+ 
+-def default_turrets(noise):
++def default_turrets(noise, site=SITE):
+     # one shared position, so only the tracking method differs
+-    site = SITE
+     return [Turret3D("Raw radar", site, RawEstimator()),
+-            Turret3D("Least squares", site, LeastSquaresEstimator(1.0)),
+-            Turret3D("Kalman", site, KalmanFilter3D(noise))]
++            Turret3D("Least squares", site, LeastSquaresEstimator(c.LS_WINDOW)),
++            Turret3D("Kalman", site, KalmanFilter3D(noise, c.KALMAN_ACCEL)),
++            Turret3D("IMM", site, IMMEstimator(noise, **c.IMM_PARAMS))]
+ 
+ 
+ def segment_hit(a0, a1, b0, b1, radius):
+diff --git a/tests/test_imm.py b/tests/test_imm.py
+new file mode 100644
+index 0000000..98accb0
+--- /dev/null
++++ b/tests/test_imm.py
+@@ -0,0 +1,42 @@
++import numpy as np
++
++from core.estimators import KalmanFilter3D
++from core.imm import IMMEstimator
++
++
++def readings(turn_at=None, frames=240, noise=5):
++    rng = np.random.default_rng(0)
++    position, velocity = np.array([0.0, 100, 100]), np.array([130.0, 0, 0])
++    for i in range(frames):
++        if i == turn_at:
++            velocity = np.array([0.0, 130, 0])
++        position = position + velocity / 60
++        yield position + rng.normal(0, noise, 3)
++
++
++def test_identical_modes_give_the_plain_kalman_filter():
++    imm, kalman = IMMEstimator(5, 60, 60), KalmanFilter3D(5, 60)
++    for z in readings(turn_at=100):
++        imm.step(z, 1 / 60)
++        kalman.step(z, 1 / 60)
++    assert np.allclose(imm.predict_ahead(1.0), kalman.predict_ahead(1.0))
++
++
++def test_sharp_turn_raises_the_manoeuvre_probability():
++    imm, history = IMMEstimator(5), []
++    for z in readings(turn_at=120):
++        imm.step(z, 1 / 60)
++        history.append(imm.mode_probabilities()["manoeuvre"])
++        assert abs(imm.mu.sum() - 1) < 1e-9
++    assert history[119] < 0.5
++    assert max(history[120:180]) > 0.9
++
++
++def test_reset_forgets_the_last_track():
++    imm = IMMEstimator()
++    for z in readings(frames=30):
++        imm.step(z, 1 / 60)
++    imm.reset()
++    imm.step([1, 2, 3], 1 / 60)
++    assert np.allclose(imm.position(), [1, 2, 3])
++    assert np.allclose(imm.velocity(), 0)
+diff --git a/tune_trackers.py b/tune_trackers.py
+new file mode 100644
+index 0000000..fbaca2f
+--- /dev/null
++++ b/tune_trackers.py
+@@ -0,0 +1,67 @@
++"""Choose tracker settings on TUNE_SEEDS only: python tune_trackers.py
++
++One setting per tracker is used for every path and noise level, because an
++online tracker is not told which condition it is in. Writes results/tuning.csv.
++"""
++import csv
++from itertools import product
++from multiprocessing import Pool
++
++from core import config as c
++from core.city import SITE
++from core.entities import PATTERNS, Turret3D
++from core.estimators import KalmanFilter3D, LeastSquaresEstimator
++from core.imm import IMMEstimator
++from core.simulation import Simulation
++from experiments3d import NOISE_LEVELS
++
++WINDOWS = (0.5, 1.0, 1.5, 2.0, 3.0, 4.0, 5.0)
++ACCELS = (2, 5, 10, 20, 40, 60, 120)
++IMM_GRID = list(product((1, 5, 10), (50, 100, 200, 400),
++                        (0.98, 0.99, 0.998, 0.999)))
++
++
++def candidates(noise):
++    out = [(f"ls window={w}", LeastSquaresEstimator(w)) for w in WINDOWS]
++    out += [(f"kalman accel={a}", KalmanFilter3D(noise, a)) for a in ACCELS]
++    out += [(f"imm cruise={q} manoeuvre={m} stay={s}",
++             IMMEstimator(noise, q, m, s)) for q, m, s in IMM_GRID]
++    return out
++
++
++def run(job):
++    pattern, noise, seed = job
++    turrets = [Turret3D(n, SITE, e) for n, e in candidates(noise)]
++    sim = Simulation(noise, seed, pattern, auto_reset=False, turrets=turrets)
++    while not sim.drone.is_out():
++        sim.update()
++    return pattern, noise, {t.name: (t.hits, t.shots) for t in sim.turrets}
++
++
++def summarise(results):
++    """Mean over conditions of each candidate's pooled hit rate (%)."""
++    totals = {}
++    for pattern, noise, scores in results:
++        for name, (hits, shots) in scores.items():
++            h, s = totals.setdefault(name, {}).get((pattern, noise), (0, 0))
++            totals[name][(pattern, noise)] = (h + hits, s + shots)
++    return {name: sum(100 * h / max(s, 1) for h, s in cond.values()) / len(cond)
++            for name, cond in totals.items()}
++
++
++def main():
++    jobs = list(product(PATTERNS, NOISE_LEVELS, c.TUNE_SEEDS))
++    with Pool() as pool:
++        scores = summarise(pool.map(run, jobs))
++    ranked = sorted(scores.items(), key=lambda kv: -kv[1])
++    with open("results/tuning.csv", "w", newline="") as f:
++        out = csv.writer(f)
++        out.writerow(["candidate", "mean_hit_rate"])
++        out.writerows((n, f"{v:.2f}") for n, v in ranked)
++    for family in ("ls ", "kalman ", "imm "):
++        name, value = next(kv for kv in ranked if kv[0].startswith(family))
++        print(f"best {name}: {value:.2f}%")
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/view3d.py b/view3d.py
+index f71bff3..5cacdf3 100644
+--- a/view3d.py
++++ b/view3d.py
+@@ -13,7 +13,8 @@ from core.entities import PATTERNS
+ from core.simulation import Simulation
+ 
+ COLOURS = {"Raw radar": (1, .55, .1, 1), "Least squares": (.2, 1, .5, 1),
+-           "Kalman": (.75, .35, 1, 1)}
++           "Kalman": (.75, .35, 1, 1),
++           "IMM": (1, .9, .2, 1)}
+ 
+ 
+ class View(ShowBase):
