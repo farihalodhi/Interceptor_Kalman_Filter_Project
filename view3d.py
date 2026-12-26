@@ -13,7 +13,8 @@ from core.entities import PATTERNS
 from core.simulation import Simulation
 
 COLOURS = {"Raw radar": (1, .55, .1, 1), "Least squares": (.2, 1, .5, 1),
-           "Kalman": (.75, .35, 1, 1)}
+           "Kalman": (.75, .35, 1, 1),
+           "IMM": (1, .9, .2, 1)}
 
 
 class View(ShowBase):

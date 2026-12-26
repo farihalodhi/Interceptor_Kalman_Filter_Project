@@ -1,0 +1,63 @@
+candidate,mean_hit_rate
+imm cruise=1 manoeuvre=50 stay=0.999,38.46
+imm cruise=5 manoeuvre=50 stay=0.998,38.44
+imm cruise=5 manoeuvre=50 stay=0.999,38.44
+imm cruise=10 manoeuvre=50 stay=0.999,38.42
+imm cruise=1 manoeuvre=50 stay=0.998,38.41
+imm cruise=10 manoeuvre=50 stay=0.998,38.41
+imm cruise=10 manoeuvre=50 stay=0.98,38.19
+imm cruise=1 manoeuvre=50 stay=0.99,38.19
+imm cruise=5 manoeuvre=50 stay=0.99,38.19
+imm cruise=10 manoeuvre=50 stay=0.99,38.17
+imm cruise=1 manoeuvre=50 stay=0.98,38.15
+imm cruise=5 manoeuvre=50 stay=0.98,38.15
+kalman accel=40,38.11
+imm cruise=5 manoeuvre=100 stay=0.999,37.87
+imm cruise=1 manoeuvre=100 stay=0.999,37.85
+imm cruise=10 manoeuvre=100 stay=0.999,37.85
+kalman accel=20,37.76
+imm cruise=5 manoeuvre=100 stay=0.998,37.61
+imm cruise=1 manoeuvre=100 stay=0.998,37.60
+imm cruise=10 manoeuvre=100 stay=0.998,37.57
+kalman accel=60,37.13
+imm cruise=1 manoeuvre=100 stay=0.99,36.98
+imm cruise=5 manoeuvre=100 stay=0.99,36.95
+imm cruise=10 manoeuvre=100 stay=0.99,36.94
+imm cruise=1 manoeuvre=100 stay=0.98,36.72
+imm cruise=5 manoeuvre=100 stay=0.98,36.71
+imm cruise=10 manoeuvre=100 stay=0.98,36.71
+kalman accel=10,36.44
+ls window=5.0,36.44
+kalman accel=2,36.30
+kalman accel=5,36.27
+ls window=3.0,36.24
+ls window=4.0,35.83
+imm cruise=1 manoeuvre=200 stay=0.999,35.38
+imm cruise=5 manoeuvre=200 stay=0.999,35.35
+imm cruise=10 manoeuvre=200 stay=0.999,35.32
+imm cruise=1 manoeuvre=200 stay=0.998,34.60
+imm cruise=5 manoeuvre=200 stay=0.998,34.55
+imm cruise=10 manoeuvre=200 stay=0.998,34.51
+imm cruise=5 manoeuvre=400 stay=0.999,34.27
+imm cruise=1 manoeuvre=400 stay=0.999,34.27
+imm cruise=10 manoeuvre=400 stay=0.999,34.23
+imm cruise=5 manoeuvre=400 stay=0.998,32.62
+imm cruise=1 manoeuvre=400 stay=0.998,32.61
+imm cruise=10 manoeuvre=400 stay=0.998,32.54
+kalman accel=120,31.07
+imm cruise=10 manoeuvre=200 stay=0.99,30.64
+imm cruise=1 manoeuvre=200 stay=0.99,30.64
+imm cruise=5 manoeuvre=200 stay=0.99,30.62
+imm cruise=1 manoeuvre=200 stay=0.98,29.70
+imm cruise=5 manoeuvre=200 stay=0.98,29.70
+imm cruise=10 manoeuvre=200 stay=0.98,29.69
+ls window=2.0,28.89
+ls window=1.5,25.16
+imm cruise=1 manoeuvre=400 stay=0.99,24.65
+imm cruise=5 manoeuvre=400 stay=0.99,24.65
+imm cruise=10 manoeuvre=400 stay=0.99,24.61
+imm cruise=1 manoeuvre=400 stay=0.98,21.36
+imm cruise=5 manoeuvre=400 stay=0.98,21.36
+imm cruise=10 manoeuvre=400 stay=0.98,21.33
+ls window=1.0,17.84
+ls window=0.5,5.58

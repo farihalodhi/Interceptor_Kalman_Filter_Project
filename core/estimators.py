@@ -30,19 +30,23 @@ class LeastSquaresEstimator:
     def reset(self):
         self.time = 0.0
         self.data = deque()
+        self.fit = None
 
     def step(self, z, dt):
         self.time += dt
         self.data.append((self.time, np.array(z, dtype=float)))
         while self.data[0][0] < self.time - self.window:
             self.data.popleft()
+        self.fit = None       # refit once per step, however often it is asked
 
     def predict_ahead(self, t):
         if len(self.data) < 2:
             return self.data[-1][1].copy()
-        times = np.array([d[0] for d in self.data]) - self.time
-        points = np.array([d[1] for d in self.data])
-        slope, now = np.polyfit(times, points, 1)
+        if self.fit is None:
+            times = np.array([d[0] for d in self.data]) - self.time
+            points = np.array([d[1] for d in self.data])
+            self.fit = np.polyfit(times, points, 1)
+        slope, now = self.fit
         return now + slope * t
 
 

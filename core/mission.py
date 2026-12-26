@@ -5,11 +5,9 @@ import numpy as np
 
 from core import city, config as c
 from core.csp import PlacementCSP, position
-from core.entities import Drone3D, Turret3D
-from core.estimators import (KalmanFilter3D, LeastSquaresEstimator,
-                             RawEstimator)
+from core.entities import Drone3D
 from core.search import Grid, point, search
-from core.simulation import Simulation
+from core.simulation import Simulation, default_turrets
 
 START, GOAL = (0, 20), (60, 20)
 METHODS = ("bfs", "ucs", "astar")
@@ -55,12 +53,10 @@ class RoutedDrone(Drone3D):
 
 
 def routed_simulation(method, noise=15, seed=1, auto_reset=True):
-    """The three trackers share the CSP's first turret site."""
+    """The trackers share the CSP's first turret site."""
     buildings, placement, _, routes = plan()
     site = position(placement["T1"])
-    turrets = [Turret3D("Raw radar", site, RawEstimator()),
-               Turret3D("Least squares", site, LeastSquaresEstimator(1.0)),
-               Turret3D("Kalman", site, KalmanFilter3D(noise))]
+    turrets = default_turrets(noise, site)
     sim = Simulation(noise, seed, auto_reset=auto_reset, turrets=turrets)
     sim.drone = RoutedDrone(routes[method][0], method)
     sim.buildings = buildings
