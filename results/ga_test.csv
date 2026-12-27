@@ -1,0 +1,3601 @@
+drone,noise,seed,turret,hits,shots
+straight,15,1,Raw radar,0,14
+straight,15,1,Least squares,10,14
+straight,15,1,Kalman,10,14
+straight,15,1,IMM,10,14
+straight,15,1,GRU,10,14
+straight,15,1,RL trigger,11,11
+straight,15,2,Raw radar,0,14
+straight,15,2,Least squares,9,14
+straight,15,2,Kalman,9,14
+straight,15,2,IMM,9,14
+straight,15,2,GRU,9,14
+straight,15,2,RL trigger,9,11
+straight,15,3,Raw radar,0,14
+straight,15,3,Least squares,9,14
+straight,15,3,Kalman,9,14
+straight,15,3,IMM,9,14
+straight,15,3,GRU,10,14
+straight,15,3,RL trigger,10,11
+straight,15,4,Raw radar,0,14
+straight,15,4,Least squares,9,14
+straight,15,4,Kalman,10,14
+straight,15,4,IMM,9,14
+straight,15,4,GRU,10,14
+straight,15,4,RL trigger,11,11
+straight,15,5,Raw radar,0,14
+straight,15,5,Least squares,10,14
+straight,15,5,Kalman,9,14
+straight,15,5,IMM,9,14
+straight,15,5,GRU,11,14
+straight,15,5,RL trigger,10,10
+straight,15,6,Raw radar,0,14
+straight,15,6,Least squares,10,14
+straight,15,6,Kalman,10,14
+straight,15,6,IMM,10,14
+straight,15,6,GRU,11,14
+straight,15,6,RL trigger,9,11
+straight,15,7,Raw radar,0,14
+straight,15,7,Least squares,9,14
+straight,15,7,Kalman,9,14
+straight,15,7,IMM,9,14
+straight,15,7,GRU,11,14
+straight,15,7,RL trigger,10,11
+straight,15,8,Raw radar,0,14
+straight,15,8,Least squares,10,14
+straight,15,8,Kalman,10,14
+straight,15,8,IMM,10,14
+straight,15,8,GRU,10,14
+straight,15,8,RL trigger,10,11
+straight,15,9,Raw radar,0,14
+straight,15,9,Least squares,10,14
+straight,15,9,Kalman,10,14
+straight,15,9,IMM,10,14
+straight,15,9,GRU,10,14
+straight,15,9,RL trigger,11,11
+straight,15,10,Raw radar,0,14
+straight,15,10,Least squares,10,14
+straight,15,10,Kalman,10,14
+straight,15,10,IMM,10,14
+straight,15,10,GRU,11,14
+straight,15,10,RL trigger,10,11
+straight,15,11,Raw radar,0,14
+straight,15,11,Least squares,10,14
+straight,15,11,Kalman,10,14
+straight,15,11,IMM,10,14
+straight,15,11,GRU,12,14
+straight,15,11,RL trigger,11,11
+straight,15,12,Raw radar,0,14
+straight,15,12,Least squares,9,14
+straight,15,12,Kalman,9,14
+straight,15,12,IMM,9,14
+straight,15,12,GRU,9,14
+straight,15,12,RL trigger,10,11
+straight,15,13,Raw radar,0,14
+straight,15,13,Least squares,10,14
+straight,15,13,Kalman,10,14
+straight,15,13,IMM,10,14
+straight,15,13,GRU,10,14
+straight,15,13,RL trigger,10,11
+straight,15,14,Raw radar,0,14
+straight,15,14,Least squares,10,14
+straight,15,14,Kalman,11,14
+straight,15,14,IMM,10,14
+straight,15,14,GRU,12,14
+straight,15,14,RL trigger,10,11
+straight,15,15,Raw radar,0,14
+straight,15,15,Least squares,10,14
+straight,15,15,Kalman,10,14
+straight,15,15,IMM,10,14
+straight,15,15,GRU,11,14
+straight,15,15,RL trigger,10,11
+straight,15,16,Raw radar,0,14
+straight,15,16,Least squares,11,14
+straight,15,16,Kalman,11,14
+straight,15,16,IMM,11,14
+straight,15,16,GRU,11,14
+straight,15,16,RL trigger,11,11
+straight,15,17,Raw radar,0,14
+straight,15,17,Least squares,10,14
+straight,15,17,Kalman,10,14
+straight,15,17,IMM,10,14
+straight,15,17,GRU,10,14
+straight,15,17,RL trigger,10,11
+straight,15,18,Raw radar,0,14
+straight,15,18,Least squares,11,14
+straight,15,18,Kalman,11,14
+straight,15,18,IMM,11,14
+straight,15,18,GRU,10,14
+straight,15,18,RL trigger,10,11
+straight,15,19,Raw radar,0,14
+straight,15,19,Least squares,9,14
+straight,15,19,Kalman,10,14
+straight,15,19,IMM,9,14
+straight,15,19,GRU,11,14
+straight,15,19,RL trigger,10,11
+straight,15,20,Raw radar,0,14
+straight,15,20,Least squares,10,14
+straight,15,20,Kalman,11,14
+straight,15,20,IMM,10,14
+straight,15,20,GRU,11,14
+straight,15,20,RL trigger,10,11
+straight,15,21,Raw radar,0,14
+straight,15,21,Least squares,9,14
+straight,15,21,Kalman,9,14
+straight,15,21,IMM,9,14
+straight,15,21,GRU,10,14
+straight,15,21,RL trigger,9,11
+straight,15,22,Raw radar,0,14
+straight,15,22,Least squares,9,14
+straight,15,22,Kalman,9,14
+straight,15,22,IMM,9,14
+straight,15,22,GRU,9,14
+straight,15,22,RL trigger,10,11
+straight,15,23,Raw radar,0,14
+straight,15,23,Least squares,10,14
+straight,15,23,Kalman,10,14
+straight,15,23,IMM,10,14
+straight,15,23,GRU,10,14
+straight,15,23,RL trigger,10,11
+straight,15,24,Raw radar,0,14
+straight,15,24,Least squares,9,14
+straight,15,24,Kalman,9,14
+straight,15,24,IMM,9,14
+straight,15,24,GRU,9,14
+straight,15,24,RL trigger,10,11
+straight,15,25,Raw radar,0,14
+straight,15,25,Least squares,10,14
+straight,15,25,Kalman,10,14
+straight,15,25,IMM,10,14
+straight,15,25,GRU,10,14
+straight,15,25,RL trigger,9,11
+straight,15,26,Raw radar,0,14
+straight,15,26,Least squares,9,14
+straight,15,26,Kalman,9,14
+straight,15,26,IMM,9,14
+straight,15,26,GRU,9,14
+straight,15,26,RL trigger,11,11
+straight,15,27,Raw radar,0,14
+straight,15,27,Least squares,10,14
+straight,15,27,Kalman,11,14
+straight,15,27,IMM,10,14
+straight,15,27,GRU,11,14
+straight,15,27,RL trigger,11,11
+straight,15,28,Raw radar,0,14
+straight,15,28,Least squares,10,14
+straight,15,28,Kalman,10,14
+straight,15,28,IMM,10,14
+straight,15,28,GRU,10,14
+straight,15,28,RL trigger,10,11
+straight,15,29,Raw radar,0,14
+straight,15,29,Least squares,9,14
+straight,15,29,Kalman,9,14
+straight,15,29,IMM,9,14
+straight,15,29,GRU,9,14
+straight,15,29,RL trigger,10,11
+straight,15,30,Raw radar,0,14
+straight,15,30,Least squares,10,14
+straight,15,30,Kalman,10,14
+straight,15,30,IMM,10,14
+straight,15,30,GRU,10,14
+straight,15,30,RL trigger,10,11
+straight,40,1,Raw radar,0,14
+straight,40,1,Least squares,7,14
+straight,40,1,Kalman,6,14
+straight,40,1,IMM,6,14
+straight,40,1,GRU,7,14
+straight,40,1,RL trigger,6,9
+straight,40,2,Raw radar,0,14
+straight,40,2,Least squares,6,14
+straight,40,2,Kalman,6,14
+straight,40,2,IMM,6,14
+straight,40,2,GRU,6,14
+straight,40,2,RL trigger,5,9
+straight,40,3,Raw radar,0,14
+straight,40,3,Least squares,8,14
+straight,40,3,Kalman,7,14
+straight,40,3,IMM,8,14
+straight,40,3,GRU,8,14
+straight,40,3,RL trigger,7,9
+straight,40,4,Raw radar,0,14
+straight,40,4,Least squares,10,14
+straight,40,4,Kalman,9,14
+straight,40,4,IMM,10,14
+straight,40,4,GRU,8,14
+straight,40,4,RL trigger,9,10
+straight,40,5,Raw radar,0,14
+straight,40,5,Least squares,9,14
+straight,40,5,Kalman,9,14
+straight,40,5,IMM,9,14
+straight,40,5,GRU,9,14
+straight,40,5,RL trigger,8,9
+straight,40,6,Raw radar,0,14
+straight,40,6,Least squares,8,14
+straight,40,6,Kalman,9,14
+straight,40,6,IMM,9,14
+straight,40,6,GRU,10,14
+straight,40,6,RL trigger,7,9
+straight,40,7,Raw radar,0,14
+straight,40,7,Least squares,6,14
+straight,40,7,Kalman,7,14
+straight,40,7,IMM,7,14
+straight,40,7,GRU,6,14
+straight,40,7,RL trigger,6,9
+straight,40,8,Raw radar,0,14
+straight,40,8,Least squares,8,14
+straight,40,8,Kalman,8,14
+straight,40,8,IMM,8,14
+straight,40,8,GRU,5,14
+straight,40,8,RL trigger,7,9
+straight,40,9,Raw radar,0,14
+straight,40,9,Least squares,9,14
+straight,40,9,Kalman,8,14
+straight,40,9,IMM,9,14
+straight,40,9,GRU,9,14
+straight,40,9,RL trigger,8,9
+straight,40,10,Raw radar,0,14
+straight,40,10,Least squares,8,14
+straight,40,10,Kalman,8,14
+straight,40,10,IMM,8,14
+straight,40,10,GRU,10,14
+straight,40,10,RL trigger,9,11
+straight,40,11,Raw radar,0,14
+straight,40,11,Least squares,8,14
+straight,40,11,Kalman,7,14
+straight,40,11,IMM,7,14
+straight,40,11,GRU,9,14
+straight,40,11,RL trigger,6,9
+straight,40,12,Raw radar,0,14
+straight,40,12,Least squares,6,14
+straight,40,12,Kalman,5,14
+straight,40,12,IMM,5,14
+straight,40,12,GRU,6,14
+straight,40,12,RL trigger,6,11
+straight,40,13,Raw radar,0,14
+straight,40,13,Least squares,8,14
+straight,40,13,Kalman,8,14
+straight,40,13,IMM,8,14
+straight,40,13,GRU,6,14
+straight,40,13,RL trigger,8,10
+straight,40,14,Raw radar,0,14
+straight,40,14,Least squares,8,14
+straight,40,14,Kalman,9,14
+straight,40,14,IMM,8,14
+straight,40,14,GRU,9,14
+straight,40,14,RL trigger,8,9
+straight,40,15,Raw radar,0,14
+straight,40,15,Least squares,10,14
+straight,40,15,Kalman,9,14
+straight,40,15,IMM,9,14
+straight,40,15,GRU,11,14
+straight,40,15,RL trigger,10,10
+straight,40,16,Raw radar,0,14
+straight,40,16,Least squares,8,14
+straight,40,16,Kalman,8,14
+straight,40,16,IMM,8,14
+straight,40,16,GRU,10,14
+straight,40,16,RL trigger,7,9
+straight,40,17,Raw radar,1,14
+straight,40,17,Least squares,7,14
+straight,40,17,Kalman,7,14
+straight,40,17,IMM,7,14
+straight,40,17,GRU,8,14
+straight,40,17,RL trigger,9,10
+straight,40,18,Raw radar,1,14
+straight,40,18,Least squares,8,14
+straight,40,18,Kalman,8,14
+straight,40,18,IMM,8,14
+straight,40,18,GRU,8,14
+straight,40,18,RL trigger,8,10
+straight,40,19,Raw radar,0,14
+straight,40,19,Least squares,7,14
+straight,40,19,Kalman,8,14
+straight,40,19,IMM,7,14
+straight,40,19,GRU,9,14
+straight,40,19,RL trigger,7,9
+straight,40,20,Raw radar,0,14
+straight,40,20,Least squares,11,14
+straight,40,20,Kalman,10,14
+straight,40,20,IMM,11,14
+straight,40,20,GRU,10,14
+straight,40,20,RL trigger,8,10
+straight,40,21,Raw radar,0,14
+straight,40,21,Least squares,7,14
+straight,40,21,Kalman,7,14
+straight,40,21,IMM,7,14
+straight,40,21,GRU,9,14
+straight,40,21,RL trigger,8,10
+straight,40,22,Raw radar,1,14
+straight,40,22,Least squares,8,14
+straight,40,22,Kalman,7,14
+straight,40,22,IMM,7,14
+straight,40,22,GRU,7,14
+straight,40,22,RL trigger,7,9
+straight,40,23,Raw radar,0,14
+straight,40,23,Least squares,8,14
+straight,40,23,Kalman,8,14
+straight,40,23,IMM,8,14
+straight,40,23,GRU,7,14
+straight,40,23,RL trigger,6,10
+straight,40,24,Raw radar,0,14
+straight,40,24,Least squares,6,14
+straight,40,24,Kalman,6,14
+straight,40,24,IMM,5,14
+straight,40,24,GRU,6,14
+straight,40,24,RL trigger,6,9
+straight,40,25,Raw radar,0,14
+straight,40,25,Least squares,8,14
+straight,40,25,Kalman,8,14
+straight,40,25,IMM,8,14
+straight,40,25,GRU,8,14
+straight,40,25,RL trigger,8,10
+straight,40,26,Raw radar,0,14
+straight,40,26,Least squares,8,14
+straight,40,26,Kalman,8,14
+straight,40,26,IMM,8,14
+straight,40,26,GRU,7,14
+straight,40,26,RL trigger,8,9
+straight,40,27,Raw radar,0,14
+straight,40,27,Least squares,7,14
+straight,40,27,Kalman,7,14
+straight,40,27,IMM,7,14
+straight,40,27,GRU,6,14
+straight,40,27,RL trigger,6,9
+straight,40,28,Raw radar,0,14
+straight,40,28,Least squares,10,14
+straight,40,28,Kalman,9,14
+straight,40,28,IMM,9,14
+straight,40,28,GRU,9,14
+straight,40,28,RL trigger,9,9
+straight,40,29,Raw radar,0,14
+straight,40,29,Least squares,7,14
+straight,40,29,Kalman,7,14
+straight,40,29,IMM,7,14
+straight,40,29,GRU,9,14
+straight,40,29,RL trigger,8,9
+straight,40,30,Raw radar,0,14
+straight,40,30,Least squares,8,14
+straight,40,30,Kalman,7,14
+straight,40,30,IMM,7,14
+straight,40,30,GRU,8,14
+straight,40,30,RL trigger,10,10
+straight,60,1,Raw radar,0,14
+straight,60,1,Least squares,5,14
+straight,60,1,Kalman,5,14
+straight,60,1,IMM,5,14
+straight,60,1,GRU,6,14
+straight,60,1,RL trigger,4,8
+straight,60,2,Raw radar,0,14
+straight,60,2,Least squares,6,14
+straight,60,2,Kalman,6,14
+straight,60,2,IMM,6,14
+straight,60,2,GRU,6,14
+straight,60,2,RL trigger,7,9
+straight,60,3,Raw radar,0,14
+straight,60,3,Least squares,5,14
+straight,60,3,Kalman,5,14
+straight,60,3,IMM,5,14
+straight,60,3,GRU,5,14
+straight,60,3,RL trigger,4,8
+straight,60,4,Raw radar,1,14
+straight,60,4,Least squares,9,14
+straight,60,4,Kalman,7,14
+straight,60,4,IMM,8,14
+straight,60,4,GRU,8,14
+straight,60,4,RL trigger,9,9
+straight,60,5,Raw radar,0,14
+straight,60,5,Least squares,9,14
+straight,60,5,Kalman,9,14
+straight,60,5,IMM,9,14
+straight,60,5,GRU,9,14
+straight,60,5,RL trigger,7,8
+straight,60,6,Raw radar,0,14
+straight,60,6,Least squares,7,14
+straight,60,6,Kalman,7,14
+straight,60,6,IMM,7,14
+straight,60,6,GRU,7,14
+straight,60,6,RL trigger,8,9
+straight,60,7,Raw radar,0,14
+straight,60,7,Least squares,7,14
+straight,60,7,Kalman,6,14
+straight,60,7,IMM,6,14
+straight,60,7,GRU,4,14
+straight,60,7,RL trigger,4,7
+straight,60,8,Raw radar,1,14
+straight,60,8,Least squares,4,14
+straight,60,8,Kalman,3,14
+straight,60,8,IMM,3,14
+straight,60,8,GRU,2,14
+straight,60,8,RL trigger,4,8
+straight,60,9,Raw radar,0,14
+straight,60,9,Least squares,5,14
+straight,60,9,Kalman,6,14
+straight,60,9,IMM,6,14
+straight,60,9,GRU,8,14
+straight,60,9,RL trigger,9,9
+straight,60,10,Raw radar,0,14
+straight,60,10,Least squares,8,14
+straight,60,10,Kalman,8,14
+straight,60,10,IMM,9,14
+straight,60,10,GRU,9,14
+straight,60,10,RL trigger,9,9
+straight,60,11,Raw radar,0,14
+straight,60,11,Least squares,6,14
+straight,60,11,Kalman,6,14
+straight,60,11,IMM,6,14
+straight,60,11,GRU,6,14
+straight,60,11,RL trigger,5,9
+straight,60,12,Raw radar,0,14
+straight,60,12,Least squares,3,14
+straight,60,12,Kalman,4,14
+straight,60,12,IMM,4,14
+straight,60,12,GRU,3,14
+straight,60,12,RL trigger,4,8
+straight,60,13,Raw radar,1,14
+straight,60,13,Least squares,5,14
+straight,60,13,Kalman,5,14
+straight,60,13,IMM,5,14
+straight,60,13,GRU,4,14
+straight,60,13,RL trigger,6,9
+straight,60,14,Raw radar,0,14
+straight,60,14,Least squares,7,14
+straight,60,14,Kalman,7,14
+straight,60,14,IMM,8,14
+straight,60,14,GRU,7,14
+straight,60,14,RL trigger,7,9
+straight,60,15,Raw radar,0,14
+straight,60,15,Least squares,8,14
+straight,60,15,Kalman,7,14
+straight,60,15,IMM,7,14
+straight,60,15,GRU,9,14
+straight,60,15,RL trigger,5,8
+straight,60,16,Raw radar,0,14
+straight,60,16,Least squares,7,14
+straight,60,16,Kalman,7,14
+straight,60,16,IMM,7,14
+straight,60,16,GRU,7,14
+straight,60,16,RL trigger,7,9
+straight,60,17,Raw radar,1,14
+straight,60,17,Least squares,7,14
+straight,60,17,Kalman,7,14
+straight,60,17,IMM,7,14
+straight,60,17,GRU,7,14
+straight,60,17,RL trigger,6,9
+straight,60,18,Raw radar,0,14
+straight,60,18,Least squares,6,14
+straight,60,18,Kalman,6,14
+straight,60,18,IMM,6,14
+straight,60,18,GRU,6,14
+straight,60,18,RL trigger,6,9
+straight,60,19,Raw radar,0,14
+straight,60,19,Least squares,6,14
+straight,60,19,Kalman,6,14
+straight,60,19,IMM,7,14
+straight,60,19,GRU,6,14
+straight,60,19,RL trigger,5,7
+straight,60,20,Raw radar,0,14
+straight,60,20,Least squares,6,14
+straight,60,20,Kalman,6,14
+straight,60,20,IMM,6,14
+straight,60,20,GRU,6,14
+straight,60,20,RL trigger,8,10
+straight,60,21,Raw radar,0,14
+straight,60,21,Least squares,6,14
+straight,60,21,Kalman,7,14
+straight,60,21,IMM,7,14
+straight,60,21,GRU,8,14
+straight,60,21,RL trigger,7,9
+straight,60,22,Raw radar,1,14
+straight,60,22,Least squares,7,14
+straight,60,22,Kalman,6,14
+straight,60,22,IMM,7,14
+straight,60,22,GRU,6,14
+straight,60,22,RL trigger,6,8
+straight,60,23,Raw radar,0,14
+straight,60,23,Least squares,6,14
+straight,60,23,Kalman,6,14
+straight,60,23,IMM,6,14
+straight,60,23,GRU,5,14
+straight,60,23,RL trigger,6,7
+straight,60,24,Raw radar,0,14
+straight,60,24,Least squares,5,14
+straight,60,24,Kalman,5,14
+straight,60,24,IMM,5,14
+straight,60,24,GRU,4,14
+straight,60,24,RL trigger,3,7
+straight,60,25,Raw radar,0,14
+straight,60,25,Least squares,7,14
+straight,60,25,Kalman,6,14
+straight,60,25,IMM,6,14
+straight,60,25,GRU,7,14
+straight,60,25,RL trigger,7,9
+straight,60,26,Raw radar,0,14
+straight,60,26,Least squares,7,14
+straight,60,26,Kalman,7,14
+straight,60,26,IMM,7,14
+straight,60,26,GRU,6,14
+straight,60,26,RL trigger,6,9
+straight,60,27,Raw radar,0,14
+straight,60,27,Least squares,6,14
+straight,60,27,Kalman,5,14
+straight,60,27,IMM,5,14
+straight,60,27,GRU,5,14
+straight,60,27,RL trigger,6,9
+straight,60,28,Raw radar,0,14
+straight,60,28,Least squares,9,14
+straight,60,28,Kalman,8,14
+straight,60,28,IMM,9,14
+straight,60,28,GRU,8,14
+straight,60,28,RL trigger,7,9
+straight,60,29,Raw radar,0,14
+straight,60,29,Least squares,7,14
+straight,60,29,Kalman,7,14
+straight,60,29,IMM,7,14
+straight,60,29,GRU,7,14
+straight,60,29,RL trigger,7,9
+straight,60,30,Raw radar,0,14
+straight,60,30,Least squares,6,14
+straight,60,30,Kalman,6,14
+straight,60,30,IMM,6,14
+straight,60,30,GRU,7,14
+straight,60,30,RL trigger,8,9
+straight,80,1,Raw radar,0,14
+straight,80,1,Least squares,5,14
+straight,80,1,Kalman,5,14
+straight,80,1,IMM,5,14
+straight,80,1,GRU,5,14
+straight,80,1,RL trigger,3,5
+straight,80,2,Raw radar,0,14
+straight,80,2,Least squares,5,14
+straight,80,2,Kalman,4,14
+straight,80,2,IMM,5,14
+straight,80,2,GRU,5,14
+straight,80,2,RL trigger,5,8
+straight,80,3,Raw radar,0,14
+straight,80,3,Least squares,3,14
+straight,80,3,Kalman,3,14
+straight,80,3,IMM,3,14
+straight,80,3,GRU,3,14
+straight,80,3,RL trigger,2,7
+straight,80,4,Raw radar,0,14
+straight,80,4,Least squares,6,14
+straight,80,4,Kalman,6,14
+straight,80,4,IMM,6,14
+straight,80,4,GRU,6,14
+straight,80,4,RL trigger,8,8
+straight,80,5,Raw radar,0,14
+straight,80,5,Least squares,8,14
+straight,80,5,Kalman,9,14
+straight,80,5,IMM,9,14
+straight,80,5,GRU,7,14
+straight,80,5,RL trigger,6,8
+straight,80,6,Raw radar,0,14
+straight,80,6,Least squares,6,14
+straight,80,6,Kalman,6,14
+straight,80,6,IMM,6,14
+straight,80,6,GRU,6,14
+straight,80,6,RL trigger,7,8
+straight,80,7,Raw radar,0,14
+straight,80,7,Least squares,4,14
+straight,80,7,Kalman,4,14
+straight,80,7,IMM,4,14
+straight,80,7,GRU,3,14
+straight,80,7,RL trigger,2,6
+straight,80,8,Raw radar,1,14
+straight,80,8,Least squares,2,14
+straight,80,8,Kalman,2,14
+straight,80,8,IMM,2,14
+straight,80,8,GRU,2,14
+straight,80,8,RL trigger,2,5
+straight,80,9,Raw radar,1,14
+straight,80,9,Least squares,3,14
+straight,80,9,Kalman,4,14
+straight,80,9,IMM,4,14
+straight,80,9,GRU,7,14
+straight,80,9,RL trigger,7,9
+straight,80,10,Raw radar,0,14
+straight,80,10,Least squares,8,14
+straight,80,10,Kalman,8,14
+straight,80,10,IMM,8,14
+straight,80,10,GRU,9,14
+straight,80,10,RL trigger,8,9
+straight,80,11,Raw radar,1,14
+straight,80,11,Least squares,5,14
+straight,80,11,Kalman,5,14
+straight,80,11,IMM,5,14
+straight,80,11,GRU,5,14
+straight,80,11,RL trigger,2,8
+straight,80,12,Raw radar,0,14
+straight,80,12,Least squares,3,14
+straight,80,12,Kalman,3,14
+straight,80,12,IMM,3,14
+straight,80,12,GRU,3,14
+straight,80,12,RL trigger,3,8
+straight,80,13,Raw radar,0,14
+straight,80,13,Least squares,4,14
+straight,80,13,Kalman,4,14
+straight,80,13,IMM,4,14
+straight,80,13,GRU,3,14
+straight,80,13,RL trigger,5,8
+straight,80,14,Raw radar,0,14
+straight,80,14,Least squares,7,14
+straight,80,14,Kalman,7,14
+straight,80,14,IMM,8,14
+straight,80,14,GRU,6,14
+straight,80,14,RL trigger,6,8
+straight,80,15,Raw radar,0,14
+straight,80,15,Least squares,4,14
+straight,80,15,Kalman,4,14
+straight,80,15,IMM,4,14
+straight,80,15,GRU,6,14
+straight,80,15,RL trigger,2,8
+straight,80,16,Raw radar,0,14
+straight,80,16,Least squares,5,14
+straight,80,16,Kalman,5,14
+straight,80,16,IMM,5,14
+straight,80,16,GRU,6,14
+straight,80,16,RL trigger,5,9
+straight,80,17,Raw radar,0,14
+straight,80,17,Least squares,3,14
+straight,80,17,Kalman,4,14
+straight,80,17,IMM,4,14
+straight,80,17,GRU,7,14
+straight,80,17,RL trigger,4,7
+straight,80,18,Raw radar,0,14
+straight,80,18,Least squares,5,14
+straight,80,18,Kalman,4,14
+straight,80,18,IMM,4,14
+straight,80,18,GRU,5,14
+straight,80,18,RL trigger,5,9
+straight,80,19,Raw radar,0,14
+straight,80,19,Least squares,4,14
+straight,80,19,Kalman,4,14
+straight,80,19,IMM,5,14
+straight,80,19,GRU,5,14
+straight,80,19,RL trigger,4,6
+straight,80,20,Raw radar,0,14
+straight,80,20,Least squares,4,14
+straight,80,20,Kalman,3,14
+straight,80,20,IMM,4,14
+straight,80,20,GRU,2,14
+straight,80,20,RL trigger,4,9
+straight,80,21,Raw radar,0,14
+straight,80,21,Least squares,5,14
+straight,80,21,Kalman,5,14
+straight,80,21,IMM,5,14
+straight,80,21,GRU,7,14
+straight,80,21,RL trigger,5,8
+straight,80,22,Raw radar,0,14
+straight,80,22,Least squares,3,14
+straight,80,22,Kalman,3,14
+straight,80,22,IMM,3,14
+straight,80,22,GRU,6,14
+straight,80,22,RL trigger,4,8
+straight,80,23,Raw radar,0,14
+straight,80,23,Least squares,6,14
+straight,80,23,Kalman,6,14
+straight,80,23,IMM,6,14
+straight,80,23,GRU,5,14
+straight,80,23,RL trigger,5,5
+straight,80,24,Raw radar,0,14
+straight,80,24,Least squares,1,14
+straight,80,24,Kalman,2,14
+straight,80,24,IMM,2,14
+straight,80,24,GRU,5,14
+straight,80,24,RL trigger,3,7
+straight,80,25,Raw radar,0,14
+straight,80,25,Least squares,5,14
+straight,80,25,Kalman,4,14
+straight,80,25,IMM,4,14
+straight,80,25,GRU,6,14
+straight,80,25,RL trigger,5,8
+straight,80,26,Raw radar,0,14
+straight,80,26,Least squares,3,14
+straight,80,26,Kalman,4,14
+straight,80,26,IMM,4,14
+straight,80,26,GRU,2,14
+straight,80,26,RL trigger,3,9
+straight,80,27,Raw radar,0,14
+straight,80,27,Least squares,2,14
+straight,80,27,Kalman,2,14
+straight,80,27,IMM,2,14
+straight,80,27,GRU,5,14
+straight,80,27,RL trigger,4,6
+straight,80,28,Raw radar,1,14
+straight,80,28,Least squares,9,14
+straight,80,28,Kalman,7,14
+straight,80,28,IMM,9,14
+straight,80,28,GRU,8,14
+straight,80,28,RL trigger,6,8
+straight,80,29,Raw radar,0,14
+straight,80,29,Least squares,6,14
+straight,80,29,Kalman,4,14
+straight,80,29,IMM,4,14
+straight,80,29,GRU,5,14
+straight,80,29,RL trigger,6,9
+straight,80,30,Raw radar,1,14
+straight,80,30,Least squares,6,14
+straight,80,30,Kalman,6,14
+straight,80,30,IMM,6,14
+straight,80,30,GRU,6,14
+straight,80,30,RL trigger,7,8
+straight,100,1,Raw radar,0,14
+straight,100,1,Least squares,3,14
+straight,100,1,Kalman,3,14
+straight,100,1,IMM,3,14
+straight,100,1,GRU,5,14
+straight,100,1,RL trigger,2,5
+straight,100,2,Raw radar,0,14
+straight,100,2,Least squares,3,14
+straight,100,2,Kalman,4,14
+straight,100,2,IMM,4,14
+straight,100,2,GRU,4,14
+straight,100,2,RL trigger,3,7
+straight,100,3,Raw radar,0,14
+straight,100,3,Least squares,3,14
+straight,100,3,Kalman,3,14
+straight,100,3,IMM,3,14
+straight,100,3,GRU,3,14
+straight,100,3,RL trigger,3,7
+straight,100,4,Raw radar,1,14
+straight,100,4,Least squares,6,14
+straight,100,4,Kalman,6,14
+straight,100,4,IMM,6,14
+straight,100,4,GRU,6,14
+straight,100,4,RL trigger,5,7
+straight,100,5,Raw radar,0,14
+straight,100,5,Least squares,8,14
+straight,100,5,Kalman,6,14
+straight,100,5,IMM,6,14
+straight,100,5,GRU,6,14
+straight,100,5,RL trigger,5,8
+straight,100,6,Raw radar,0,14
+straight,100,6,Least squares,6,14
+straight,100,6,Kalman,5,14
+straight,100,6,IMM,6,14
+straight,100,6,GRU,6,14
+straight,100,6,RL trigger,6,7
+straight,100,7,Raw radar,0,14
+straight,100,7,Least squares,3,14
+straight,100,7,Kalman,2,14
+straight,100,7,IMM,2,14
+straight,100,7,GRU,3,14
+straight,100,7,RL trigger,3,6
+straight,100,8,Raw radar,0,14
+straight,100,8,Least squares,2,14
+straight,100,8,Kalman,1,14
+straight,100,8,IMM,1,14
+straight,100,8,GRU,1,14
+straight,100,8,RL trigger,2,5
+straight,100,9,Raw radar,1,14
+straight,100,9,Least squares,2,14
+straight,100,9,Kalman,3,14
+straight,100,9,IMM,3,14
+straight,100,9,GRU,5,14
+straight,100,9,RL trigger,6,8
+straight,100,10,Raw radar,0,14
+straight,100,10,Least squares,8,14
+straight,100,10,Kalman,8,14
+straight,100,10,IMM,8,14
+straight,100,10,GRU,7,14
+straight,100,10,RL trigger,6,9
+straight,100,11,Raw radar,1,14
+straight,100,11,Least squares,4,14
+straight,100,11,Kalman,5,14
+straight,100,11,IMM,3,14
+straight,100,11,GRU,4,14
+straight,100,11,RL trigger,2,7
+straight,100,12,Raw radar,0,14
+straight,100,12,Least squares,3,14
+straight,100,12,Kalman,3,14
+straight,100,12,IMM,3,14
+straight,100,12,GRU,3,14
+straight,100,12,RL trigger,3,6
+straight,100,13,Raw radar,0,14
+straight,100,13,Least squares,3,14
+straight,100,13,Kalman,3,14
+straight,100,13,IMM,3,14
+straight,100,13,GRU,3,14
+straight,100,13,RL trigger,3,6
+straight,100,14,Raw radar,1,14
+straight,100,14,Least squares,5,14
+straight,100,14,Kalman,5,14
+straight,100,14,IMM,5,14
+straight,100,14,GRU,6,14
+straight,100,14,RL trigger,6,8
+straight,100,15,Raw radar,0,14
+straight,100,15,Least squares,3,14
+straight,100,15,Kalman,4,14
+straight,100,15,IMM,4,14
+straight,100,15,GRU,4,14
+straight,100,15,RL trigger,3,7
+straight,100,16,Raw radar,0,14
+straight,100,16,Least squares,4,14
+straight,100,16,Kalman,4,14
+straight,100,16,IMM,4,14
+straight,100,16,GRU,5,14
+straight,100,16,RL trigger,5,8
+straight,100,17,Raw radar,0,14
+straight,100,17,Least squares,1,14
+straight,100,17,Kalman,1,14
+straight,100,17,IMM,1,14
+straight,100,17,GRU,4,14
+straight,100,17,RL trigger,3,7
+straight,100,18,Raw radar,0,14
+straight,100,18,Least squares,3,14
+straight,100,18,Kalman,2,14
+straight,100,18,IMM,3,14
+straight,100,18,GRU,5,14
+straight,100,18,RL trigger,4,9
+straight,100,19,Raw radar,0,14
+straight,100,19,Least squares,3,14
+straight,100,19,Kalman,4,14
+straight,100,19,IMM,5,14
+straight,100,19,GRU,4,14
+straight,100,19,RL trigger,3,6
+straight,100,20,Raw radar,0,14
+straight,100,20,Least squares,3,14
+straight,100,20,Kalman,3,14
+straight,100,20,IMM,3,14
+straight,100,20,GRU,2,14
+straight,100,20,RL trigger,2,8
+straight,100,21,Raw radar,0,14
+straight,100,21,Least squares,5,14
+straight,100,21,Kalman,4,14
+straight,100,21,IMM,4,14
+straight,100,21,GRU,5,14
+straight,100,21,RL trigger,4,8
+straight,100,22,Raw radar,0,14
+straight,100,22,Least squares,2,14
+straight,100,22,Kalman,2,14
+straight,100,22,IMM,2,14
+straight,100,22,GRU,3,14
+straight,100,22,RL trigger,2,8
+straight,100,23,Raw radar,0,14
+straight,100,23,Least squares,6,14
+straight,100,23,Kalman,5,14
+straight,100,23,IMM,5,14
+straight,100,23,GRU,3,14
+straight,100,23,RL trigger,4,4
+straight,100,24,Raw radar,0,14
+straight,100,24,Least squares,1,14
+straight,100,24,Kalman,2,14
+straight,100,24,IMM,2,14
+straight,100,24,GRU,3,14
+straight,100,24,RL trigger,2,6
+straight,100,25,Raw radar,0,14
+straight,100,25,Least squares,3,14
+straight,100,25,Kalman,3,14
+straight,100,25,IMM,3,14
+straight,100,25,GRU,3,14
+straight,100,25,RL trigger,2,6
+straight,100,26,Raw radar,0,14
+straight,100,26,Least squares,1,14
+straight,100,26,Kalman,1,14
+straight,100,26,IMM,1,14
+straight,100,26,GRU,1,14
+straight,100,26,RL trigger,1,8
+straight,100,27,Raw radar,0,14
+straight,100,27,Least squares,2,14
+straight,100,27,Kalman,2,14
+straight,100,27,IMM,2,14
+straight,100,27,GRU,3,14
+straight,100,27,RL trigger,3,4
+straight,100,28,Raw radar,0,14
+straight,100,28,Least squares,5,14
+straight,100,28,Kalman,5,14
+straight,100,28,IMM,6,14
+straight,100,28,GRU,6,14
+straight,100,28,RL trigger,5,8
+straight,100,29,Raw radar,0,14
+straight,100,29,Least squares,3,14
+straight,100,29,Kalman,3,14
+straight,100,29,IMM,3,14
+straight,100,29,GRU,3,14
+straight,100,29,RL trigger,4,8
+straight,100,30,Raw radar,1,14
+straight,100,30,Least squares,5,14
+straight,100,30,Kalman,5,14
+straight,100,30,IMM,5,14
+straight,100,30,GRU,6,14
+straight,100,30,RL trigger,4,8
+weave,15,1,Raw radar,1,28
+weave,15,1,Least squares,8,28
+weave,15,1,Kalman,3,28
+weave,15,1,IMM,5,28
+weave,15,1,GRU,1,28
+weave,15,1,RL trigger,1,23
+weave,15,2,Raw radar,3,28
+weave,15,2,Least squares,8,28
+weave,15,2,Kalman,5,28
+weave,15,2,IMM,8,28
+weave,15,2,GRU,0,28
+weave,15,2,RL trigger,1,19
+weave,15,3,Raw radar,2,28
+weave,15,3,Least squares,9,28
+weave,15,3,Kalman,5,28
+weave,15,3,IMM,6,28
+weave,15,3,GRU,0,28
+weave,15,3,RL trigger,1,20
+weave,15,4,Raw radar,4,28
+weave,15,4,Least squares,7,28
+weave,15,4,Kalman,5,28
+weave,15,4,IMM,6,28
+weave,15,4,GRU,0,28
+weave,15,4,RL trigger,1,22
+weave,15,5,Raw radar,3,28
+weave,15,5,Least squares,8,28
+weave,15,5,Kalman,4,28
+weave,15,5,IMM,5,28
+weave,15,5,GRU,1,28
+weave,15,5,RL trigger,0,20
+weave,15,6,Raw radar,1,28
+weave,15,6,Least squares,6,28
+weave,15,6,Kalman,3,28
+weave,15,6,IMM,6,28
+weave,15,6,GRU,0,28
+weave,15,6,RL trigger,0,19
+weave,15,7,Raw radar,1,28
+weave,15,7,Least squares,7,28
+weave,15,7,Kalman,4,28
+weave,15,7,IMM,6,28
+weave,15,7,GRU,1,28
+weave,15,7,RL trigger,2,18
+weave,15,8,Raw radar,3,28
+weave,15,8,Least squares,9,28
+weave,15,8,Kalman,3,28
+weave,15,8,IMM,6,28
+weave,15,8,GRU,0,28
+weave,15,8,RL trigger,1,21
+weave,15,9,Raw radar,2,28
+weave,15,9,Least squares,8,28
+weave,15,9,Kalman,4,28
+weave,15,9,IMM,6,28
+weave,15,9,GRU,0,28
+weave,15,9,RL trigger,0,20
+weave,15,10,Raw radar,1,28
+weave,15,10,Least squares,8,28
+weave,15,10,Kalman,4,28
+weave,15,10,IMM,6,28
+weave,15,10,GRU,1,28
+weave,15,10,RL trigger,0,20
+weave,15,11,Raw radar,2,28
+weave,15,11,Least squares,7,28
+weave,15,11,Kalman,4,28
+weave,15,11,IMM,7,28
+weave,15,11,GRU,1,28
+weave,15,11,RL trigger,1,21
+weave,15,12,Raw radar,3,28
+weave,15,12,Least squares,5,28
+weave,15,12,Kalman,4,28
+weave,15,12,IMM,7,28
+weave,15,12,GRU,0,28
+weave,15,12,RL trigger,2,21
+weave,15,13,Raw radar,4,28
+weave,15,13,Least squares,8,28
+weave,15,13,Kalman,5,28
+weave,15,13,IMM,7,28
+weave,15,13,GRU,1,28
+weave,15,13,RL trigger,0,21
+weave,15,14,Raw radar,3,28
+weave,15,14,Least squares,8,28
+weave,15,14,Kalman,3,28
+weave,15,14,IMM,5,28
+weave,15,14,GRU,0,28
+weave,15,14,RL trigger,0,20
+weave,15,15,Raw radar,2,28
+weave,15,15,Least squares,8,28
+weave,15,15,Kalman,6,28
+weave,15,15,IMM,5,28
+weave,15,15,GRU,1,28
+weave,15,15,RL trigger,2,20
+weave,15,16,Raw radar,1,28
+weave,15,16,Least squares,7,28
+weave,15,16,Kalman,4,28
+weave,15,16,IMM,6,28
+weave,15,16,GRU,1,28
+weave,15,16,RL trigger,3,21
+weave,15,17,Raw radar,1,28
+weave,15,17,Least squares,7,28
+weave,15,17,Kalman,5,28
+weave,15,17,IMM,7,28
+weave,15,17,GRU,0,28
+weave,15,17,RL trigger,1,21
+weave,15,18,Raw radar,1,28
+weave,15,18,Least squares,7,28
+weave,15,18,Kalman,3,28
+weave,15,18,IMM,5,28
+weave,15,18,GRU,0,28
+weave,15,18,RL trigger,0,20
+weave,15,19,Raw radar,1,28
+weave,15,19,Least squares,7,28
+weave,15,19,Kalman,4,28
+weave,15,19,IMM,6,28
+weave,15,19,GRU,0,28
+weave,15,19,RL trigger,0,21
+weave,15,20,Raw radar,5,28
+weave,15,20,Least squares,8,28
+weave,15,20,Kalman,5,28
+weave,15,20,IMM,5,28
+weave,15,20,GRU,1,28
+weave,15,20,RL trigger,0,20
+weave,15,21,Raw radar,3,28
+weave,15,21,Least squares,8,28
+weave,15,21,Kalman,4,28
+weave,15,21,IMM,6,28
+weave,15,21,GRU,1,28
+weave,15,21,RL trigger,1,22
+weave,15,22,Raw radar,4,28
+weave,15,22,Least squares,7,28
+weave,15,22,Kalman,3,28
+weave,15,22,IMM,4,28
+weave,15,22,GRU,0,28
+weave,15,22,RL trigger,0,21
+weave,15,23,Raw radar,2,28
+weave,15,23,Least squares,8,28
+weave,15,23,Kalman,4,28
+weave,15,23,IMM,7,28
+weave,15,23,GRU,1,28
+weave,15,23,RL trigger,0,20
+weave,15,24,Raw radar,1,28
+weave,15,24,Least squares,8,28
+weave,15,24,Kalman,4,28
+weave,15,24,IMM,4,28
+weave,15,24,GRU,2,28
+weave,15,24,RL trigger,1,21
+weave,15,25,Raw radar,1,28
+weave,15,25,Least squares,8,28
+weave,15,25,Kalman,6,28
+weave,15,25,IMM,8,28
+weave,15,25,GRU,0,28
+weave,15,25,RL trigger,0,21
+weave,15,26,Raw radar,2,28
+weave,15,26,Least squares,7,28
+weave,15,26,Kalman,3,28
+weave,15,26,IMM,5,28
+weave,15,26,GRU,1,28
+weave,15,26,RL trigger,0,21
+weave,15,27,Raw radar,2,28
+weave,15,27,Least squares,7,28
+weave,15,27,Kalman,4,28
+weave,15,27,IMM,5,28
+weave,15,27,GRU,0,28
+weave,15,27,RL trigger,0,21
+weave,15,28,Raw radar,1,28
+weave,15,28,Least squares,7,28
+weave,15,28,Kalman,4,28
+weave,15,28,IMM,3,28
+weave,15,28,GRU,1,28
+weave,15,28,RL trigger,0,20
+weave,15,29,Raw radar,2,28
+weave,15,29,Least squares,7,28
+weave,15,29,Kalman,5,28
+weave,15,29,IMM,5,28
+weave,15,29,GRU,1,28
+weave,15,29,RL trigger,1,21
+weave,15,30,Raw radar,2,28
+weave,15,30,Least squares,8,28
+weave,15,30,Kalman,4,28
+weave,15,30,IMM,6,28
+weave,15,30,GRU,1,28
+weave,15,30,RL trigger,2,21
+weave,40,1,Raw radar,1,28
+weave,40,1,Least squares,7,28
+weave,40,1,Kalman,5,28
+weave,40,1,IMM,5,28
+weave,40,1,GRU,1,28
+weave,40,1,RL trigger,0,8
+weave,40,2,Raw radar,1,28
+weave,40,2,Least squares,8,28
+weave,40,2,Kalman,6,28
+weave,40,2,IMM,6,28
+weave,40,2,GRU,0,28
+weave,40,2,RL trigger,0,7
+weave,40,3,Raw radar,1,28
+weave,40,3,Least squares,5,28
+weave,40,3,Kalman,5,28
+weave,40,3,IMM,4,28
+weave,40,3,GRU,0,28
+weave,40,3,RL trigger,0,8
+weave,40,4,Raw radar,0,28
+weave,40,4,Least squares,7,28
+weave,40,4,Kalman,6,28
+weave,40,4,IMM,5,28
+weave,40,4,GRU,0,28
+weave,40,4,RL trigger,0,7
+weave,40,5,Raw radar,2,28
+weave,40,5,Least squares,8,28
+weave,40,5,Kalman,4,28
+weave,40,5,IMM,3,28
+weave,40,5,GRU,0,28
+weave,40,5,RL trigger,0,8
+weave,40,6,Raw radar,0,28
+weave,40,6,Least squares,4,28
+weave,40,6,Kalman,4,28
+weave,40,6,IMM,4,28
+weave,40,6,GRU,0,28
+weave,40,6,RL trigger,0,5
+weave,40,7,Raw radar,2,28
+weave,40,7,Least squares,6,28
+weave,40,7,Kalman,6,28
+weave,40,7,IMM,5,28
+weave,40,7,GRU,0,28
+weave,40,7,RL trigger,0,6
+weave,40,8,Raw radar,1,28
+weave,40,8,Least squares,9,28
+weave,40,8,Kalman,4,28
+weave,40,8,IMM,4,28
+weave,40,8,GRU,0,28
+weave,40,8,RL trigger,0,8
+weave,40,9,Raw radar,1,28
+weave,40,9,Least squares,8,28
+weave,40,9,Kalman,7,28
+weave,40,9,IMM,6,28
+weave,40,9,GRU,0,28
+weave,40,9,RL trigger,0,8
+weave,40,10,Raw radar,2,28
+weave,40,10,Least squares,8,28
+weave,40,10,Kalman,5,28
+weave,40,10,IMM,4,28
+weave,40,10,GRU,0,28
+weave,40,10,RL trigger,0,9
+weave,40,11,Raw radar,2,28
+weave,40,11,Least squares,7,28
+weave,40,11,Kalman,4,28
+weave,40,11,IMM,4,28
+weave,40,11,GRU,0,28
+weave,40,11,RL trigger,0,8
+weave,40,12,Raw radar,0,28
+weave,40,12,Least squares,6,28
+weave,40,12,Kalman,6,28
+weave,40,12,IMM,5,28
+weave,40,12,GRU,0,28
+weave,40,12,RL trigger,0,9
+weave,40,13,Raw radar,3,28
+weave,40,13,Least squares,9,28
+weave,40,13,Kalman,7,28
+weave,40,13,IMM,6,28
+weave,40,13,GRU,0,28
+weave,40,13,RL trigger,0,9
+weave,40,14,Raw radar,3,28
+weave,40,14,Least squares,8,28
+weave,40,14,Kalman,6,28
+weave,40,14,IMM,5,28
+weave,40,14,GRU,0,28
+weave,40,14,RL trigger,0,9
+weave,40,15,Raw radar,2,28
+weave,40,15,Least squares,9,28
+weave,40,15,Kalman,5,28
+weave,40,15,IMM,5,28
+weave,40,15,GRU,0,28
+weave,40,15,RL trigger,0,7
+weave,40,16,Raw radar,0,28
+weave,40,16,Least squares,6,28
+weave,40,16,Kalman,6,28
+weave,40,16,IMM,4,28
+weave,40,16,GRU,1,28
+weave,40,16,RL trigger,0,11
+weave,40,17,Raw radar,0,28
+weave,40,17,Least squares,7,28
+weave,40,17,Kalman,6,28
+weave,40,17,IMM,6,28
+weave,40,17,GRU,0,28
+weave,40,17,RL trigger,0,8
+weave,40,18,Raw radar,2,28
+weave,40,18,Least squares,6,28
+weave,40,18,Kalman,3,28
+weave,40,18,IMM,3,28
+weave,40,18,GRU,0,28
+weave,40,18,RL trigger,0,10
+weave,40,19,Raw radar,1,28
+weave,40,19,Least squares,6,28
+weave,40,19,Kalman,5,28
+weave,40,19,IMM,5,28
+weave,40,19,GRU,0,28
+weave,40,19,RL trigger,0,7
+weave,40,20,Raw radar,2,28
+weave,40,20,Least squares,6,28
+weave,40,20,Kalman,6,28
+weave,40,20,IMM,4,28
+weave,40,20,GRU,0,28
+weave,40,20,RL trigger,0,8
+weave,40,21,Raw radar,3,28
+weave,40,21,Least squares,9,28
+weave,40,21,Kalman,7,28
+weave,40,21,IMM,7,28
+weave,40,21,GRU,0,28
+weave,40,21,RL trigger,0,10
+weave,40,22,Raw radar,2,28
+weave,40,22,Least squares,7,28
+weave,40,22,Kalman,3,28
+weave,40,22,IMM,3,28
+weave,40,22,GRU,0,28
+weave,40,22,RL trigger,0,8
+weave,40,23,Raw radar,0,28
+weave,40,23,Least squares,6,28
+weave,40,23,Kalman,7,28
+weave,40,23,IMM,7,28
+weave,40,23,GRU,0,28
+weave,40,23,RL trigger,0,7
+weave,40,24,Raw radar,2,28
+weave,40,24,Least squares,9,28
+weave,40,24,Kalman,7,28
+weave,40,24,IMM,7,28
+weave,40,24,GRU,1,28
+weave,40,24,RL trigger,0,7
+weave,40,25,Raw radar,1,28
+weave,40,25,Least squares,8,28
+weave,40,25,Kalman,7,28
+weave,40,25,IMM,7,28
+weave,40,25,GRU,0,28
+weave,40,25,RL trigger,0,7
+weave,40,26,Raw radar,1,28
+weave,40,26,Least squares,7,28
+weave,40,26,Kalman,5,28
+weave,40,26,IMM,3,28
+weave,40,26,GRU,1,28
+weave,40,26,RL trigger,0,10
+weave,40,27,Raw radar,2,28
+weave,40,27,Least squares,7,28
+weave,40,27,Kalman,4,28
+weave,40,27,IMM,3,28
+weave,40,27,GRU,0,28
+weave,40,27,RL trigger,0,11
+weave,40,28,Raw radar,2,28
+weave,40,28,Least squares,8,28
+weave,40,28,Kalman,5,28
+weave,40,28,IMM,5,28
+weave,40,28,GRU,1,28
+weave,40,28,RL trigger,0,9
+weave,40,29,Raw radar,0,28
+weave,40,29,Least squares,6,28
+weave,40,29,Kalman,5,28
+weave,40,29,IMM,5,28
+weave,40,29,GRU,1,28
+weave,40,29,RL trigger,0,9
+weave,40,30,Raw radar,1,28
+weave,40,30,Least squares,6,28
+weave,40,30,Kalman,6,28
+weave,40,30,IMM,6,28
+weave,40,30,GRU,0,28
+weave,40,30,RL trigger,0,8
+weave,60,1,Raw radar,1,28
+weave,60,1,Least squares,7,28
+weave,60,1,Kalman,5,28
+weave,60,1,IMM,5,28
+weave,60,1,GRU,0,28
+weave,60,1,RL trigger,0,10
+weave,60,2,Raw radar,0,28
+weave,60,2,Least squares,6,28
+weave,60,2,Kalman,8,28
+weave,60,2,IMM,6,28
+weave,60,2,GRU,1,28
+weave,60,2,RL trigger,0,5
+weave,60,3,Raw radar,1,28
+weave,60,3,Least squares,5,28
+weave,60,3,Kalman,5,28
+weave,60,3,IMM,4,28
+weave,60,3,GRU,0,28
+weave,60,3,RL trigger,0,5
+weave,60,4,Raw radar,0,28
+weave,60,4,Least squares,7,28
+weave,60,4,Kalman,5,28
+weave,60,4,IMM,6,28
+weave,60,4,GRU,0,28
+weave,60,4,RL trigger,0,3
+weave,60,5,Raw radar,2,28
+weave,60,5,Least squares,8,28
+weave,60,5,Kalman,6,28
+weave,60,5,IMM,6,28
+weave,60,5,GRU,1,28
+weave,60,5,RL trigger,0,3
+weave,60,6,Raw radar,0,28
+weave,60,6,Least squares,4,28
+weave,60,6,Kalman,4,28
+weave,60,6,IMM,4,28
+weave,60,6,GRU,0,28
+weave,60,6,RL trigger,0,4
+weave,60,7,Raw radar,3,28
+weave,60,7,Least squares,6,28
+weave,60,7,Kalman,6,28
+weave,60,7,IMM,6,28
+weave,60,7,GRU,0,28
+weave,60,7,RL trigger,0,3
+weave,60,8,Raw radar,1,28
+weave,60,8,Least squares,7,28
+weave,60,8,Kalman,7,28
+weave,60,8,IMM,6,28
+weave,60,8,GRU,0,28
+weave,60,8,RL trigger,0,6
+weave,60,9,Raw radar,2,28
+weave,60,9,Least squares,8,28
+weave,60,9,Kalman,6,28
+weave,60,9,IMM,5,28
+weave,60,9,GRU,0,28
+weave,60,9,RL trigger,0,4
+weave,60,10,Raw radar,1,28
+weave,60,10,Least squares,6,28
+weave,60,10,Kalman,5,28
+weave,60,10,IMM,5,28
+weave,60,10,GRU,0,28
+weave,60,10,RL trigger,0,3
+weave,60,11,Raw radar,1,28
+weave,60,11,Least squares,3,28
+weave,60,11,Kalman,4,28
+weave,60,11,IMM,4,28
+weave,60,11,GRU,2,28
+weave,60,11,RL trigger,0,5
+weave,60,12,Raw radar,0,28
+weave,60,12,Least squares,7,28
+weave,60,12,Kalman,6,28
+weave,60,12,IMM,6,28
+weave,60,12,GRU,0,28
+weave,60,12,RL trigger,0,4
+weave,60,13,Raw radar,3,28
+weave,60,13,Least squares,9,28
+weave,60,13,Kalman,6,28
+weave,60,13,IMM,6,28
+weave,60,13,GRU,0,28
+weave,60,13,RL trigger,0,4
+weave,60,14,Raw radar,1,28
+weave,60,14,Least squares,8,28
+weave,60,14,Kalman,5,28
+weave,60,14,IMM,5,28
+weave,60,14,GRU,0,28
+weave,60,14,RL trigger,0,3
+weave,60,15,Raw radar,1,28
+weave,60,15,Least squares,9,28
+weave,60,15,Kalman,6,28
+weave,60,15,IMM,5,28
+weave,60,15,GRU,0,28
+weave,60,15,RL trigger,0,3
+weave,60,16,Raw radar,0,28
+weave,60,16,Least squares,7,28
+weave,60,16,Kalman,5,28
+weave,60,16,IMM,6,28
+weave,60,16,GRU,0,28
+weave,60,16,RL trigger,0,3
+weave,60,17,Raw radar,0,28
+weave,60,17,Least squares,7,28
+weave,60,17,Kalman,8,28
+weave,60,17,IMM,6,28
+weave,60,17,GRU,0,28
+weave,60,17,RL trigger,0,4
+weave,60,18,Raw radar,1,28
+weave,60,18,Least squares,6,28
+weave,60,18,Kalman,4,28
+weave,60,18,IMM,3,28
+weave,60,18,GRU,0,28
+weave,60,18,RL trigger,0,4
+weave,60,19,Raw radar,1,28
+weave,60,19,Least squares,5,28
+weave,60,19,Kalman,5,28
+weave,60,19,IMM,5,28
+weave,60,19,GRU,0,28
+weave,60,19,RL trigger,0,2
+weave,60,20,Raw radar,1,28
+weave,60,20,Least squares,6,28
+weave,60,20,Kalman,4,28
+weave,60,20,IMM,4,28
+weave,60,20,GRU,1,28
+weave,60,20,RL trigger,0,2
+weave,60,21,Raw radar,1,28
+weave,60,21,Least squares,9,28
+weave,60,21,Kalman,8,28
+weave,60,21,IMM,8,28
+weave,60,21,GRU,0,28
+weave,60,21,RL trigger,0,7
+weave,60,22,Raw radar,1,28
+weave,60,22,Least squares,6,28
+weave,60,22,Kalman,3,28
+weave,60,22,IMM,2,28
+weave,60,22,GRU,0,28
+weave,60,22,RL trigger,0,5
+weave,60,23,Raw radar,0,28
+weave,60,23,Least squares,6,28
+weave,60,23,Kalman,8,28
+weave,60,23,IMM,7,28
+weave,60,23,GRU,0,28
+weave,60,23,RL trigger,0,4
+weave,60,24,Raw radar,2,28
+weave,60,24,Least squares,7,28
+weave,60,24,Kalman,6,28
+weave,60,24,IMM,6,28
+weave,60,24,GRU,1,28
+weave,60,24,RL trigger,0,5
+weave,60,25,Raw radar,1,28
+weave,60,25,Least squares,7,28
+weave,60,25,Kalman,7,28
+weave,60,25,IMM,7,28
+weave,60,25,GRU,0,28
+weave,60,25,RL trigger,0,7
+weave,60,26,Raw radar,0,28
+weave,60,26,Least squares,6,28
+weave,60,26,Kalman,4,28
+weave,60,26,IMM,3,28
+weave,60,26,GRU,0,28
+weave,60,26,RL trigger,0,4
+weave,60,27,Raw radar,1,28
+weave,60,27,Least squares,6,28
+weave,60,27,Kalman,4,28
+weave,60,27,IMM,4,28
+weave,60,27,GRU,0,28
+weave,60,27,RL trigger,0,6
+weave,60,28,Raw radar,1,28
+weave,60,28,Least squares,7,28
+weave,60,28,Kalman,6,28
+weave,60,28,IMM,6,28
+weave,60,28,GRU,1,28
+weave,60,28,RL trigger,0,5
+weave,60,29,Raw radar,1,28
+weave,60,29,Least squares,7,28
+weave,60,29,Kalman,5,28
+weave,60,29,IMM,5,28
+weave,60,29,GRU,1,28
+weave,60,29,RL trigger,0,6
+weave,60,30,Raw radar,1,28
+weave,60,30,Least squares,8,28
+weave,60,30,Kalman,6,28
+weave,60,30,IMM,6,28
+weave,60,30,GRU,1,28
+weave,60,30,RL trigger,0,6
+weave,80,1,Raw radar,0,28
+weave,80,1,Least squares,5,28
+weave,80,1,Kalman,4,28
+weave,80,1,IMM,5,28
+weave,80,1,GRU,0,28
+weave,80,1,RL trigger,0,2
+weave,80,2,Raw radar,0,28
+weave,80,2,Least squares,6,28
+weave,80,2,Kalman,8,28
+weave,80,2,IMM,8,28
+weave,80,2,GRU,0,28
+weave,80,2,RL trigger,0,2
+weave,80,3,Raw radar,1,28
+weave,80,3,Least squares,4,28
+weave,80,3,Kalman,5,28
+weave,80,3,IMM,4,28
+weave,80,3,GRU,0,28
+weave,80,3,RL trigger,0,1
+weave,80,4,Raw radar,0,28
+weave,80,4,Least squares,7,28
+weave,80,4,Kalman,5,28
+weave,80,4,IMM,6,28
+weave,80,4,GRU,0,28
+weave,80,4,RL trigger,0,1
+weave,80,5,Raw radar,2,28
+weave,80,5,Least squares,8,28
+weave,80,5,Kalman,6,28
+weave,80,5,IMM,6,28
+weave,80,5,GRU,0,28
+weave,80,5,RL trigger,0,2
+weave,80,6,Raw radar,0,28
+weave,80,6,Least squares,4,28
+weave,80,6,Kalman,3,28
+weave,80,6,IMM,3,28
+weave,80,6,GRU,0,28
+weave,80,6,RL trigger,0,2
+weave,80,7,Raw radar,1,28
+weave,80,7,Least squares,6,28
+weave,80,7,Kalman,7,28
+weave,80,7,IMM,6,28
+weave,80,7,GRU,0,28
+weave,80,7,RL trigger,0,1
+weave,80,8,Raw radar,1,28
+weave,80,8,Least squares,6,28
+weave,80,8,Kalman,6,28
+weave,80,8,IMM,5,28
+weave,80,8,GRU,0,28
+weave,80,8,RL trigger,0,3
+weave,80,9,Raw radar,1,28
+weave,80,9,Least squares,9,28
+weave,80,9,Kalman,5,28
+weave,80,9,IMM,5,28
+weave,80,9,GRU,0,28
+weave,80,9,RL trigger,0,1
+weave,80,10,Raw radar,1,28
+weave,80,10,Least squares,6,28
+weave,80,10,Kalman,5,28
+weave,80,10,IMM,5,28
+weave,80,10,GRU,0,28
+weave,80,10,RL trigger,0,2
+weave,80,11,Raw radar,1,28
+weave,80,11,Least squares,3,28
+weave,80,11,Kalman,4,28
+weave,80,11,IMM,4,28
+weave,80,11,GRU,1,28
+weave,80,11,RL trigger,0,3
+weave,80,12,Raw radar,1,28
+weave,80,12,Least squares,9,28
+weave,80,12,Kalman,5,28
+weave,80,12,IMM,5,28
+weave,80,12,GRU,0,28
+weave,80,12,RL trigger,0,1
+weave,80,13,Raw radar,2,28
+weave,80,13,Least squares,8,28
+weave,80,13,Kalman,8,28
+weave,80,13,IMM,8,28
+weave,80,13,GRU,0,28
+weave,80,13,RL trigger,0,1
+weave,80,14,Raw radar,0,28
+weave,80,14,Least squares,7,28
+weave,80,14,Kalman,5,28
+weave,80,14,IMM,5,28
+weave,80,14,GRU,0,28
+weave,80,14,RL trigger,0,2
+weave,80,15,Raw radar,1,28
+weave,80,15,Least squares,9,28
+weave,80,15,Kalman,5,28
+weave,80,15,IMM,5,28
+weave,80,15,GRU,0,28
+weave,80,15,RL trigger,0,1
+weave,80,16,Raw radar,2,28
+weave,80,16,Least squares,7,28
+weave,80,16,Kalman,5,28
+weave,80,16,IMM,5,28
+weave,80,16,GRU,0,28
+weave,80,16,RL trigger,0,2
+weave,80,17,Raw radar,0,28
+weave,80,17,Least squares,6,28
+weave,80,17,Kalman,8,28
+weave,80,17,IMM,8,28
+weave,80,17,GRU,1,28
+weave,80,17,RL trigger,0,2
+weave,80,18,Raw radar,0,28
+weave,80,18,Least squares,5,28
+weave,80,18,Kalman,3,28
+weave,80,18,IMM,3,28
+weave,80,18,GRU,0,28
+weave,80,18,RL trigger,0,1
+weave,80,19,Raw radar,0,28
+weave,80,19,Least squares,5,28
+weave,80,19,Kalman,5,28
+weave,80,19,IMM,5,28
+weave,80,19,GRU,1,28
+weave,80,19,RL trigger,0,0
+weave,80,20,Raw radar,0,28
+weave,80,20,Least squares,6,28
+weave,80,20,Kalman,4,28
+weave,80,20,IMM,4,28
+weave,80,20,GRU,1,28
+weave,80,20,RL trigger,0,0
+weave,80,21,Raw radar,1,28
+weave,80,21,Least squares,8,28
+weave,80,21,Kalman,9,28
+weave,80,21,IMM,8,28
+weave,80,21,GRU,1,28
+weave,80,21,RL trigger,0,2
+weave,80,22,Raw radar,2,28
+weave,80,22,Least squares,4,28
+weave,80,22,Kalman,3,28
+weave,80,22,IMM,3,28
+weave,80,22,GRU,1,28
+weave,80,22,RL trigger,0,1
+weave,80,23,Raw radar,0,28
+weave,80,23,Least squares,7,28
+weave,80,23,Kalman,7,28
+weave,80,23,IMM,7,28
+weave,80,23,GRU,0,28
+weave,80,23,RL trigger,0,2
+weave,80,24,Raw radar,0,28
+weave,80,24,Least squares,5,28
+weave,80,24,Kalman,5,28
+weave,80,24,IMM,5,28
+weave,80,24,GRU,0,28
+weave,80,24,RL trigger,0,0
+weave,80,25,Raw radar,1,28
+weave,80,25,Least squares,7,28
+weave,80,25,Kalman,7,28
+weave,80,25,IMM,7,28
+weave,80,25,GRU,0,28
+weave,80,25,RL trigger,0,3
+weave,80,26,Raw radar,0,28
+weave,80,26,Least squares,6,28
+weave,80,26,Kalman,3,28
+weave,80,26,IMM,3,28
+weave,80,26,GRU,0,28
+weave,80,26,RL trigger,0,0
+weave,80,27,Raw radar,2,28
+weave,80,27,Least squares,5,28
+weave,80,27,Kalman,5,28
+weave,80,27,IMM,5,28
+weave,80,27,GRU,0,28
+weave,80,27,RL trigger,0,2
+weave,80,28,Raw radar,0,28
+weave,80,28,Least squares,6,28
+weave,80,28,Kalman,4,28
+weave,80,28,IMM,4,28
+weave,80,28,GRU,0,28
+weave,80,28,RL trigger,0,3
+weave,80,29,Raw radar,0,28
+weave,80,29,Least squares,6,28
+weave,80,29,Kalman,5,28
+weave,80,29,IMM,5,28
+weave,80,29,GRU,0,28
+weave,80,29,RL trigger,0,2
+weave,80,30,Raw radar,0,28
+weave,80,30,Least squares,8,28
+weave,80,30,Kalman,9,28
+weave,80,30,IMM,8,28
+weave,80,30,GRU,0,28
+weave,80,30,RL trigger,0,2
+weave,100,1,Raw radar,0,28
+weave,100,1,Least squares,5,28
+weave,100,1,Kalman,5,28
+weave,100,1,IMM,6,28
+weave,100,1,GRU,0,28
+weave,100,1,RL trigger,0,1
+weave,100,2,Raw radar,0,28
+weave,100,2,Least squares,4,28
+weave,100,2,Kalman,7,28
+weave,100,2,IMM,7,28
+weave,100,2,GRU,0,28
+weave,100,2,RL trigger,0,1
+weave,100,3,Raw radar,0,28
+weave,100,3,Least squares,3,28
+weave,100,3,Kalman,6,28
+weave,100,3,IMM,6,28
+weave,100,3,GRU,0,28
+weave,100,3,RL trigger,0,1
+weave,100,4,Raw radar,1,28
+weave,100,4,Least squares,7,28
+weave,100,4,Kalman,6,28
+weave,100,4,IMM,7,28
+weave,100,4,GRU,0,28
+weave,100,4,RL trigger,0,1
+weave,100,5,Raw radar,2,28
+weave,100,5,Least squares,6,28
+weave,100,5,Kalman,6,28
+weave,100,5,IMM,6,28
+weave,100,5,GRU,0,28
+weave,100,5,RL trigger,0,2
+weave,100,6,Raw radar,0,28
+weave,100,6,Least squares,4,28
+weave,100,6,Kalman,3,28
+weave,100,6,IMM,3,28
+weave,100,6,GRU,0,28
+weave,100,6,RL trigger,0,1
+weave,100,7,Raw radar,1,28
+weave,100,7,Least squares,4,28
+weave,100,7,Kalman,7,28
+weave,100,7,IMM,7,28
+weave,100,7,GRU,0,28
+weave,100,7,RL trigger,0,0
+weave,100,8,Raw radar,1,28
+weave,100,8,Least squares,1,28
+weave,100,8,Kalman,5,28
+weave,100,8,IMM,5,28
+weave,100,8,GRU,0,28
+weave,100,8,RL trigger,0,0
+weave,100,9,Raw radar,0,28
+weave,100,9,Least squares,8,28
+weave,100,9,Kalman,5,28
+weave,100,9,IMM,5,28
+weave,100,9,GRU,0,28
+weave,100,9,RL trigger,0,1
+weave,100,10,Raw radar,1,28
+weave,100,10,Least squares,7,28
+weave,100,10,Kalman,6,28
+weave,100,10,IMM,6,28
+weave,100,10,GRU,0,28
+weave,100,10,RL trigger,0,0
+weave,100,11,Raw radar,0,28
+weave,100,11,Least squares,2,28
+weave,100,11,Kalman,3,28
+weave,100,11,IMM,3,28
+weave,100,11,GRU,0,28
+weave,100,11,RL trigger,0,2
+weave,100,12,Raw radar,1,28
+weave,100,12,Least squares,7,28
+weave,100,12,Kalman,5,28
+weave,100,12,IMM,5,28
+weave,100,12,GRU,0,28
+weave,100,12,RL trigger,0,0
+weave,100,13,Raw radar,1,28
+weave,100,13,Least squares,8,28
+weave,100,13,Kalman,8,28
+weave,100,13,IMM,8,28
+weave,100,13,GRU,2,28
+weave,100,13,RL trigger,0,1
+weave,100,14,Raw radar,0,28
+weave,100,14,Least squares,7,28
+weave,100,14,Kalman,4,28
+weave,100,14,IMM,3,28
+weave,100,14,GRU,0,28
+weave,100,14,RL trigger,0,0
+weave,100,15,Raw radar,1,28
+weave,100,15,Least squares,8,28
+weave,100,15,Kalman,6,28
+weave,100,15,IMM,5,28
+weave,100,15,GRU,0,28
+weave,100,15,RL trigger,0,2
+weave,100,16,Raw radar,2,28
+weave,100,16,Least squares,8,28
+weave,100,16,Kalman,8,28
+weave,100,16,IMM,6,28
+weave,100,16,GRU,0,28
+weave,100,16,RL trigger,0,1
+weave,100,17,Raw radar,0,28
+weave,100,17,Least squares,5,28
+weave,100,17,Kalman,8,28
+weave,100,17,IMM,8,28
+weave,100,17,GRU,0,28
+weave,100,17,RL trigger,0,1
+weave,100,18,Raw radar,0,28
+weave,100,18,Least squares,5,28
+weave,100,18,Kalman,4,28
+weave,100,18,IMM,4,28
+weave,100,18,GRU,0,28
+weave,100,18,RL trigger,0,1
+weave,100,19,Raw radar,0,28
+weave,100,19,Least squares,5,28
+weave,100,19,Kalman,5,28
+weave,100,19,IMM,5,28
+weave,100,19,GRU,0,28
+weave,100,19,RL trigger,0,0
+weave,100,20,Raw radar,0,28
+weave,100,20,Least squares,4,28
+weave,100,20,Kalman,4,28
+weave,100,20,IMM,4,28
+weave,100,20,GRU,0,28
+weave,100,20,RL trigger,0,0
+weave,100,21,Raw radar,0,28
+weave,100,21,Least squares,7,28
+weave,100,21,Kalman,8,28
+weave,100,21,IMM,9,28
+weave,100,21,GRU,0,28
+weave,100,21,RL trigger,0,0
+weave,100,22,Raw radar,1,28
+weave,100,22,Least squares,4,28
+weave,100,22,Kalman,3,28
+weave,100,22,IMM,4,28
+weave,100,22,GRU,0,28
+weave,100,22,RL trigger,0,0
+weave,100,23,Raw radar,0,28
+weave,100,23,Least squares,6,28
+weave,100,23,Kalman,7,28
+weave,100,23,IMM,8,28
+weave,100,23,GRU,0,28
+weave,100,23,RL trigger,0,1
+weave,100,24,Raw radar,1,28
+weave,100,24,Least squares,3,28
+weave,100,24,Kalman,5,28
+weave,100,24,IMM,4,28
+weave,100,24,GRU,0,28
+weave,100,24,RL trigger,0,0
+weave,100,25,Raw radar,1,28
+weave,100,25,Least squares,7,28
+weave,100,25,Kalman,7,28
+weave,100,25,IMM,6,28
+weave,100,25,GRU,0,28
+weave,100,25,RL trigger,0,2
+weave,100,26,Raw radar,0,28
+weave,100,26,Least squares,3,28
+weave,100,26,Kalman,5,28
+weave,100,26,IMM,5,28
+weave,100,26,GRU,0,28
+weave,100,26,RL trigger,0,1
+weave,100,27,Raw radar,2,28
+weave,100,27,Least squares,4,28
+weave,100,27,Kalman,3,28
+weave,100,27,IMM,4,28
+weave,100,27,GRU,0,28
+weave,100,27,RL trigger,0,1
+weave,100,28,Raw radar,0,28
+weave,100,28,Least squares,6,28
+weave,100,28,Kalman,5,28
+weave,100,28,IMM,7,28
+weave,100,28,GRU,0,28
+weave,100,28,RL trigger,0,1
+weave,100,29,Raw radar,0,28
+weave,100,29,Least squares,6,28
+weave,100,29,Kalman,5,28
+weave,100,29,IMM,5,28
+weave,100,29,GRU,0,28
+weave,100,29,RL trigger,0,2
+weave,100,30,Raw radar,0,28
+weave,100,30,Least squares,8,28
+weave,100,30,Kalman,9,28
+weave,100,30,IMM,10,28
+weave,100,30,GRU,0,28
+weave,100,30,RL trigger,0,0
+random_search,15,1,Raw radar,0,16
+random_search,15,1,Least squares,1,16
+random_search,15,1,Kalman,0,16
+random_search,15,1,IMM,1,16
+random_search,15,1,GRU,1,16
+random_search,15,1,RL trigger,1,13
+random_search,15,2,Raw radar,0,16
+random_search,15,2,Least squares,1,16
+random_search,15,2,Kalman,1,16
+random_search,15,2,IMM,1,16
+random_search,15,2,GRU,0,16
+random_search,15,2,RL trigger,0,12
+random_search,15,3,Raw radar,0,16
+random_search,15,3,Least squares,1,16
+random_search,15,3,Kalman,1,16
+random_search,15,3,IMM,1,16
+random_search,15,3,GRU,0,16
+random_search,15,3,RL trigger,0,12
+random_search,15,4,Raw radar,0,16
+random_search,15,4,Least squares,2,16
+random_search,15,4,Kalman,2,16
+random_search,15,4,IMM,2,16
+random_search,15,4,GRU,0,16
+random_search,15,4,RL trigger,0,12
+random_search,15,5,Raw radar,0,16
+random_search,15,5,Least squares,2,16
+random_search,15,5,Kalman,3,16
+random_search,15,5,IMM,3,16
+random_search,15,5,GRU,0,16
+random_search,15,5,RL trigger,0,12
+random_search,15,6,Raw radar,0,16
+random_search,15,6,Least squares,2,16
+random_search,15,6,Kalman,3,16
+random_search,15,6,IMM,3,16
+random_search,15,6,GRU,1,16
+random_search,15,6,RL trigger,0,13
+random_search,15,7,Raw radar,0,16
+random_search,15,7,Least squares,1,16
+random_search,15,7,Kalman,1,16
+random_search,15,7,IMM,2,16
+random_search,15,7,GRU,0,16
+random_search,15,7,RL trigger,1,12
+random_search,15,8,Raw radar,0,16
+random_search,15,8,Least squares,1,16
+random_search,15,8,Kalman,2,16
+random_search,15,8,IMM,2,16
+random_search,15,8,GRU,0,16
+random_search,15,8,RL trigger,0,13
+random_search,15,9,Raw radar,0,16
+random_search,15,9,Least squares,1,16
+random_search,15,9,Kalman,2,16
+random_search,15,9,IMM,2,16
+random_search,15,9,GRU,0,16
+random_search,15,9,RL trigger,0,12
+random_search,15,10,Raw radar,0,16
+random_search,15,10,Least squares,1,16
+random_search,15,10,Kalman,1,16
+random_search,15,10,IMM,2,16
+random_search,15,10,GRU,0,16
+random_search,15,10,RL trigger,0,13
+random_search,15,11,Raw radar,0,16
+random_search,15,11,Least squares,2,16
+random_search,15,11,Kalman,3,16
+random_search,15,11,IMM,3,16
+random_search,15,11,GRU,0,16
+random_search,15,11,RL trigger,0,12
+random_search,15,12,Raw radar,0,16
+random_search,15,12,Least squares,1,16
+random_search,15,12,Kalman,1,16
+random_search,15,12,IMM,1,16
+random_search,15,12,GRU,1,16
+random_search,15,12,RL trigger,0,12
+random_search,15,13,Raw radar,0,16
+random_search,15,13,Least squares,2,16
+random_search,15,13,Kalman,2,16
+random_search,15,13,IMM,2,16
+random_search,15,13,GRU,0,16
+random_search,15,13,RL trigger,1,12
+random_search,15,14,Raw radar,0,16
+random_search,15,14,Least squares,1,16
+random_search,15,14,Kalman,1,16
+random_search,15,14,IMM,2,16
+random_search,15,14,GRU,2,16
+random_search,15,14,RL trigger,0,12
+random_search,15,15,Raw radar,0,16
+random_search,15,15,Least squares,3,16
+random_search,15,15,Kalman,2,16
+random_search,15,15,IMM,3,16
+random_search,15,15,GRU,1,16
+random_search,15,15,RL trigger,1,13
+random_search,15,16,Raw radar,0,16
+random_search,15,16,Least squares,0,16
+random_search,15,16,Kalman,0,16
+random_search,15,16,IMM,1,16
+random_search,15,16,GRU,1,16
+random_search,15,16,RL trigger,0,12
+random_search,15,17,Raw radar,0,16
+random_search,15,17,Least squares,0,16
+random_search,15,17,Kalman,0,16
+random_search,15,17,IMM,1,16
+random_search,15,17,GRU,0,16
+random_search,15,17,RL trigger,0,12
+random_search,15,18,Raw radar,0,16
+random_search,15,18,Least squares,1,16
+random_search,15,18,Kalman,1,16
+random_search,15,18,IMM,2,16
+random_search,15,18,GRU,1,16
+random_search,15,18,RL trigger,0,12
+random_search,15,19,Raw radar,0,16
+random_search,15,19,Least squares,0,16
+random_search,15,19,Kalman,0,16
+random_search,15,19,IMM,1,16
+random_search,15,19,GRU,0,16
+random_search,15,19,RL trigger,0,12
+random_search,15,20,Raw radar,0,16
+random_search,15,20,Least squares,1,16
+random_search,15,20,Kalman,1,16
+random_search,15,20,IMM,1,16
+random_search,15,20,GRU,0,16
+random_search,15,20,RL trigger,0,13
+random_search,15,21,Raw radar,0,16
+random_search,15,21,Least squares,1,16
+random_search,15,21,Kalman,1,16
+random_search,15,21,IMM,1,16
+random_search,15,21,GRU,0,16
+random_search,15,21,RL trigger,0,13
+random_search,15,22,Raw radar,0,16
+random_search,15,22,Least squares,1,16
+random_search,15,22,Kalman,2,16
+random_search,15,22,IMM,2,16
+random_search,15,22,GRU,2,16
+random_search,15,22,RL trigger,0,12
+random_search,15,23,Raw radar,0,16
+random_search,15,23,Least squares,1,16
+random_search,15,23,Kalman,2,16
+random_search,15,23,IMM,2,16
+random_search,15,23,GRU,1,16
+random_search,15,23,RL trigger,1,13
+random_search,15,24,Raw radar,0,16
+random_search,15,24,Least squares,0,16
+random_search,15,24,Kalman,0,16
+random_search,15,24,IMM,0,16
+random_search,15,24,GRU,0,16
+random_search,15,24,RL trigger,0,13
+random_search,15,25,Raw radar,0,16
+random_search,15,25,Least squares,1,16
+random_search,15,25,Kalman,2,16
+random_search,15,25,IMM,2,16
+random_search,15,25,GRU,0,16
+random_search,15,25,RL trigger,0,14
+random_search,15,26,Raw radar,0,16
+random_search,15,26,Least squares,1,16
+random_search,15,26,Kalman,1,16
+random_search,15,26,IMM,1,16
+random_search,15,26,GRU,0,16
+random_search,15,26,RL trigger,0,12
+random_search,15,27,Raw radar,0,16
+random_search,15,27,Least squares,1,16
+random_search,15,27,Kalman,2,16
+random_search,15,27,IMM,2,16
+random_search,15,27,GRU,0,16
+random_search,15,27,RL trigger,0,12
+random_search,15,28,Raw radar,0,16
+random_search,15,28,Least squares,1,16
+random_search,15,28,Kalman,1,16
+random_search,15,28,IMM,1,16
+random_search,15,28,GRU,0,16
+random_search,15,28,RL trigger,0,12
+random_search,15,29,Raw radar,0,16
+random_search,15,29,Least squares,1,16
+random_search,15,29,Kalman,1,16
+random_search,15,29,IMM,2,16
+random_search,15,29,GRU,0,16
+random_search,15,29,RL trigger,0,12
+random_search,15,30,Raw radar,0,16
+random_search,15,30,Least squares,1,16
+random_search,15,30,Kalman,2,16
+random_search,15,30,IMM,2,16
+random_search,15,30,GRU,0,16
+random_search,15,30,RL trigger,0,12
+random_search,40,1,Raw radar,0,16
+random_search,40,1,Least squares,0,16
+random_search,40,1,Kalman,0,16
+random_search,40,1,IMM,0,16
+random_search,40,1,GRU,0,16
+random_search,40,1,RL trigger,1,10
+random_search,40,2,Raw radar,0,16
+random_search,40,2,Least squares,0,16
+random_search,40,2,Kalman,2,16
+random_search,40,2,IMM,2,16
+random_search,40,2,GRU,0,16
+random_search,40,2,RL trigger,0,8
+random_search,40,3,Raw radar,0,16
+random_search,40,3,Least squares,0,16
+random_search,40,3,Kalman,1,16
+random_search,40,3,IMM,1,16
+random_search,40,3,GRU,0,16
+random_search,40,3,RL trigger,0,7
+random_search,40,4,Raw radar,0,16
+random_search,40,4,Least squares,1,16
+random_search,40,4,Kalman,1,16
+random_search,40,4,IMM,2,16
+random_search,40,4,GRU,1,16
+random_search,40,4,RL trigger,1,9
+random_search,40,5,Raw radar,0,16
+random_search,40,5,Least squares,0,16
+random_search,40,5,Kalman,1,16
+random_search,40,5,IMM,1,16
+random_search,40,5,GRU,0,16
+random_search,40,5,RL trigger,0,8
+random_search,40,6,Raw radar,1,16
+random_search,40,6,Least squares,0,16
+random_search,40,6,Kalman,1,16
+random_search,40,6,IMM,1,16
+random_search,40,6,GRU,1,16
+random_search,40,6,RL trigger,1,9
+random_search,40,7,Raw radar,0,16
+random_search,40,7,Least squares,0,16
+random_search,40,7,Kalman,1,16
+random_search,40,7,IMM,1,16
+random_search,40,7,GRU,0,16
+random_search,40,7,RL trigger,0,8
+random_search,40,8,Raw radar,0,16
+random_search,40,8,Least squares,0,16
+random_search,40,8,Kalman,1,16
+random_search,40,8,IMM,1,16
+random_search,40,8,GRU,1,16
+random_search,40,8,RL trigger,0,9
+random_search,40,9,Raw radar,0,16
+random_search,40,9,Least squares,1,16
+random_search,40,9,Kalman,1,16
+random_search,40,9,IMM,2,16
+random_search,40,9,GRU,0,16
+random_search,40,9,RL trigger,1,10
+random_search,40,10,Raw radar,0,16
+random_search,40,10,Least squares,0,16
+random_search,40,10,Kalman,1,16
+random_search,40,10,IMM,1,16
+random_search,40,10,GRU,1,16
+random_search,40,10,RL trigger,1,10
+random_search,40,11,Raw radar,0,16
+random_search,40,11,Least squares,2,16
+random_search,40,11,Kalman,3,16
+random_search,40,11,IMM,3,16
+random_search,40,11,GRU,2,16
+random_search,40,11,RL trigger,1,9
+random_search,40,12,Raw radar,0,16
+random_search,40,12,Least squares,1,16
+random_search,40,12,Kalman,3,16
+random_search,40,12,IMM,3,16
+random_search,40,12,GRU,1,16
+random_search,40,12,RL trigger,1,10
+random_search,40,13,Raw radar,0,16
+random_search,40,13,Least squares,1,16
+random_search,40,13,Kalman,1,16
+random_search,40,13,IMM,2,16
+random_search,40,13,GRU,2,16
+random_search,40,13,RL trigger,1,9
+random_search,40,14,Raw radar,0,16
+random_search,40,14,Least squares,1,16
+random_search,40,14,Kalman,3,16
+random_search,40,14,IMM,3,16
+random_search,40,14,GRU,1,16
+random_search,40,14,RL trigger,2,8
+random_search,40,15,Raw radar,0,16
+random_search,40,15,Least squares,3,16
+random_search,40,15,Kalman,2,16
+random_search,40,15,IMM,2,16
+random_search,40,15,GRU,2,16
+random_search,40,15,RL trigger,1,10
+random_search,40,16,Raw radar,0,16
+random_search,40,16,Least squares,0,16
+random_search,40,16,Kalman,1,16
+random_search,40,16,IMM,1,16
+random_search,40,16,GRU,0,16
+random_search,40,16,RL trigger,1,8
+random_search,40,17,Raw radar,1,16
+random_search,40,17,Least squares,0,16
+random_search,40,17,Kalman,0,16
+random_search,40,17,IMM,0,16
+random_search,40,17,GRU,0,16
+random_search,40,17,RL trigger,2,9
+random_search,40,18,Raw radar,0,16
+random_search,40,18,Least squares,1,16
+random_search,40,18,Kalman,1,16
+random_search,40,18,IMM,1,16
+random_search,40,18,GRU,0,16
+random_search,40,18,RL trigger,1,8
+random_search,40,19,Raw radar,0,16
+random_search,40,19,Least squares,0,16
+random_search,40,19,Kalman,1,16
+random_search,40,19,IMM,1,16
+random_search,40,19,GRU,0,16
+random_search,40,19,RL trigger,0,11
+random_search,40,20,Raw radar,0,16
+random_search,40,20,Least squares,1,16
+random_search,40,20,Kalman,2,16
+random_search,40,20,IMM,2,16
+random_search,40,20,GRU,0,16
+random_search,40,20,RL trigger,0,9
+random_search,40,21,Raw radar,0,16
+random_search,40,21,Least squares,0,16
+random_search,40,21,Kalman,1,16
+random_search,40,21,IMM,1,16
+random_search,40,21,GRU,0,16
+random_search,40,21,RL trigger,0,10
+random_search,40,22,Raw radar,0,16
+random_search,40,22,Least squares,1,16
+random_search,40,22,Kalman,3,16
+random_search,40,22,IMM,2,16
+random_search,40,22,GRU,0,16
+random_search,40,22,RL trigger,2,9
+random_search,40,23,Raw radar,0,16
+random_search,40,23,Least squares,1,16
+random_search,40,23,Kalman,2,16
+random_search,40,23,IMM,2,16
+random_search,40,23,GRU,1,16
+random_search,40,23,RL trigger,0,11
+random_search,40,24,Raw radar,1,16
+random_search,40,24,Least squares,1,16
+random_search,40,24,Kalman,1,16
+random_search,40,24,IMM,1,16
+random_search,40,24,GRU,0,16
+random_search,40,24,RL trigger,0,9
+random_search,40,25,Raw radar,0,16
+random_search,40,25,Least squares,0,16
+random_search,40,25,Kalman,1,16
+random_search,40,25,IMM,1,16
+random_search,40,25,GRU,0,16
+random_search,40,25,RL trigger,1,7
+random_search,40,26,Raw radar,0,16
+random_search,40,26,Least squares,1,16
+random_search,40,26,Kalman,1,16
+random_search,40,26,IMM,1,16
+random_search,40,26,GRU,0,16
+random_search,40,26,RL trigger,0,8
+random_search,40,27,Raw radar,1,16
+random_search,40,27,Least squares,1,16
+random_search,40,27,Kalman,2,16
+random_search,40,27,IMM,2,16
+random_search,40,27,GRU,2,16
+random_search,40,27,RL trigger,0,9
+random_search,40,28,Raw radar,0,16
+random_search,40,28,Least squares,1,16
+random_search,40,28,Kalman,2,16
+random_search,40,28,IMM,2,16
+random_search,40,28,GRU,0,16
+random_search,40,28,RL trigger,0,9
+random_search,40,29,Raw radar,0,16
+random_search,40,29,Least squares,0,16
+random_search,40,29,Kalman,0,16
+random_search,40,29,IMM,1,16
+random_search,40,29,GRU,0,16
+random_search,40,29,RL trigger,1,9
+random_search,40,30,Raw radar,0,16
+random_search,40,30,Least squares,2,16
+random_search,40,30,Kalman,2,16
+random_search,40,30,IMM,3,16
+random_search,40,30,GRU,1,16
+random_search,40,30,RL trigger,0,8
+random_search,60,1,Raw radar,0,16
+random_search,60,1,Least squares,0,16
+random_search,60,1,Kalman,0,16
+random_search,60,1,IMM,0,16
+random_search,60,1,GRU,0,16
+random_search,60,1,RL trigger,0,7
+random_search,60,2,Raw radar,0,16
+random_search,60,2,Least squares,1,16
+random_search,60,2,Kalman,2,16
+random_search,60,2,IMM,1,16
+random_search,60,2,GRU,0,16
+random_search,60,2,RL trigger,0,6
+random_search,60,3,Raw radar,0,16
+random_search,60,3,Least squares,0,16
+random_search,60,3,Kalman,0,16
+random_search,60,3,IMM,2,16
+random_search,60,3,GRU,1,16
+random_search,60,3,RL trigger,2,7
+random_search,60,4,Raw radar,0,16
+random_search,60,4,Least squares,1,16
+random_search,60,4,Kalman,1,16
+random_search,60,4,IMM,1,16
+random_search,60,4,GRU,0,16
+random_search,60,4,RL trigger,0,5
+random_search,60,5,Raw radar,0,16
+random_search,60,5,Least squares,0,16
+random_search,60,5,Kalman,0,16
+random_search,60,5,IMM,0,16
+random_search,60,5,GRU,0,16
+random_search,60,5,RL trigger,0,8
+random_search,60,6,Raw radar,0,16
+random_search,60,6,Least squares,0,16
+random_search,60,6,Kalman,1,16
+random_search,60,6,IMM,2,16
+random_search,60,6,GRU,1,16
+random_search,60,6,RL trigger,0,8
+random_search,60,7,Raw radar,0,16
+random_search,60,7,Least squares,0,16
+random_search,60,7,Kalman,1,16
+random_search,60,7,IMM,1,16
+random_search,60,7,GRU,2,16
+random_search,60,7,RL trigger,1,8
+random_search,60,8,Raw radar,1,16
+random_search,60,8,Least squares,0,16
+random_search,60,8,Kalman,1,16
+random_search,60,8,IMM,1,16
+random_search,60,8,GRU,0,16
+random_search,60,8,RL trigger,0,6
+random_search,60,9,Raw radar,0,16
+random_search,60,9,Least squares,1,16
+random_search,60,9,Kalman,0,16
+random_search,60,9,IMM,0,16
+random_search,60,9,GRU,1,16
+random_search,60,9,RL trigger,0,7
+random_search,60,10,Raw radar,0,16
+random_search,60,10,Least squares,0,16
+random_search,60,10,Kalman,1,16
+random_search,60,10,IMM,1,16
+random_search,60,10,GRU,0,16
+random_search,60,10,RL trigger,0,10
+random_search,60,11,Raw radar,0,16
+random_search,60,11,Least squares,0,16
+random_search,60,11,Kalman,1,16
+random_search,60,11,IMM,1,16
+random_search,60,11,GRU,2,16
+random_search,60,11,RL trigger,0,6
+random_search,60,12,Raw radar,0,16
+random_search,60,12,Least squares,1,16
+random_search,60,12,Kalman,2,16
+random_search,60,12,IMM,2,16
+random_search,60,12,GRU,2,16
+random_search,60,12,RL trigger,1,7
+random_search,60,13,Raw radar,0,16
+random_search,60,13,Least squares,0,16
+random_search,60,13,Kalman,0,16
+random_search,60,13,IMM,0,16
+random_search,60,13,GRU,1,16
+random_search,60,13,RL trigger,1,8
+random_search,60,14,Raw radar,0,16
+random_search,60,14,Least squares,1,16
+random_search,60,14,Kalman,2,16
+random_search,60,14,IMM,2,16
+random_search,60,14,GRU,2,16
+random_search,60,14,RL trigger,0,9
+random_search,60,15,Raw radar,0,16
+random_search,60,15,Least squares,2,16
+random_search,60,15,Kalman,1,16
+random_search,60,15,IMM,1,16
+random_search,60,15,GRU,1,16
+random_search,60,15,RL trigger,1,7
+random_search,60,16,Raw radar,0,16
+random_search,60,16,Least squares,1,16
+random_search,60,16,Kalman,0,16
+random_search,60,16,IMM,1,16
+random_search,60,16,GRU,1,16
+random_search,60,16,RL trigger,1,9
+random_search,60,17,Raw radar,0,16
+random_search,60,17,Least squares,0,16
+random_search,60,17,Kalman,0,16
+random_search,60,17,IMM,0,16
+random_search,60,17,GRU,1,16
+random_search,60,17,RL trigger,0,7
+random_search,60,18,Raw radar,0,16
+random_search,60,18,Least squares,0,16
+random_search,60,18,Kalman,1,16
+random_search,60,18,IMM,1,16
+random_search,60,18,GRU,0,16
+random_search,60,18,RL trigger,0,8
+random_search,60,19,Raw radar,0,16
+random_search,60,19,Least squares,0,16
+random_search,60,19,Kalman,1,16
+random_search,60,19,IMM,1,16
+random_search,60,19,GRU,1,16
+random_search,60,19,RL trigger,1,6
+random_search,60,20,Raw radar,0,16
+random_search,60,20,Least squares,0,16
+random_search,60,20,Kalman,0,16
+random_search,60,20,IMM,0,16
+random_search,60,20,GRU,1,16
+random_search,60,20,RL trigger,0,7
+random_search,60,21,Raw radar,0,16
+random_search,60,21,Least squares,0,16
+random_search,60,21,Kalman,0,16
+random_search,60,21,IMM,0,16
+random_search,60,21,GRU,0,16
+random_search,60,21,RL trigger,0,9
+random_search,60,22,Raw radar,0,16
+random_search,60,22,Least squares,1,16
+random_search,60,22,Kalman,3,16
+random_search,60,22,IMM,2,16
+random_search,60,22,GRU,2,16
+random_search,60,22,RL trigger,0,6
+random_search,60,23,Raw radar,1,16
+random_search,60,23,Least squares,1,16
+random_search,60,23,Kalman,0,16
+random_search,60,23,IMM,0,16
+random_search,60,23,GRU,1,16
+random_search,60,23,RL trigger,0,8
+random_search,60,24,Raw radar,0,16
+random_search,60,24,Least squares,1,16
+random_search,60,24,Kalman,1,16
+random_search,60,24,IMM,1,16
+random_search,60,24,GRU,0,16
+random_search,60,24,RL trigger,0,5
+random_search,60,25,Raw radar,1,16
+random_search,60,25,Least squares,0,16
+random_search,60,25,Kalman,0,16
+random_search,60,25,IMM,1,16
+random_search,60,25,GRU,1,16
+random_search,60,25,RL trigger,1,9
+random_search,60,26,Raw radar,0,16
+random_search,60,26,Least squares,1,16
+random_search,60,26,Kalman,1,16
+random_search,60,26,IMM,1,16
+random_search,60,26,GRU,0,16
+random_search,60,26,RL trigger,1,6
+random_search,60,27,Raw radar,1,16
+random_search,60,27,Least squares,0,16
+random_search,60,27,Kalman,0,16
+random_search,60,27,IMM,1,16
+random_search,60,27,GRU,0,16
+random_search,60,27,RL trigger,0,7
+random_search,60,28,Raw radar,0,16
+random_search,60,28,Least squares,1,16
+random_search,60,28,Kalman,1,16
+random_search,60,28,IMM,1,16
+random_search,60,28,GRU,0,16
+random_search,60,28,RL trigger,0,6
+random_search,60,29,Raw radar,0,16
+random_search,60,29,Least squares,0,16
+random_search,60,29,Kalman,1,16
+random_search,60,29,IMM,1,16
+random_search,60,29,GRU,1,16
+random_search,60,29,RL trigger,1,8
+random_search,60,30,Raw radar,0,16
+random_search,60,30,Least squares,1,16
+random_search,60,30,Kalman,1,16
+random_search,60,30,IMM,1,16
+random_search,60,30,GRU,1,16
+random_search,60,30,RL trigger,0,6
+random_search,80,1,Raw radar,0,16
+random_search,80,1,Least squares,1,16
+random_search,80,1,Kalman,0,16
+random_search,80,1,IMM,0,16
+random_search,80,1,GRU,0,16
+random_search,80,1,RL trigger,0,5
+random_search,80,2,Raw radar,0,16
+random_search,80,2,Least squares,2,16
+random_search,80,2,Kalman,2,16
+random_search,80,2,IMM,2,16
+random_search,80,2,GRU,0,16
+random_search,80,2,RL trigger,0,7
+random_search,80,3,Raw radar,0,16
+random_search,80,3,Least squares,0,16
+random_search,80,3,Kalman,0,16
+random_search,80,3,IMM,2,16
+random_search,80,3,GRU,2,16
+random_search,80,3,RL trigger,0,6
+random_search,80,4,Raw radar,1,16
+random_search,80,4,Least squares,2,16
+random_search,80,4,Kalman,2,16
+random_search,80,4,IMM,2,16
+random_search,80,4,GRU,0,16
+random_search,80,4,RL trigger,0,6
+random_search,80,5,Raw radar,0,16
+random_search,80,5,Least squares,0,16
+random_search,80,5,Kalman,0,16
+random_search,80,5,IMM,0,16
+random_search,80,5,GRU,1,16
+random_search,80,5,RL trigger,1,6
+random_search,80,6,Raw radar,0,16
+random_search,80,6,Least squares,1,16
+random_search,80,6,Kalman,2,16
+random_search,80,6,IMM,2,16
+random_search,80,6,GRU,1,16
+random_search,80,6,RL trigger,2,8
+random_search,80,7,Raw radar,0,16
+random_search,80,7,Least squares,0,16
+random_search,80,7,Kalman,1,16
+random_search,80,7,IMM,1,16
+random_search,80,7,GRU,2,16
+random_search,80,7,RL trigger,1,7
+random_search,80,8,Raw radar,0,16
+random_search,80,8,Least squares,1,16
+random_search,80,8,Kalman,0,16
+random_search,80,8,IMM,1,16
+random_search,80,8,GRU,1,16
+random_search,80,8,RL trigger,1,6
+random_search,80,9,Raw radar,0,16
+random_search,80,9,Least squares,1,16
+random_search,80,9,Kalman,0,16
+random_search,80,9,IMM,0,16
+random_search,80,9,GRU,0,16
+random_search,80,9,RL trigger,0,8
+random_search,80,10,Raw radar,0,16
+random_search,80,10,Least squares,0,16
+random_search,80,10,Kalman,0,16
+random_search,80,10,IMM,0,16
+random_search,80,10,GRU,0,16
+random_search,80,10,RL trigger,0,8
+random_search,80,11,Raw radar,0,16
+random_search,80,11,Least squares,0,16
+random_search,80,11,Kalman,0,16
+random_search,80,11,IMM,0,16
+random_search,80,11,GRU,1,16
+random_search,80,11,RL trigger,0,7
+random_search,80,12,Raw radar,0,16
+random_search,80,12,Least squares,1,16
+random_search,80,12,Kalman,1,16
+random_search,80,12,IMM,1,16
+random_search,80,12,GRU,2,16
+random_search,80,12,RL trigger,1,7
+random_search,80,13,Raw radar,0,16
+random_search,80,13,Least squares,0,16
+random_search,80,13,Kalman,0,16
+random_search,80,13,IMM,0,16
+random_search,80,13,GRU,0,16
+random_search,80,13,RL trigger,1,6
+random_search,80,14,Raw radar,0,16
+random_search,80,14,Least squares,0,16
+random_search,80,14,Kalman,1,16
+random_search,80,14,IMM,1,16
+random_search,80,14,GRU,1,16
+random_search,80,14,RL trigger,1,10
+random_search,80,15,Raw radar,0,16
+random_search,80,15,Least squares,1,16
+random_search,80,15,Kalman,1,16
+random_search,80,15,IMM,1,16
+random_search,80,15,GRU,1,16
+random_search,80,15,RL trigger,0,5
+random_search,80,16,Raw radar,0,16
+random_search,80,16,Least squares,1,16
+random_search,80,16,Kalman,0,16
+random_search,80,16,IMM,0,16
+random_search,80,16,GRU,1,16
+random_search,80,16,RL trigger,1,10
+random_search,80,17,Raw radar,1,16
+random_search,80,17,Least squares,0,16
+random_search,80,17,Kalman,0,16
+random_search,80,17,IMM,0,16
+random_search,80,17,GRU,0,16
+random_search,80,17,RL trigger,0,6
+random_search,80,18,Raw radar,0,16
+random_search,80,18,Least squares,0,16
+random_search,80,18,Kalman,0,16
+random_search,80,18,IMM,1,16
+random_search,80,18,GRU,0,16
+random_search,80,18,RL trigger,1,9
+random_search,80,19,Raw radar,1,16
+random_search,80,19,Least squares,2,16
+random_search,80,19,Kalman,1,16
+random_search,80,19,IMM,1,16
+random_search,80,19,GRU,1,16
+random_search,80,19,RL trigger,0,6
+random_search,80,20,Raw radar,0,16
+random_search,80,20,Least squares,0,16
+random_search,80,20,Kalman,0,16
+random_search,80,20,IMM,0,16
+random_search,80,20,GRU,1,16
+random_search,80,20,RL trigger,0,6
+random_search,80,21,Raw radar,0,16
+random_search,80,21,Least squares,0,16
+random_search,80,21,Kalman,0,16
+random_search,80,21,IMM,0,16
+random_search,80,21,GRU,1,16
+random_search,80,21,RL trigger,0,7
+random_search,80,22,Raw radar,0,16
+random_search,80,22,Least squares,1,16
+random_search,80,22,Kalman,3,16
+random_search,80,22,IMM,3,16
+random_search,80,22,GRU,1,16
+random_search,80,22,RL trigger,0,5
+random_search,80,23,Raw radar,0,16
+random_search,80,23,Least squares,1,16
+random_search,80,23,Kalman,1,16
+random_search,80,23,IMM,1,16
+random_search,80,23,GRU,1,16
+random_search,80,23,RL trigger,0,7
+random_search,80,24,Raw radar,0,16
+random_search,80,24,Least squares,1,16
+random_search,80,24,Kalman,1,16
+random_search,80,24,IMM,1,16
+random_search,80,24,GRU,0,16
+random_search,80,24,RL trigger,0,3
+random_search,80,25,Raw radar,1,16
+random_search,80,25,Least squares,0,16
+random_search,80,25,Kalman,0,16
+random_search,80,25,IMM,0,16
+random_search,80,25,GRU,1,16
+random_search,80,25,RL trigger,1,9
+random_search,80,26,Raw radar,0,16
+random_search,80,26,Least squares,0,16
+random_search,80,26,Kalman,0,16
+random_search,80,26,IMM,0,16
+random_search,80,26,GRU,0,16
+random_search,80,26,RL trigger,0,7
+random_search,80,27,Raw radar,0,16
+random_search,80,27,Least squares,0,16
+random_search,80,27,Kalman,0,16
+random_search,80,27,IMM,0,16
+random_search,80,27,GRU,1,16
+random_search,80,27,RL trigger,0,7
+random_search,80,28,Raw radar,0,16
+random_search,80,28,Least squares,1,16
+random_search,80,28,Kalman,1,16
+random_search,80,28,IMM,1,16
+random_search,80,28,GRU,0,16
+random_search,80,28,RL trigger,0,7
+random_search,80,29,Raw radar,0,16
+random_search,80,29,Least squares,0,16
+random_search,80,29,Kalman,1,16
+random_search,80,29,IMM,1,16
+random_search,80,29,GRU,1,16
+random_search,80,29,RL trigger,1,9
+random_search,80,30,Raw radar,0,16
+random_search,80,30,Least squares,1,16
+random_search,80,30,Kalman,2,16
+random_search,80,30,IMM,1,16
+random_search,80,30,GRU,0,16
+random_search,80,30,RL trigger,0,5
+random_search,100,1,Raw radar,0,16
+random_search,100,1,Least squares,1,16
+random_search,100,1,Kalman,1,16
+random_search,100,1,IMM,0,16
+random_search,100,1,GRU,0,16
+random_search,100,1,RL trigger,0,4
+random_search,100,2,Raw radar,1,16
+random_search,100,2,Least squares,3,16
+random_search,100,2,Kalman,2,16
+random_search,100,2,IMM,2,16
+random_search,100,2,GRU,1,16
+random_search,100,2,RL trigger,3,7
+random_search,100,3,Raw radar,0,16
+random_search,100,3,Least squares,0,16
+random_search,100,3,Kalman,0,16
+random_search,100,3,IMM,1,16
+random_search,100,3,GRU,2,16
+random_search,100,3,RL trigger,1,5
+random_search,100,4,Raw radar,0,16
+random_search,100,4,Least squares,2,16
+random_search,100,4,Kalman,2,16
+random_search,100,4,IMM,2,16
+random_search,100,4,GRU,1,16
+random_search,100,4,RL trigger,0,5
+random_search,100,5,Raw radar,0,16
+random_search,100,5,Least squares,0,16
+random_search,100,5,Kalman,0,16
+random_search,100,5,IMM,0,16
+random_search,100,5,GRU,1,16
+random_search,100,5,RL trigger,1,6
+random_search,100,6,Raw radar,0,16
+random_search,100,6,Least squares,1,16
+random_search,100,6,Kalman,2,16
+random_search,100,6,IMM,2,16
+random_search,100,6,GRU,2,16
+random_search,100,6,RL trigger,2,7
+random_search,100,7,Raw radar,0,16
+random_search,100,7,Least squares,2,16
+random_search,100,7,Kalman,3,16
+random_search,100,7,IMM,3,16
+random_search,100,7,GRU,1,16
+random_search,100,7,RL trigger,1,8
+random_search,100,8,Raw radar,0,16
+random_search,100,8,Least squares,2,16
+random_search,100,8,Kalman,0,16
+random_search,100,8,IMM,2,16
+random_search,100,8,GRU,0,16
+random_search,100,8,RL trigger,0,5
+random_search,100,9,Raw radar,1,16
+random_search,100,9,Least squares,1,16
+random_search,100,9,Kalman,0,16
+random_search,100,9,IMM,0,16
+random_search,100,9,GRU,0,16
+random_search,100,9,RL trigger,0,8
+random_search,100,10,Raw radar,1,16
+random_search,100,10,Least squares,0,16
+random_search,100,10,Kalman,0,16
+random_search,100,10,IMM,0,16
+random_search,100,10,GRU,0,16
+random_search,100,10,RL trigger,0,8
+random_search,100,11,Raw radar,0,16
+random_search,100,11,Least squares,0,16
+random_search,100,11,Kalman,0,16
+random_search,100,11,IMM,0,16
+random_search,100,11,GRU,0,16
+random_search,100,11,RL trigger,0,9
+random_search,100,12,Raw radar,0,16
+random_search,100,12,Least squares,1,16
+random_search,100,12,Kalman,1,16
+random_search,100,12,IMM,1,16
+random_search,100,12,GRU,2,16
+random_search,100,12,RL trigger,1,6
+random_search,100,13,Raw radar,0,16
+random_search,100,13,Least squares,0,16
+random_search,100,13,Kalman,0,16
+random_search,100,13,IMM,0,16
+random_search,100,13,GRU,0,16
+random_search,100,13,RL trigger,0,7
+random_search,100,14,Raw radar,1,16
+random_search,100,14,Least squares,0,16
+random_search,100,14,Kalman,1,16
+random_search,100,14,IMM,1,16
+random_search,100,14,GRU,1,16
+random_search,100,14,RL trigger,1,10
+random_search,100,15,Raw radar,0,16
+random_search,100,15,Least squares,0,16
+random_search,100,15,Kalman,0,16
+random_search,100,15,IMM,0,16
+random_search,100,15,GRU,2,16
+random_search,100,15,RL trigger,0,5
+random_search,100,16,Raw radar,0,16
+random_search,100,16,Least squares,1,16
+random_search,100,16,Kalman,1,16
+random_search,100,16,IMM,1,16
+random_search,100,16,GRU,2,16
+random_search,100,16,RL trigger,1,8
+random_search,100,17,Raw radar,0,16
+random_search,100,17,Least squares,1,16
+random_search,100,17,Kalman,1,16
+random_search,100,17,IMM,1,16
+random_search,100,17,GRU,0,16
+random_search,100,17,RL trigger,0,7
+random_search,100,18,Raw radar,0,16
+random_search,100,18,Least squares,0,16
+random_search,100,18,Kalman,0,16
+random_search,100,18,IMM,0,16
+random_search,100,18,GRU,3,16
+random_search,100,18,RL trigger,2,9
+random_search,100,19,Raw radar,1,16
+random_search,100,19,Least squares,3,16
+random_search,100,19,Kalman,2,16
+random_search,100,19,IMM,2,16
+random_search,100,19,GRU,1,16
+random_search,100,19,RL trigger,0,6
+random_search,100,20,Raw radar,0,16
+random_search,100,20,Least squares,0,16
+random_search,100,20,Kalman,0,16
+random_search,100,20,IMM,0,16
+random_search,100,20,GRU,0,16
+random_search,100,20,RL trigger,0,8
+random_search,100,21,Raw radar,0,16
+random_search,100,21,Least squares,0,16
+random_search,100,21,Kalman,0,16
+random_search,100,21,IMM,0,16
+random_search,100,21,GRU,1,16
+random_search,100,21,RL trigger,0,7
+random_search,100,22,Raw radar,0,16
+random_search,100,22,Least squares,2,16
+random_search,100,22,Kalman,3,16
+random_search,100,22,IMM,3,16
+random_search,100,22,GRU,1,16
+random_search,100,22,RL trigger,0,5
+random_search,100,23,Raw radar,0,16
+random_search,100,23,Least squares,1,16
+random_search,100,23,Kalman,1,16
+random_search,100,23,IMM,1,16
+random_search,100,23,GRU,1,16
+random_search,100,23,RL trigger,1,4
+random_search,100,24,Raw radar,0,16
+random_search,100,24,Least squares,1,16
+random_search,100,24,Kalman,0,16
+random_search,100,24,IMM,0,16
+random_search,100,24,GRU,0,16
+random_search,100,24,RL trigger,0,3
+random_search,100,25,Raw radar,0,16
+random_search,100,25,Least squares,0,16
+random_search,100,25,Kalman,0,16
+random_search,100,25,IMM,0,16
+random_search,100,25,GRU,1,16
+random_search,100,25,RL trigger,1,7
+random_search,100,26,Raw radar,0,16
+random_search,100,26,Least squares,0,16
+random_search,100,26,Kalman,0,16
+random_search,100,26,IMM,0,16
+random_search,100,26,GRU,0,16
+random_search,100,26,RL trigger,0,7
+random_search,100,27,Raw radar,0,16
+random_search,100,27,Least squares,0,16
+random_search,100,27,Kalman,1,16
+random_search,100,27,IMM,0,16
+random_search,100,27,GRU,1,16
+random_search,100,27,RL trigger,0,5
+random_search,100,28,Raw radar,1,16
+random_search,100,28,Least squares,1,16
+random_search,100,28,Kalman,1,16
+random_search,100,28,IMM,1,16
+random_search,100,28,GRU,1,16
+random_search,100,28,RL trigger,0,7
+random_search,100,29,Raw radar,0,16
+random_search,100,29,Least squares,0,16
+random_search,100,29,Kalman,1,16
+random_search,100,29,IMM,0,16
+random_search,100,29,GRU,1,16
+random_search,100,29,RL trigger,2,9
+random_search,100,30,Raw radar,1,16
+random_search,100,30,Least squares,4,16
+random_search,100,30,Kalman,3,16
+random_search,100,30,IMM,3,16
+random_search,100,30,GRU,0,16
+random_search,100,30,RL trigger,0,5
+genetic,15,1,Raw radar,0,19
+genetic,15,1,Least squares,0,19
+genetic,15,1,Kalman,0,19
+genetic,15,1,IMM,0,19
+genetic,15,1,GRU,0,19
+genetic,15,1,RL trigger,1,14
+genetic,15,2,Raw radar,0,19
+genetic,15,2,Least squares,0,19
+genetic,15,2,Kalman,0,19
+genetic,15,2,IMM,0,19
+genetic,15,2,GRU,0,19
+genetic,15,2,RL trigger,0,12
+genetic,15,3,Raw radar,0,19
+genetic,15,3,Least squares,0,19
+genetic,15,3,Kalman,0,19
+genetic,15,3,IMM,0,19
+genetic,15,3,GRU,0,19
+genetic,15,3,RL trigger,0,12
+genetic,15,4,Raw radar,0,19
+genetic,15,4,Least squares,0,19
+genetic,15,4,Kalman,1,19
+genetic,15,4,IMM,1,19
+genetic,15,4,GRU,0,19
+genetic,15,4,RL trigger,0,11
+genetic,15,5,Raw radar,0,19
+genetic,15,5,Least squares,0,19
+genetic,15,5,Kalman,0,19
+genetic,15,5,IMM,0,19
+genetic,15,5,GRU,0,19
+genetic,15,5,RL trigger,0,12
+genetic,15,6,Raw radar,0,19
+genetic,15,6,Least squares,0,19
+genetic,15,6,Kalman,0,19
+genetic,15,6,IMM,0,19
+genetic,15,6,GRU,0,19
+genetic,15,6,RL trigger,0,13
+genetic,15,7,Raw radar,0,19
+genetic,15,7,Least squares,0,19
+genetic,15,7,Kalman,0,19
+genetic,15,7,IMM,0,19
+genetic,15,7,GRU,0,19
+genetic,15,7,RL trigger,0,14
+genetic,15,8,Raw radar,0,19
+genetic,15,8,Least squares,0,19
+genetic,15,8,Kalman,0,19
+genetic,15,8,IMM,0,19
+genetic,15,8,GRU,0,19
+genetic,15,8,RL trigger,0,12
+genetic,15,9,Raw radar,0,19
+genetic,15,9,Least squares,0,19
+genetic,15,9,Kalman,0,19
+genetic,15,9,IMM,0,19
+genetic,15,9,GRU,0,19
+genetic,15,9,RL trigger,0,12
+genetic,15,10,Raw radar,0,19
+genetic,15,10,Least squares,0,19
+genetic,15,10,Kalman,0,19
+genetic,15,10,IMM,0,19
+genetic,15,10,GRU,0,19
+genetic,15,10,RL trigger,0,11
+genetic,15,11,Raw radar,0,19
+genetic,15,11,Least squares,0,19
+genetic,15,11,Kalman,0,19
+genetic,15,11,IMM,0,19
+genetic,15,11,GRU,0,19
+genetic,15,11,RL trigger,0,13
+genetic,15,12,Raw radar,0,19
+genetic,15,12,Least squares,0,19
+genetic,15,12,Kalman,0,19
+genetic,15,12,IMM,0,19
+genetic,15,12,GRU,0,19
+genetic,15,12,RL trigger,0,11
+genetic,15,13,Raw radar,0,19
+genetic,15,13,Least squares,0,19
+genetic,15,13,Kalman,0,19
+genetic,15,13,IMM,0,19
+genetic,15,13,GRU,0,19
+genetic,15,13,RL trigger,0,12
+genetic,15,14,Raw radar,0,19
+genetic,15,14,Least squares,0,19
+genetic,15,14,Kalman,0,19
+genetic,15,14,IMM,0,19
+genetic,15,14,GRU,0,19
+genetic,15,14,RL trigger,0,12
+genetic,15,15,Raw radar,0,19
+genetic,15,15,Least squares,0,19
+genetic,15,15,Kalman,0,19
+genetic,15,15,IMM,0,19
+genetic,15,15,GRU,0,19
+genetic,15,15,RL trigger,0,13
+genetic,15,16,Raw radar,0,19
+genetic,15,16,Least squares,0,19
+genetic,15,16,Kalman,0,19
+genetic,15,16,IMM,0,19
+genetic,15,16,GRU,0,19
+genetic,15,16,RL trigger,0,10
+genetic,15,17,Raw radar,0,19
+genetic,15,17,Least squares,0,19
+genetic,15,17,Kalman,0,19
+genetic,15,17,IMM,0,19
+genetic,15,17,GRU,0,19
+genetic,15,17,RL trigger,0,12
+genetic,15,18,Raw radar,0,19
+genetic,15,18,Least squares,0,19
+genetic,15,18,Kalman,0,19
+genetic,15,18,IMM,0,19
+genetic,15,18,GRU,0,19
+genetic,15,18,RL trigger,0,15
+genetic,15,19,Raw radar,0,19
+genetic,15,19,Least squares,0,19
+genetic,15,19,Kalman,0,19
+genetic,15,19,IMM,0,19
+genetic,15,19,GRU,0,19
+genetic,15,19,RL trigger,0,11
+genetic,15,20,Raw radar,0,19
+genetic,15,20,Least squares,0,19
+genetic,15,20,Kalman,0,19
+genetic,15,20,IMM,0,19
+genetic,15,20,GRU,0,19
+genetic,15,20,RL trigger,0,13
+genetic,15,21,Raw radar,0,19
+genetic,15,21,Least squares,0,19
+genetic,15,21,Kalman,0,19
+genetic,15,21,IMM,0,19
+genetic,15,21,GRU,0,19
+genetic,15,21,RL trigger,0,12
+genetic,15,22,Raw radar,0,19
+genetic,15,22,Least squares,0,19
+genetic,15,22,Kalman,0,19
+genetic,15,22,IMM,0,19
+genetic,15,22,GRU,0,19
+genetic,15,22,RL trigger,0,12
+genetic,15,23,Raw radar,0,19
+genetic,15,23,Least squares,0,19
+genetic,15,23,Kalman,0,19
+genetic,15,23,IMM,0,19
+genetic,15,23,GRU,0,19
+genetic,15,23,RL trigger,0,12
+genetic,15,24,Raw radar,0,19
+genetic,15,24,Least squares,0,19
+genetic,15,24,Kalman,0,19
+genetic,15,24,IMM,0,19
+genetic,15,24,GRU,0,19
+genetic,15,24,RL trigger,0,12
+genetic,15,25,Raw radar,0,19
+genetic,15,25,Least squares,0,19
+genetic,15,25,Kalman,0,19
+genetic,15,25,IMM,0,19
+genetic,15,25,GRU,0,19
+genetic,15,25,RL trigger,0,15
+genetic,15,26,Raw radar,0,19
+genetic,15,26,Least squares,0,19
+genetic,15,26,Kalman,0,19
+genetic,15,26,IMM,0,19
+genetic,15,26,GRU,0,19
+genetic,15,26,RL trigger,0,13
+genetic,15,27,Raw radar,0,19
+genetic,15,27,Least squares,0,19
+genetic,15,27,Kalman,0,19
+genetic,15,27,IMM,0,19
+genetic,15,27,GRU,1,19
+genetic,15,27,RL trigger,0,13
+genetic,15,28,Raw radar,0,19
+genetic,15,28,Least squares,0,19
+genetic,15,28,Kalman,0,19
+genetic,15,28,IMM,0,19
+genetic,15,28,GRU,0,19
+genetic,15,28,RL trigger,0,15
+genetic,15,29,Raw radar,0,19
+genetic,15,29,Least squares,0,19
+genetic,15,29,Kalman,0,19
+genetic,15,29,IMM,0,19
+genetic,15,29,GRU,0,19
+genetic,15,29,RL trigger,0,12
+genetic,15,30,Raw radar,0,19
+genetic,15,30,Least squares,0,19
+genetic,15,30,Kalman,0,19
+genetic,15,30,IMM,0,19
+genetic,15,30,GRU,0,19
+genetic,15,30,RL trigger,0,12
+genetic,40,1,Raw radar,0,19
+genetic,40,1,Least squares,0,19
+genetic,40,1,Kalman,1,19
+genetic,40,1,IMM,1,19
+genetic,40,1,GRU,1,19
+genetic,40,1,RL trigger,0,6
+genetic,40,2,Raw radar,0,19
+genetic,40,2,Least squares,1,19
+genetic,40,2,Kalman,2,19
+genetic,40,2,IMM,2,19
+genetic,40,2,GRU,0,19
+genetic,40,2,RL trigger,0,6
+genetic,40,3,Raw radar,0,19
+genetic,40,3,Least squares,0,19
+genetic,40,3,Kalman,0,19
+genetic,40,3,IMM,2,19
+genetic,40,3,GRU,0,19
+genetic,40,3,RL trigger,0,3
+genetic,40,4,Raw radar,0,19
+genetic,40,4,Least squares,0,19
+genetic,40,4,Kalman,0,19
+genetic,40,4,IMM,0,19
+genetic,40,4,GRU,0,19
+genetic,40,4,RL trigger,0,3
+genetic,40,5,Raw radar,0,19
+genetic,40,5,Least squares,0,19
+genetic,40,5,Kalman,1,19
+genetic,40,5,IMM,1,19
+genetic,40,5,GRU,0,19
+genetic,40,5,RL trigger,0,5
+genetic,40,6,Raw radar,0,19
+genetic,40,6,Least squares,0,19
+genetic,40,6,Kalman,1,19
+genetic,40,6,IMM,1,19
+genetic,40,6,GRU,1,19
+genetic,40,6,RL trigger,0,5
+genetic,40,7,Raw radar,0,19
+genetic,40,7,Least squares,0,19
+genetic,40,7,Kalman,1,19
+genetic,40,7,IMM,0,19
+genetic,40,7,GRU,0,19
+genetic,40,7,RL trigger,0,5
+genetic,40,8,Raw radar,0,19
+genetic,40,8,Least squares,0,19
+genetic,40,8,Kalman,0,19
+genetic,40,8,IMM,1,19
+genetic,40,8,GRU,0,19
+genetic,40,8,RL trigger,0,6
+genetic,40,9,Raw radar,0,19
+genetic,40,9,Least squares,1,19
+genetic,40,9,Kalman,2,19
+genetic,40,9,IMM,2,19
+genetic,40,9,GRU,0,19
+genetic,40,9,RL trigger,0,5
+genetic,40,10,Raw radar,0,19
+genetic,40,10,Least squares,0,19
+genetic,40,10,Kalman,1,19
+genetic,40,10,IMM,1,19
+genetic,40,10,GRU,0,19
+genetic,40,10,RL trigger,0,5
+genetic,40,11,Raw radar,0,19
+genetic,40,11,Least squares,0,19
+genetic,40,11,Kalman,0,19
+genetic,40,11,IMM,0,19
+genetic,40,11,GRU,0,19
+genetic,40,11,RL trigger,0,7
+genetic,40,12,Raw radar,1,19
+genetic,40,12,Least squares,0,19
+genetic,40,12,Kalman,1,19
+genetic,40,12,IMM,1,19
+genetic,40,12,GRU,0,19
+genetic,40,12,RL trigger,0,7
+genetic,40,13,Raw radar,0,19
+genetic,40,13,Least squares,0,19
+genetic,40,13,Kalman,0,19
+genetic,40,13,IMM,0,19
+genetic,40,13,GRU,0,19
+genetic,40,13,RL trigger,0,6
+genetic,40,14,Raw radar,0,19
+genetic,40,14,Least squares,0,19
+genetic,40,14,Kalman,1,19
+genetic,40,14,IMM,1,19
+genetic,40,14,GRU,0,19
+genetic,40,14,RL trigger,0,6
+genetic,40,15,Raw radar,0,19
+genetic,40,15,Least squares,0,19
+genetic,40,15,Kalman,0,19
+genetic,40,15,IMM,0,19
+genetic,40,15,GRU,0,19
+genetic,40,15,RL trigger,0,7
+genetic,40,16,Raw radar,0,19
+genetic,40,16,Least squares,0,19
+genetic,40,16,Kalman,2,19
+genetic,40,16,IMM,2,19
+genetic,40,16,GRU,1,19
+genetic,40,16,RL trigger,0,6
+genetic,40,17,Raw radar,0,19
+genetic,40,17,Least squares,0,19
+genetic,40,17,Kalman,0,19
+genetic,40,17,IMM,0,19
+genetic,40,17,GRU,0,19
+genetic,40,17,RL trigger,0,4
+genetic,40,18,Raw radar,0,19
+genetic,40,18,Least squares,0,19
+genetic,40,18,Kalman,2,19
+genetic,40,18,IMM,3,19
+genetic,40,18,GRU,0,19
+genetic,40,18,RL trigger,0,6
+genetic,40,19,Raw radar,0,19
+genetic,40,19,Least squares,0,19
+genetic,40,19,Kalman,0,19
+genetic,40,19,IMM,1,19
+genetic,40,19,GRU,0,19
+genetic,40,19,RL trigger,0,5
+genetic,40,20,Raw radar,0,19
+genetic,40,20,Least squares,0,19
+genetic,40,20,Kalman,0,19
+genetic,40,20,IMM,0,19
+genetic,40,20,GRU,0,19
+genetic,40,20,RL trigger,0,7
+genetic,40,21,Raw radar,0,19
+genetic,40,21,Least squares,0,19
+genetic,40,21,Kalman,1,19
+genetic,40,21,IMM,1,19
+genetic,40,21,GRU,0,19
+genetic,40,21,RL trigger,0,7
+genetic,40,22,Raw radar,0,19
+genetic,40,22,Least squares,0,19
+genetic,40,22,Kalman,1,19
+genetic,40,22,IMM,2,19
+genetic,40,22,GRU,0,19
+genetic,40,22,RL trigger,0,8
+genetic,40,23,Raw radar,0,19
+genetic,40,23,Least squares,0,19
+genetic,40,23,Kalman,0,19
+genetic,40,23,IMM,0,19
+genetic,40,23,GRU,0,19
+genetic,40,23,RL trigger,0,6
+genetic,40,24,Raw radar,0,19
+genetic,40,24,Least squares,0,19
+genetic,40,24,Kalman,0,19
+genetic,40,24,IMM,0,19
+genetic,40,24,GRU,0,19
+genetic,40,24,RL trigger,0,2
+genetic,40,25,Raw radar,0,19
+genetic,40,25,Least squares,0,19
+genetic,40,25,Kalman,0,19
+genetic,40,25,IMM,0,19
+genetic,40,25,GRU,0,19
+genetic,40,25,RL trigger,0,4
+genetic,40,26,Raw radar,0,19
+genetic,40,26,Least squares,0,19
+genetic,40,26,Kalman,1,19
+genetic,40,26,IMM,1,19
+genetic,40,26,GRU,1,19
+genetic,40,26,RL trigger,0,4
+genetic,40,27,Raw radar,0,19
+genetic,40,27,Least squares,0,19
+genetic,40,27,Kalman,0,19
+genetic,40,27,IMM,0,19
+genetic,40,27,GRU,0,19
+genetic,40,27,RL trigger,0,8
+genetic,40,28,Raw radar,0,19
+genetic,40,28,Least squares,0,19
+genetic,40,28,Kalman,0,19
+genetic,40,28,IMM,0,19
+genetic,40,28,GRU,0,19
+genetic,40,28,RL trigger,0,6
+genetic,40,29,Raw radar,0,19
+genetic,40,29,Least squares,0,19
+genetic,40,29,Kalman,0,19
+genetic,40,29,IMM,0,19
+genetic,40,29,GRU,1,19
+genetic,40,29,RL trigger,0,2
+genetic,40,30,Raw radar,0,19
+genetic,40,30,Least squares,0,19
+genetic,40,30,Kalman,2,19
+genetic,40,30,IMM,2,19
+genetic,40,30,GRU,0,19
+genetic,40,30,RL trigger,0,6
+genetic,60,1,Raw radar,0,19
+genetic,60,1,Least squares,0,19
+genetic,60,1,Kalman,0,19
+genetic,60,1,IMM,0,19
+genetic,60,1,GRU,0,19
+genetic,60,1,RL trigger,0,2
+genetic,60,2,Raw radar,0,19
+genetic,60,2,Least squares,1,19
+genetic,60,2,Kalman,1,19
+genetic,60,2,IMM,1,19
+genetic,60,2,GRU,1,19
+genetic,60,2,RL trigger,0,1
+genetic,60,3,Raw radar,0,19
+genetic,60,3,Least squares,0,19
+genetic,60,3,Kalman,0,19
+genetic,60,3,IMM,0,19
+genetic,60,3,GRU,0,19
+genetic,60,3,RL trigger,0,2
+genetic,60,4,Raw radar,0,19
+genetic,60,4,Least squares,0,19
+genetic,60,4,Kalman,0,19
+genetic,60,4,IMM,0,19
+genetic,60,4,GRU,0,19
+genetic,60,4,RL trigger,0,3
+genetic,60,5,Raw radar,0,19
+genetic,60,5,Least squares,0,19
+genetic,60,5,Kalman,0,19
+genetic,60,5,IMM,1,19
+genetic,60,5,GRU,0,19
+genetic,60,5,RL trigger,0,5
+genetic,60,6,Raw radar,0,19
+genetic,60,6,Least squares,0,19
+genetic,60,6,Kalman,0,19
+genetic,60,6,IMM,0,19
+genetic,60,6,GRU,1,19
+genetic,60,6,RL trigger,0,4
+genetic,60,7,Raw radar,0,19
+genetic,60,7,Least squares,0,19
+genetic,60,7,Kalman,0,19
+genetic,60,7,IMM,1,19
+genetic,60,7,GRU,0,19
+genetic,60,7,RL trigger,0,2
+genetic,60,8,Raw radar,1,19
+genetic,60,8,Least squares,0,19
+genetic,60,8,Kalman,0,19
+genetic,60,8,IMM,0,19
+genetic,60,8,GRU,0,19
+genetic,60,8,RL trigger,0,1
+genetic,60,9,Raw radar,0,19
+genetic,60,9,Least squares,1,19
+genetic,60,9,Kalman,1,19
+genetic,60,9,IMM,2,19
+genetic,60,9,GRU,0,19
+genetic,60,9,RL trigger,0,1
+genetic,60,10,Raw radar,0,19
+genetic,60,10,Least squares,0,19
+genetic,60,10,Kalman,0,19
+genetic,60,10,IMM,0,19
+genetic,60,10,GRU,0,19
+genetic,60,10,RL trigger,0,1
+genetic,60,11,Raw radar,0,19
+genetic,60,11,Least squares,0,19
+genetic,60,11,Kalman,0,19
+genetic,60,11,IMM,0,19
+genetic,60,11,GRU,0,19
+genetic,60,11,RL trigger,0,5
+genetic,60,12,Raw radar,1,19
+genetic,60,12,Least squares,1,19
+genetic,60,12,Kalman,1,19
+genetic,60,12,IMM,2,19
+genetic,60,12,GRU,0,19
+genetic,60,12,RL trigger,0,3
+genetic,60,13,Raw radar,0,19
+genetic,60,13,Least squares,0,19
+genetic,60,13,Kalman,0,19
+genetic,60,13,IMM,0,19
+genetic,60,13,GRU,1,19
+genetic,60,13,RL trigger,0,4
+genetic,60,14,Raw radar,0,19
+genetic,60,14,Least squares,0,19
+genetic,60,14,Kalman,0,19
+genetic,60,14,IMM,0,19
+genetic,60,14,GRU,0,19
+genetic,60,14,RL trigger,0,2
+genetic,60,15,Raw radar,0,19
+genetic,60,15,Least squares,0,19
+genetic,60,15,Kalman,0,19
+genetic,60,15,IMM,0,19
+genetic,60,15,GRU,0,19
+genetic,60,15,RL trigger,0,2
+genetic,60,16,Raw radar,0,19
+genetic,60,16,Least squares,1,19
+genetic,60,16,Kalman,1,19
+genetic,60,16,IMM,1,19
+genetic,60,16,GRU,0,19
+genetic,60,16,RL trigger,0,2
+genetic,60,17,Raw radar,0,19
+genetic,60,17,Least squares,0,19
+genetic,60,17,Kalman,0,19
+genetic,60,17,IMM,0,19
+genetic,60,17,GRU,0,19
+genetic,60,17,RL trigger,0,1
+genetic,60,18,Raw radar,0,19
+genetic,60,18,Least squares,0,19
+genetic,60,18,Kalman,1,19
+genetic,60,18,IMM,1,19
+genetic,60,18,GRU,0,19
+genetic,60,18,RL trigger,0,3
+genetic,60,19,Raw radar,0,19
+genetic,60,19,Least squares,0,19
+genetic,60,19,Kalman,0,19
+genetic,60,19,IMM,0,19
+genetic,60,19,GRU,0,19
+genetic,60,19,RL trigger,0,1
+genetic,60,20,Raw radar,0,19
+genetic,60,20,Least squares,0,19
+genetic,60,20,Kalman,0,19
+genetic,60,20,IMM,0,19
+genetic,60,20,GRU,0,19
+genetic,60,20,RL trigger,0,2
+genetic,60,21,Raw radar,0,19
+genetic,60,21,Least squares,1,19
+genetic,60,21,Kalman,1,19
+genetic,60,21,IMM,2,19
+genetic,60,21,GRU,0,19
+genetic,60,21,RL trigger,0,4
+genetic,60,22,Raw radar,0,19
+genetic,60,22,Least squares,0,19
+genetic,60,22,Kalman,0,19
+genetic,60,22,IMM,0,19
+genetic,60,22,GRU,1,19
+genetic,60,22,RL trigger,0,2
+genetic,60,23,Raw radar,0,19
+genetic,60,23,Least squares,0,19
+genetic,60,23,Kalman,0,19
+genetic,60,23,IMM,0,19
+genetic,60,23,GRU,0,19
+genetic,60,23,RL trigger,0,2
+genetic,60,24,Raw radar,0,19
+genetic,60,24,Least squares,0,19
+genetic,60,24,Kalman,0,19
+genetic,60,24,IMM,0,19
+genetic,60,24,GRU,0,19
+genetic,60,24,RL trigger,0,0
+genetic,60,25,Raw radar,0,19
+genetic,60,25,Least squares,0,19
+genetic,60,25,Kalman,0,19
+genetic,60,25,IMM,0,19
+genetic,60,25,GRU,0,19
+genetic,60,25,RL trigger,0,2
+genetic,60,26,Raw radar,0,19
+genetic,60,26,Least squares,0,19
+genetic,60,26,Kalman,0,19
+genetic,60,26,IMM,0,19
+genetic,60,26,GRU,0,19
+genetic,60,26,RL trigger,0,4
+genetic,60,27,Raw radar,0,19
+genetic,60,27,Least squares,0,19
+genetic,60,27,Kalman,0,19
+genetic,60,27,IMM,0,19
+genetic,60,27,GRU,0,19
+genetic,60,27,RL trigger,0,3
+genetic,60,28,Raw radar,0,19
+genetic,60,28,Least squares,0,19
+genetic,60,28,Kalman,0,19
+genetic,60,28,IMM,0,19
+genetic,60,28,GRU,0,19
+genetic,60,28,RL trigger,0,3
+genetic,60,29,Raw radar,0,19
+genetic,60,29,Least squares,0,19
+genetic,60,29,Kalman,0,19
+genetic,60,29,IMM,0,19
+genetic,60,29,GRU,0,19
+genetic,60,29,RL trigger,0,1
+genetic,60,30,Raw radar,0,19
+genetic,60,30,Least squares,1,19
+genetic,60,30,Kalman,1,19
+genetic,60,30,IMM,1,19
+genetic,60,30,GRU,0,19
+genetic,60,30,RL trigger,0,5
+genetic,80,1,Raw radar,0,19
+genetic,80,1,Least squares,0,19
+genetic,80,1,Kalman,0,19
+genetic,80,1,IMM,0,19
+genetic,80,1,GRU,0,19
+genetic,80,1,RL trigger,0,1
+genetic,80,2,Raw radar,0,19
+genetic,80,2,Least squares,0,19
+genetic,80,2,Kalman,0,19
+genetic,80,2,IMM,0,19
+genetic,80,2,GRU,1,19
+genetic,80,2,RL trigger,0,0
+genetic,80,3,Raw radar,0,19
+genetic,80,3,Least squares,0,19
+genetic,80,3,Kalman,0,19
+genetic,80,3,IMM,0,19
+genetic,80,3,GRU,0,19
+genetic,80,3,RL trigger,0,1
+genetic,80,4,Raw radar,0,19
+genetic,80,4,Least squares,0,19
+genetic,80,4,Kalman,0,19
+genetic,80,4,IMM,0,19
+genetic,80,4,GRU,0,19
+genetic,80,4,RL trigger,0,0
+genetic,80,5,Raw radar,0,19
+genetic,80,5,Least squares,0,19
+genetic,80,5,Kalman,0,19
+genetic,80,5,IMM,0,19
+genetic,80,5,GRU,0,19
+genetic,80,5,RL trigger,0,1
+genetic,80,6,Raw radar,0,19
+genetic,80,6,Least squares,0,19
+genetic,80,6,Kalman,0,19
+genetic,80,6,IMM,0,19
+genetic,80,6,GRU,0,19
+genetic,80,6,RL trigger,0,3
+genetic,80,7,Raw radar,0,19
+genetic,80,7,Least squares,0,19
+genetic,80,7,Kalman,0,19
+genetic,80,7,IMM,0,19
+genetic,80,7,GRU,0,19
+genetic,80,7,RL trigger,0,1
+genetic,80,8,Raw radar,0,19
+genetic,80,8,Least squares,0,19
+genetic,80,8,Kalman,0,19
+genetic,80,8,IMM,0,19
+genetic,80,8,GRU,0,19
+genetic,80,8,RL trigger,0,1
+genetic,80,9,Raw radar,0,19
+genetic,80,9,Least squares,1,19
+genetic,80,9,Kalman,1,19
+genetic,80,9,IMM,1,19
+genetic,80,9,GRU,0,19
+genetic,80,9,RL trigger,0,0
+genetic,80,10,Raw radar,0,19
+genetic,80,10,Least squares,0,19
+genetic,80,10,Kalman,0,19
+genetic,80,10,IMM,0,19
+genetic,80,10,GRU,0,19
+genetic,80,10,RL trigger,0,1
+genetic,80,11,Raw radar,0,19
+genetic,80,11,Least squares,0,19
+genetic,80,11,Kalman,0,19
+genetic,80,11,IMM,0,19
+genetic,80,11,GRU,0,19
+genetic,80,11,RL trigger,0,2
+genetic,80,12,Raw radar,0,19
+genetic,80,12,Least squares,0,19
+genetic,80,12,Kalman,0,19
+genetic,80,12,IMM,1,19
+genetic,80,12,GRU,0,19
+genetic,80,12,RL trigger,0,1
+genetic,80,13,Raw radar,1,19
+genetic,80,13,Least squares,0,19
+genetic,80,13,Kalman,0,19
+genetic,80,13,IMM,0,19
+genetic,80,13,GRU,0,19
+genetic,80,13,RL trigger,0,1
+genetic,80,14,Raw radar,0,19
+genetic,80,14,Least squares,0,19
+genetic,80,14,Kalman,0,19
+genetic,80,14,IMM,0,19
+genetic,80,14,GRU,0,19
+genetic,80,14,RL trigger,0,0
+genetic,80,15,Raw radar,0,19
+genetic,80,15,Least squares,0,19
+genetic,80,15,Kalman,0,19
+genetic,80,15,IMM,0,19
+genetic,80,15,GRU,0,19
+genetic,80,15,RL trigger,0,1
+genetic,80,16,Raw radar,0,19
+genetic,80,16,Least squares,1,19
+genetic,80,16,Kalman,1,19
+genetic,80,16,IMM,1,19
+genetic,80,16,GRU,0,19
+genetic,80,16,RL trigger,0,1
+genetic,80,17,Raw radar,1,19
+genetic,80,17,Least squares,0,19
+genetic,80,17,Kalman,0,19
+genetic,80,17,IMM,0,19
+genetic,80,17,GRU,0,19
+genetic,80,17,RL trigger,0,1
+genetic,80,18,Raw radar,0,19
+genetic,80,18,Least squares,0,19
+genetic,80,18,Kalman,0,19
+genetic,80,18,IMM,1,19
+genetic,80,18,GRU,0,19
+genetic,80,18,RL trigger,0,0
+genetic,80,19,Raw radar,0,19
+genetic,80,19,Least squares,0,19
+genetic,80,19,Kalman,0,19
+genetic,80,19,IMM,0,19
+genetic,80,19,GRU,0,19
+genetic,80,19,RL trigger,0,0
+genetic,80,20,Raw radar,0,19
+genetic,80,20,Least squares,0,19
+genetic,80,20,Kalman,0,19
+genetic,80,20,IMM,0,19
+genetic,80,20,GRU,0,19
+genetic,80,20,RL trigger,0,1
+genetic,80,21,Raw radar,0,19
+genetic,80,21,Least squares,1,19
+genetic,80,21,Kalman,2,19
+genetic,80,21,IMM,2,19
+genetic,80,21,GRU,0,19
+genetic,80,21,RL trigger,0,3
+genetic,80,22,Raw radar,1,19
+genetic,80,22,Least squares,0,19
+genetic,80,22,Kalman,1,19
+genetic,80,22,IMM,1,19
+genetic,80,22,GRU,0,19
+genetic,80,22,RL trigger,0,1
+genetic,80,23,Raw radar,0,19
+genetic,80,23,Least squares,0,19
+genetic,80,23,Kalman,0,19
+genetic,80,23,IMM,0,19
+genetic,80,23,GRU,0,19
+genetic,80,23,RL trigger,0,0
+genetic,80,24,Raw radar,0,19
+genetic,80,24,Least squares,0,19
+genetic,80,24,Kalman,0,19
+genetic,80,24,IMM,0,19
+genetic,80,24,GRU,0,19
+genetic,80,24,RL trigger,0,1
+genetic,80,25,Raw radar,0,19
+genetic,80,25,Least squares,0,19
+genetic,80,25,Kalman,0,19
+genetic,80,25,IMM,0,19
+genetic,80,25,GRU,0,19
+genetic,80,25,RL trigger,0,3
+genetic,80,26,Raw radar,0,19
+genetic,80,26,Least squares,0,19
+genetic,80,26,Kalman,0,19
+genetic,80,26,IMM,0,19
+genetic,80,26,GRU,0,19
+genetic,80,26,RL trigger,0,4
+genetic,80,27,Raw radar,0,19
+genetic,80,27,Least squares,0,19
+genetic,80,27,Kalman,0,19
+genetic,80,27,IMM,0,19
+genetic,80,27,GRU,0,19
+genetic,80,27,RL trigger,0,1
+genetic,80,28,Raw radar,0,19
+genetic,80,28,Least squares,0,19
+genetic,80,28,Kalman,0,19
+genetic,80,28,IMM,0,19
+genetic,80,28,GRU,0,19
+genetic,80,28,RL trigger,0,2
+genetic,80,29,Raw radar,1,19
+genetic,80,29,Least squares,0,19
+genetic,80,29,Kalman,0,19
+genetic,80,29,IMM,0,19
+genetic,80,29,GRU,0,19
+genetic,80,29,RL trigger,0,1
+genetic,80,30,Raw radar,1,19
+genetic,80,30,Least squares,0,19
+genetic,80,30,Kalman,1,19
+genetic,80,30,IMM,0,19
+genetic,80,30,GRU,0,19
+genetic,80,30,RL trigger,0,1
+genetic,100,1,Raw radar,1,19
+genetic,100,1,Least squares,0,19
+genetic,100,1,Kalman,0,19
+genetic,100,1,IMM,0,19
+genetic,100,1,GRU,0,19
+genetic,100,1,RL trigger,0,0
+genetic,100,2,Raw radar,0,19
+genetic,100,2,Least squares,0,19
+genetic,100,2,Kalman,0,19
+genetic,100,2,IMM,0,19
+genetic,100,2,GRU,0,19
+genetic,100,2,RL trigger,0,1
+genetic,100,3,Raw radar,0,19
+genetic,100,3,Least squares,0,19
+genetic,100,3,Kalman,0,19
+genetic,100,3,IMM,0,19
+genetic,100,3,GRU,0,19
+genetic,100,3,RL trigger,0,1
+genetic,100,4,Raw radar,0,19
+genetic,100,4,Least squares,0,19
+genetic,100,4,Kalman,0,19
+genetic,100,4,IMM,0,19
+genetic,100,4,GRU,0,19
+genetic,100,4,RL trigger,0,1
+genetic,100,5,Raw radar,0,19
+genetic,100,5,Least squares,0,19
+genetic,100,5,Kalman,0,19
+genetic,100,5,IMM,0,19
+genetic,100,5,GRU,0,19
+genetic,100,5,RL trigger,0,2
+genetic,100,6,Raw radar,0,19
+genetic,100,6,Least squares,0,19
+genetic,100,6,Kalman,0,19
+genetic,100,6,IMM,0,19
+genetic,100,6,GRU,0,19
+genetic,100,6,RL trigger,0,2
+genetic,100,7,Raw radar,0,19
+genetic,100,7,Least squares,0,19
+genetic,100,7,Kalman,0,19
+genetic,100,7,IMM,0,19
+genetic,100,7,GRU,0,19
+genetic,100,7,RL trigger,0,0
+genetic,100,8,Raw radar,1,19
+genetic,100,8,Least squares,0,19
+genetic,100,8,Kalman,0,19
+genetic,100,8,IMM,0,19
+genetic,100,8,GRU,0,19
+genetic,100,8,RL trigger,0,2
+genetic,100,9,Raw radar,0,19
+genetic,100,9,Least squares,1,19
+genetic,100,9,Kalman,1,19
+genetic,100,9,IMM,1,19
+genetic,100,9,GRU,0,19
+genetic,100,9,RL trigger,0,1
+genetic,100,10,Raw radar,0,19
+genetic,100,10,Least squares,0,19
+genetic,100,10,Kalman,0,19
+genetic,100,10,IMM,0,19
+genetic,100,10,GRU,0,19
+genetic,100,10,RL trigger,0,0
+genetic,100,11,Raw radar,0,19
+genetic,100,11,Least squares,0,19
+genetic,100,11,Kalman,0,19
+genetic,100,11,IMM,0,19
+genetic,100,11,GRU,0,19
+genetic,100,11,RL trigger,0,2
+genetic,100,12,Raw radar,0,19
+genetic,100,12,Least squares,0,19
+genetic,100,12,Kalman,0,19
+genetic,100,12,IMM,1,19
+genetic,100,12,GRU,0,19
+genetic,100,12,RL trigger,0,1
+genetic,100,13,Raw radar,1,19
+genetic,100,13,Least squares,0,19
+genetic,100,13,Kalman,0,19
+genetic,100,13,IMM,0,19
+genetic,100,13,GRU,0,19
+genetic,100,13,RL trigger,0,1
+genetic,100,14,Raw radar,0,19
+genetic,100,14,Least squares,0,19
+genetic,100,14,Kalman,0,19
+genetic,100,14,IMM,0,19
+genetic,100,14,GRU,0,19
+genetic,100,14,RL trigger,0,0
+genetic,100,15,Raw radar,0,19
+genetic,100,15,Least squares,0,19
+genetic,100,15,Kalman,0,19
+genetic,100,15,IMM,0,19
+genetic,100,15,GRU,0,19
+genetic,100,15,RL trigger,0,0
+genetic,100,16,Raw radar,0,19
+genetic,100,16,Least squares,0,19
+genetic,100,16,Kalman,0,19
+genetic,100,16,IMM,0,19
+genetic,100,16,GRU,0,19
+genetic,100,16,RL trigger,0,1
+genetic,100,17,Raw radar,1,19
+genetic,100,17,Least squares,0,19
+genetic,100,17,Kalman,0,19
+genetic,100,17,IMM,0,19
+genetic,100,17,GRU,0,19
+genetic,100,17,RL trigger,0,1
+genetic,100,18,Raw radar,0,19
+genetic,100,18,Least squares,0,19
+genetic,100,18,Kalman,0,19
+genetic,100,18,IMM,1,19
+genetic,100,18,GRU,0,19
+genetic,100,18,RL trigger,0,1
+genetic,100,19,Raw radar,0,19
+genetic,100,19,Least squares,0,19
+genetic,100,19,Kalman,0,19
+genetic,100,19,IMM,0,19
+genetic,100,19,GRU,0,19
+genetic,100,19,RL trigger,0,0
+genetic,100,20,Raw radar,0,19
+genetic,100,20,Least squares,0,19
+genetic,100,20,Kalman,0,19
+genetic,100,20,IMM,0,19
+genetic,100,20,GRU,0,19
+genetic,100,20,RL trigger,0,0
+genetic,100,21,Raw radar,0,19
+genetic,100,21,Least squares,2,19
+genetic,100,21,Kalman,3,19
+genetic,100,21,IMM,3,19
+genetic,100,21,GRU,1,19
+genetic,100,21,RL trigger,0,2
+genetic,100,22,Raw radar,1,19
+genetic,100,22,Least squares,0,19
+genetic,100,22,Kalman,0,19
+genetic,100,22,IMM,0,19
+genetic,100,22,GRU,1,19
+genetic,100,22,RL trigger,0,0
+genetic,100,23,Raw radar,0,19
+genetic,100,23,Least squares,0,19
+genetic,100,23,Kalman,0,19
+genetic,100,23,IMM,0,19
+genetic,100,23,GRU,0,19
+genetic,100,23,RL trigger,0,0
+genetic,100,24,Raw radar,0,19
+genetic,100,24,Least squares,0,19
+genetic,100,24,Kalman,0,19
+genetic,100,24,IMM,0,19
+genetic,100,24,GRU,0,19
+genetic,100,24,RL trigger,0,0
+genetic,100,25,Raw radar,0,19
+genetic,100,25,Least squares,0,19
+genetic,100,25,Kalman,0,19
+genetic,100,25,IMM,0,19
+genetic,100,25,GRU,0,19
+genetic,100,25,RL trigger,0,2
+genetic,100,26,Raw radar,0,19
+genetic,100,26,Least squares,0,19
+genetic,100,26,Kalman,0,19
+genetic,100,26,IMM,0,19
+genetic,100,26,GRU,0,19
+genetic,100,26,RL trigger,0,4
+genetic,100,27,Raw radar,1,19
+genetic,100,27,Least squares,0,19
+genetic,100,27,Kalman,0,19
+genetic,100,27,IMM,0,19
+genetic,100,27,GRU,0,19
+genetic,100,27,RL trigger,0,2
+genetic,100,28,Raw radar,0,19
+genetic,100,28,Least squares,0,19
+genetic,100,28,Kalman,0,19
+genetic,100,28,IMM,0,19
+genetic,100,28,GRU,1,19
+genetic,100,28,RL trigger,0,2
+genetic,100,29,Raw radar,1,19
+genetic,100,29,Least squares,0,19
+genetic,100,29,Kalman,0,19
+genetic,100,29,IMM,0,19
+genetic,100,29,GRU,0,19
+genetic,100,29,RL trigger,0,0
+genetic,100,30,Raw radar,0,19
+genetic,100,30,Least squares,0,19
+genetic,100,30,Kalman,0,19
+genetic,100,30,IMM,0,19
+genetic,100,30,GRU,2,19
+genetic,100,30,RL trigger,0,0

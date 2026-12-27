@@ -1,0 +1,17 @@
+Hits per crossing
+turret                 straight          weave  random_search        genetic
+Raw radar                  0.12           1.13           0.13           0.10
+Least squares              6.46           6.59           0.75           0.09
+Kalman                     6.37           5.23           1.01           0.25
+IMM                        6.43           5.38           1.15           0.34
+GRU                        6.75           0.27           0.65           0.11
+RL trigger                 6.39           0.14           0.43           0.01
+
+Turret hit rate %
+turret                 straight          weave  random_search        genetic
+Raw radar                  0.86           4.02           0.79           0.53
+Least squares             46.14          23.52           4.67           0.49
+Kalman                    45.48          18.67           6.33           1.33
+IMM                       45.95          19.21           7.21           1.79
+GRU                       48.24           0.95           4.04           0.56
+RL trigger                73.37           1.96           5.09           0.15
