@@ -1,0 +1,2251 @@
+path,noise,seed,policy,hits,shots
+straight,15,1,Always fire,10,14
+straight,15,1,Threshold rule,10,13
+straight,15,1,Hit classifier,10,11
+straight,15,1,Q-learning,11,11
+straight,15,1,DQN,10,11
+straight,15,2,Always fire,9,14
+straight,15,2,Threshold rule,9,13
+straight,15,2,Hit classifier,9,11
+straight,15,2,Q-learning,9,11
+straight,15,2,DQN,10,11
+straight,15,3,Always fire,10,14
+straight,15,3,Threshold rule,10,13
+straight,15,3,Hit classifier,10,11
+straight,15,3,Q-learning,10,11
+straight,15,3,DQN,10,11
+straight,15,4,Always fire,10,14
+straight,15,4,Threshold rule,10,13
+straight,15,4,Hit classifier,9,11
+straight,15,4,Q-learning,11,11
+straight,15,4,DQN,10,11
+straight,15,5,Always fire,11,14
+straight,15,5,Threshold rule,11,13
+straight,15,5,Hit classifier,10,11
+straight,15,5,Q-learning,10,10
+straight,15,5,DQN,10,11
+straight,15,6,Always fire,11,14
+straight,15,6,Threshold rule,11,13
+straight,15,6,Hit classifier,11,11
+straight,15,6,Q-learning,9,11
+straight,15,6,DQN,11,11
+straight,15,7,Always fire,11,14
+straight,15,7,Threshold rule,11,13
+straight,15,7,Hit classifier,10,11
+straight,15,7,Q-learning,10,11
+straight,15,7,DQN,11,11
+straight,15,8,Always fire,10,14
+straight,15,8,Threshold rule,10,13
+straight,15,8,Hit classifier,10,11
+straight,15,8,Q-learning,10,11
+straight,15,8,DQN,11,11
+straight,15,9,Always fire,10,14
+straight,15,9,Threshold rule,10,13
+straight,15,9,Hit classifier,10,11
+straight,15,9,Q-learning,11,11
+straight,15,9,DQN,11,11
+straight,15,10,Always fire,11,14
+straight,15,10,Threshold rule,11,13
+straight,15,10,Hit classifier,11,11
+straight,15,10,Q-learning,10,11
+straight,15,10,DQN,10,11
+straight,15,11,Always fire,12,14
+straight,15,11,Threshold rule,12,13
+straight,15,11,Hit classifier,11,11
+straight,15,11,Q-learning,11,11
+straight,15,11,DQN,9,11
+straight,15,12,Always fire,9,14
+straight,15,12,Threshold rule,9,13
+straight,15,12,Hit classifier,9,11
+straight,15,12,Q-learning,10,11
+straight,15,12,DQN,11,11
+straight,15,13,Always fire,10,14
+straight,15,13,Threshold rule,10,13
+straight,15,13,Hit classifier,10,11
+straight,15,13,Q-learning,10,11
+straight,15,13,DQN,10,11
+straight,15,14,Always fire,12,14
+straight,15,14,Threshold rule,12,13
+straight,15,14,Hit classifier,11,11
+straight,15,14,Q-learning,10,11
+straight,15,14,DQN,11,11
+straight,15,15,Always fire,11,14
+straight,15,15,Threshold rule,11,13
+straight,15,15,Hit classifier,11,11
+straight,15,15,Q-learning,10,11
+straight,15,15,DQN,11,11
+straight,15,16,Always fire,11,14
+straight,15,16,Threshold rule,11,13
+straight,15,16,Hit classifier,11,11
+straight,15,16,Q-learning,11,11
+straight,15,16,DQN,10,11
+straight,15,17,Always fire,10,14
+straight,15,17,Threshold rule,10,13
+straight,15,17,Hit classifier,10,11
+straight,15,17,Q-learning,10,11
+straight,15,17,DQN,10,11
+straight,15,18,Always fire,10,14
+straight,15,18,Threshold rule,10,13
+straight,15,18,Hit classifier,10,11
+straight,15,18,Q-learning,10,11
+straight,15,18,DQN,10,11
+straight,15,19,Always fire,11,14
+straight,15,19,Threshold rule,11,13
+straight,15,19,Hit classifier,10,11
+straight,15,19,Q-learning,10,11
+straight,15,19,DQN,11,11
+straight,15,20,Always fire,11,14
+straight,15,20,Threshold rule,11,13
+straight,15,20,Hit classifier,10,11
+straight,15,20,Q-learning,10,11
+straight,15,20,DQN,10,11
+straight,15,21,Always fire,10,14
+straight,15,21,Threshold rule,10,13
+straight,15,21,Hit classifier,10,11
+straight,15,21,Q-learning,9,11
+straight,15,21,DQN,10,11
+straight,15,22,Always fire,9,14
+straight,15,22,Threshold rule,9,13
+straight,15,22,Hit classifier,9,11
+straight,15,22,Q-learning,10,11
+straight,15,22,DQN,10,11
+straight,15,23,Always fire,10,14
+straight,15,23,Threshold rule,10,13
+straight,15,23,Hit classifier,10,11
+straight,15,23,Q-learning,10,11
+straight,15,23,DQN,10,11
+straight,15,24,Always fire,9,14
+straight,15,24,Threshold rule,9,13
+straight,15,24,Hit classifier,9,11
+straight,15,24,Q-learning,10,11
+straight,15,24,DQN,10,11
+straight,15,25,Always fire,10,14
+straight,15,25,Threshold rule,10,13
+straight,15,25,Hit classifier,10,11
+straight,15,25,Q-learning,9,11
+straight,15,25,DQN,11,11
+straight,15,26,Always fire,9,14
+straight,15,26,Threshold rule,9,13
+straight,15,26,Hit classifier,9,11
+straight,15,26,Q-learning,11,11
+straight,15,26,DQN,10,11
+straight,15,27,Always fire,11,14
+straight,15,27,Threshold rule,11,13
+straight,15,27,Hit classifier,10,11
+straight,15,27,Q-learning,11,11
+straight,15,27,DQN,9,11
+straight,15,28,Always fire,10,14
+straight,15,28,Threshold rule,10,13
+straight,15,28,Hit classifier,10,11
+straight,15,28,Q-learning,10,11
+straight,15,28,DQN,11,11
+straight,15,29,Always fire,9,14
+straight,15,29,Threshold rule,9,13
+straight,15,29,Hit classifier,9,11
+straight,15,29,Q-learning,10,11
+straight,15,29,DQN,10,11
+straight,15,30,Always fire,10,14
+straight,15,30,Threshold rule,10,13
+straight,15,30,Hit classifier,10,11
+straight,15,30,Q-learning,10,11
+straight,15,30,DQN,11,11
+straight,40,1,Always fire,7,14
+straight,40,1,Threshold rule,7,14
+straight,40,1,Hit classifier,6,10
+straight,40,1,Q-learning,6,9
+straight,40,1,DQN,6,9
+straight,40,2,Always fire,6,14
+straight,40,2,Threshold rule,6,13
+straight,40,2,Hit classifier,7,11
+straight,40,2,Q-learning,5,9
+straight,40,2,DQN,7,10
+straight,40,3,Always fire,8,14
+straight,40,3,Threshold rule,7,13
+straight,40,3,Hit classifier,7,9
+straight,40,3,Q-learning,7,9
+straight,40,3,DQN,8,9
+straight,40,4,Always fire,8,14
+straight,40,4,Threshold rule,8,13
+straight,40,4,Hit classifier,8,10
+straight,40,4,Q-learning,9,10
+straight,40,4,DQN,9,10
+straight,40,5,Always fire,9,14
+straight,40,5,Threshold rule,9,13
+straight,40,5,Hit classifier,8,10
+straight,40,5,Q-learning,8,9
+straight,40,5,DQN,7,10
+straight,40,6,Always fire,10,14
+straight,40,6,Threshold rule,10,13
+straight,40,6,Hit classifier,8,10
+straight,40,6,Q-learning,7,9
+straight,40,6,DQN,8,10
+straight,40,7,Always fire,6,14
+straight,40,7,Threshold rule,6,13
+straight,40,7,Hit classifier,8,10
+straight,40,7,Q-learning,6,9
+straight,40,7,DQN,6,10
+straight,40,8,Always fire,5,14
+straight,40,8,Threshold rule,5,13
+straight,40,8,Hit classifier,7,11
+straight,40,8,Q-learning,7,9
+straight,40,8,DQN,6,10
+straight,40,9,Always fire,9,14
+straight,40,9,Threshold rule,9,13
+straight,40,9,Hit classifier,9,11
+straight,40,9,Q-learning,8,9
+straight,40,9,DQN,8,10
+straight,40,10,Always fire,10,14
+straight,40,10,Threshold rule,10,13
+straight,40,10,Hit classifier,10,11
+straight,40,10,Q-learning,9,11
+straight,40,10,DQN,8,10
+straight,40,11,Always fire,9,14
+straight,40,11,Threshold rule,9,13
+straight,40,11,Hit classifier,10,11
+straight,40,11,Q-learning,6,9
+straight,40,11,DQN,8,10
+straight,40,12,Always fire,6,14
+straight,40,12,Threshold rule,6,13
+straight,40,12,Hit classifier,6,11
+straight,40,12,Q-learning,6,11
+straight,40,12,DQN,6,11
+straight,40,13,Always fire,6,14
+straight,40,13,Threshold rule,6,13
+straight,40,13,Hit classifier,7,10
+straight,40,13,Q-learning,8,10
+straight,40,13,DQN,7,10
+straight,40,14,Always fire,9,14
+straight,40,14,Threshold rule,9,13
+straight,40,14,Hit classifier,9,11
+straight,40,14,Q-learning,8,9
+straight,40,14,DQN,7,10
+straight,40,15,Always fire,11,14
+straight,40,15,Threshold rule,11,13
+straight,40,15,Hit classifier,9,11
+straight,40,15,Q-learning,10,10
+straight,40,15,DQN,8,10
+straight,40,16,Always fire,10,14
+straight,40,16,Threshold rule,10,13
+straight,40,16,Hit classifier,10,11
+straight,40,16,Q-learning,7,9
+straight,40,16,DQN,10,10
+straight,40,17,Always fire,8,14
+straight,40,17,Threshold rule,8,13
+straight,40,17,Hit classifier,9,11
+straight,40,17,Q-learning,9,10
+straight,40,17,DQN,9,10
+straight,40,18,Always fire,8,14
+straight,40,18,Threshold rule,8,13
+straight,40,18,Hit classifier,8,11
+straight,40,18,Q-learning,8,10
+straight,40,18,DQN,9,10
+straight,40,19,Always fire,9,14
+straight,40,19,Threshold rule,9,13
+straight,40,19,Hit classifier,7,10
+straight,40,19,Q-learning,7,9
+straight,40,19,DQN,7,10
+straight,40,20,Always fire,10,14
+straight,40,20,Threshold rule,10,13
+straight,40,20,Hit classifier,10,11
+straight,40,20,Q-learning,8,10
+straight,40,20,DQN,9,10
+straight,40,21,Always fire,9,14
+straight,40,21,Threshold rule,9,13
+straight,40,21,Hit classifier,9,11
+straight,40,21,Q-learning,8,10
+straight,40,21,DQN,8,11
+straight,40,22,Always fire,7,14
+straight,40,22,Threshold rule,7,13
+straight,40,22,Hit classifier,8,10
+straight,40,22,Q-learning,7,9
+straight,40,22,DQN,7,10
+straight,40,23,Always fire,7,14
+straight,40,23,Threshold rule,8,13
+straight,40,23,Hit classifier,7,10
+straight,40,23,Q-learning,6,10
+straight,40,23,DQN,8,10
+straight,40,24,Always fire,6,14
+straight,40,24,Threshold rule,6,13
+straight,40,24,Hit classifier,6,10
+straight,40,24,Q-learning,6,9
+straight,40,24,DQN,7,10
+straight,40,25,Always fire,8,14
+straight,40,25,Threshold rule,8,13
+straight,40,25,Hit classifier,8,10
+straight,40,25,Q-learning,8,10
+straight,40,25,DQN,8,10
+straight,40,26,Always fire,7,14
+straight,40,26,Threshold rule,7,13
+straight,40,26,Hit classifier,7,10
+straight,40,26,Q-learning,8,9
+straight,40,26,DQN,7,10
+straight,40,27,Always fire,6,14
+straight,40,27,Threshold rule,6,13
+straight,40,27,Hit classifier,6,11
+straight,40,27,Q-learning,6,9
+straight,40,27,DQN,5,10
+straight,40,28,Always fire,9,14
+straight,40,28,Threshold rule,9,13
+straight,40,28,Hit classifier,9,11
+straight,40,28,Q-learning,9,9
+straight,40,28,DQN,9,10
+straight,40,29,Always fire,9,14
+straight,40,29,Threshold rule,9,13
+straight,40,29,Hit classifier,9,10
+straight,40,29,Q-learning,8,9
+straight,40,29,DQN,8,10
+straight,40,30,Always fire,8,14
+straight,40,30,Threshold rule,8,13
+straight,40,30,Hit classifier,8,11
+straight,40,30,Q-learning,10,10
+straight,40,30,DQN,9,10
+straight,60,1,Always fire,6,14
+straight,60,1,Threshold rule,6,13
+straight,60,1,Hit classifier,4,9
+straight,60,1,Q-learning,4,8
+straight,60,1,DQN,6,8
+straight,60,2,Always fire,6,14
+straight,60,2,Threshold rule,6,13
+straight,60,2,Hit classifier,5,8
+straight,60,2,Q-learning,7,9
+straight,60,2,DQN,5,9
+straight,60,3,Always fire,5,14
+straight,60,3,Threshold rule,6,13
+straight,60,3,Hit classifier,7,9
+straight,60,3,Q-learning,4,8
+straight,60,3,DQN,5,7
+straight,60,4,Always fire,8,14
+straight,60,4,Threshold rule,8,13
+straight,60,4,Hit classifier,9,10
+straight,60,4,Q-learning,9,9
+straight,60,4,DQN,8,9
+straight,60,5,Always fire,9,14
+straight,60,5,Threshold rule,9,13
+straight,60,5,Hit classifier,6,10
+straight,60,5,Q-learning,7,8
+straight,60,5,DQN,6,9
+straight,60,6,Always fire,7,14
+straight,60,6,Threshold rule,8,13
+straight,60,6,Hit classifier,8,9
+straight,60,6,Q-learning,8,9
+straight,60,6,DQN,8,8
+straight,60,7,Always fire,4,14
+straight,60,7,Threshold rule,4,13
+straight,60,7,Hit classifier,4,9
+straight,60,7,Q-learning,4,7
+straight,60,7,DQN,5,9
+straight,60,8,Always fire,2,14
+straight,60,8,Threshold rule,2,13
+straight,60,8,Hit classifier,2,9
+straight,60,8,Q-learning,4,8
+straight,60,8,DQN,3,9
+straight,60,9,Always fire,8,14
+straight,60,9,Threshold rule,8,13
+straight,60,9,Hit classifier,8,10
+straight,60,9,Q-learning,9,9
+straight,60,9,DQN,7,8
+straight,60,10,Always fire,9,14
+straight,60,10,Threshold rule,9,13
+straight,60,10,Hit classifier,10,10
+straight,60,10,Q-learning,9,9
+straight,60,10,DQN,8,9
+straight,60,11,Always fire,6,14
+straight,60,11,Threshold rule,6,13
+straight,60,11,Hit classifier,5,10
+straight,60,11,Q-learning,5,9
+straight,60,11,DQN,5,9
+straight,60,12,Always fire,3,14
+straight,60,12,Threshold rule,3,13
+straight,60,12,Hit classifier,4,9
+straight,60,12,Q-learning,4,8
+straight,60,12,DQN,4,9
+straight,60,13,Always fire,4,14
+straight,60,13,Threshold rule,4,13
+straight,60,13,Hit classifier,6,10
+straight,60,13,Q-learning,6,9
+straight,60,13,DQN,3,8
+straight,60,14,Always fire,7,14
+straight,60,14,Threshold rule,7,13
+straight,60,14,Hit classifier,7,10
+straight,60,14,Q-learning,7,9
+straight,60,14,DQN,7,9
+straight,60,15,Always fire,9,14
+straight,60,15,Threshold rule,9,13
+straight,60,15,Hit classifier,6,10
+straight,60,15,Q-learning,5,8
+straight,60,15,DQN,4,9
+straight,60,16,Always fire,7,14
+straight,60,16,Threshold rule,7,13
+straight,60,16,Hit classifier,8,10
+straight,60,16,Q-learning,7,9
+straight,60,16,DQN,6,8
+straight,60,17,Always fire,7,14
+straight,60,17,Threshold rule,7,13
+straight,60,17,Hit classifier,7,9
+straight,60,17,Q-learning,6,9
+straight,60,17,DQN,5,8
+straight,60,18,Always fire,6,14
+straight,60,18,Threshold rule,6,13
+straight,60,18,Hit classifier,6,10
+straight,60,18,Q-learning,6,9
+straight,60,18,DQN,7,7
+straight,60,19,Always fire,6,14
+straight,60,19,Threshold rule,6,13
+straight,60,19,Hit classifier,6,9
+straight,60,19,Q-learning,5,7
+straight,60,19,DQN,6,9
+straight,60,20,Always fire,6,14
+straight,60,20,Threshold rule,6,13
+straight,60,20,Hit classifier,6,10
+straight,60,20,Q-learning,8,10
+straight,60,20,DQN,7,9
+straight,60,21,Always fire,8,14
+straight,60,21,Threshold rule,8,13
+straight,60,21,Hit classifier,7,10
+straight,60,21,Q-learning,7,9
+straight,60,21,DQN,7,9
+straight,60,22,Always fire,6,14
+straight,60,22,Threshold rule,6,13
+straight,60,22,Hit classifier,6,9
+straight,60,22,Q-learning,6,8
+straight,60,22,DQN,7,9
+straight,60,23,Always fire,5,14
+straight,60,23,Threshold rule,6,13
+straight,60,23,Hit classifier,5,7
+straight,60,23,Q-learning,6,7
+straight,60,23,DQN,5,8
+straight,60,24,Always fire,4,14
+straight,60,24,Threshold rule,4,13
+straight,60,24,Hit classifier,4,8
+straight,60,24,Q-learning,3,7
+straight,60,24,DQN,3,8
+straight,60,25,Always fire,7,14
+straight,60,25,Threshold rule,7,13
+straight,60,25,Hit classifier,8,10
+straight,60,25,Q-learning,7,9
+straight,60,25,DQN,6,8
+straight,60,26,Always fire,6,14
+straight,60,26,Threshold rule,6,13
+straight,60,26,Hit classifier,5,10
+straight,60,26,Q-learning,6,9
+straight,60,26,DQN,5,9
+straight,60,27,Always fire,5,14
+straight,60,27,Threshold rule,5,13
+straight,60,27,Hit classifier,5,10
+straight,60,27,Q-learning,6,9
+straight,60,27,DQN,6,9
+straight,60,28,Always fire,8,14
+straight,60,28,Threshold rule,8,13
+straight,60,28,Hit classifier,7,10
+straight,60,28,Q-learning,7,9
+straight,60,28,DQN,7,9
+straight,60,29,Always fire,7,14
+straight,60,29,Threshold rule,7,13
+straight,60,29,Hit classifier,7,10
+straight,60,29,Q-learning,7,9
+straight,60,29,DQN,6,8
+straight,60,30,Always fire,7,14
+straight,60,30,Threshold rule,7,13
+straight,60,30,Hit classifier,7,10
+straight,60,30,Q-learning,8,9
+straight,60,30,DQN,7,9
+straight,80,1,Always fire,5,14
+straight,80,1,Threshold rule,5,13
+straight,80,1,Hit classifier,4,8
+straight,80,1,Q-learning,3,5
+straight,80,1,DQN,4,7
+straight,80,2,Always fire,5,14
+straight,80,2,Threshold rule,5,13
+straight,80,2,Hit classifier,5,7
+straight,80,2,Q-learning,5,8
+straight,80,2,DQN,4,7
+straight,80,3,Always fire,3,14
+straight,80,3,Threshold rule,7,12
+straight,80,3,Hit classifier,3,6
+straight,80,3,Q-learning,2,7
+straight,80,3,DQN,4,6
+straight,80,4,Always fire,6,14
+straight,80,4,Threshold rule,6,13
+straight,80,4,Hit classifier,6,8
+straight,80,4,Q-learning,8,8
+straight,80,4,DQN,7,9
+straight,80,5,Always fire,7,14
+straight,80,5,Threshold rule,7,13
+straight,80,5,Hit classifier,7,8
+straight,80,5,Q-learning,6,8
+straight,80,5,DQN,5,8
+straight,80,6,Always fire,6,14
+straight,80,6,Threshold rule,7,13
+straight,80,6,Hit classifier,7,8
+straight,80,6,Q-learning,7,8
+straight,80,6,DQN,7,7
+straight,80,7,Always fire,3,14
+straight,80,7,Threshold rule,3,13
+straight,80,7,Hit classifier,3,8
+straight,80,7,Q-learning,2,6
+straight,80,7,DQN,3,7
+straight,80,8,Always fire,2,14
+straight,80,8,Threshold rule,2,13
+straight,80,8,Hit classifier,4,9
+straight,80,8,Q-learning,2,5
+straight,80,8,DQN,4,9
+straight,80,9,Always fire,7,14
+straight,80,9,Threshold rule,7,13
+straight,80,9,Hit classifier,5,8
+straight,80,9,Q-learning,7,9
+straight,80,9,DQN,7,8
+straight,80,10,Always fire,9,14
+straight,80,10,Threshold rule,9,13
+straight,80,10,Hit classifier,7,9
+straight,80,10,Q-learning,8,9
+straight,80,10,DQN,6,8
+straight,80,11,Always fire,5,14
+straight,80,11,Threshold rule,5,13
+straight,80,11,Hit classifier,2,9
+straight,80,11,Q-learning,2,8
+straight,80,11,DQN,2,9
+straight,80,12,Always fire,3,14
+straight,80,12,Threshold rule,3,13
+straight,80,12,Hit classifier,4,9
+straight,80,12,Q-learning,3,8
+straight,80,12,DQN,3,8
+straight,80,13,Always fire,3,14
+straight,80,13,Threshold rule,3,13
+straight,80,13,Hit classifier,4,8
+straight,80,13,Q-learning,5,8
+straight,80,13,DQN,5,8
+straight,80,14,Always fire,6,14
+straight,80,14,Threshold rule,6,13
+straight,80,14,Hit classifier,5,8
+straight,80,14,Q-learning,6,8
+straight,80,14,DQN,5,8
+straight,80,15,Always fire,6,14
+straight,80,15,Threshold rule,6,13
+straight,80,15,Hit classifier,4,8
+straight,80,15,Q-learning,2,8
+straight,80,15,DQN,1,8
+straight,80,16,Always fire,6,14
+straight,80,16,Threshold rule,6,13
+straight,80,16,Hit classifier,5,9
+straight,80,16,Q-learning,5,9
+straight,80,16,DQN,4,7
+straight,80,17,Always fire,7,14
+straight,80,17,Threshold rule,6,13
+straight,80,17,Hit classifier,5,8
+straight,80,17,Q-learning,4,7
+straight,80,17,DQN,6,7
+straight,80,18,Always fire,5,14
+straight,80,18,Threshold rule,5,13
+straight,80,18,Hit classifier,6,9
+straight,80,18,Q-learning,5,9
+straight,80,18,DQN,7,8
+straight,80,19,Always fire,5,14
+straight,80,19,Threshold rule,5,13
+straight,80,19,Hit classifier,6,8
+straight,80,19,Q-learning,4,6
+straight,80,19,DQN,4,6
+straight,80,20,Always fire,2,14
+straight,80,20,Threshold rule,2,13
+straight,80,20,Hit classifier,3,9
+straight,80,20,Q-learning,4,9
+straight,80,20,DQN,2,9
+straight,80,21,Always fire,7,14
+straight,80,21,Threshold rule,7,13
+straight,80,21,Hit classifier,7,9
+straight,80,21,Q-learning,5,8
+straight,80,21,DQN,6,8
+straight,80,22,Always fire,6,14
+straight,80,22,Threshold rule,6,13
+straight,80,22,Hit classifier,5,7
+straight,80,22,Q-learning,4,8
+straight,80,22,DQN,2,7
+straight,80,23,Always fire,5,14
+straight,80,23,Threshold rule,6,12
+straight,80,23,Hit classifier,5,7
+straight,80,23,Q-learning,5,5
+straight,80,23,DQN,4,6
+straight,80,24,Always fire,5,14
+straight,80,24,Threshold rule,2,13
+straight,80,24,Hit classifier,3,7
+straight,80,24,Q-learning,3,7
+straight,80,24,DQN,3,6
+straight,80,25,Always fire,6,14
+straight,80,25,Threshold rule,5,13
+straight,80,25,Hit classifier,5,8
+straight,80,25,Q-learning,5,8
+straight,80,25,DQN,4,8
+straight,80,26,Always fire,2,14
+straight,80,26,Threshold rule,2,13
+straight,80,26,Hit classifier,2,9
+straight,80,26,Q-learning,3,9
+straight,80,26,DQN,1,8
+straight,80,27,Always fire,5,14
+straight,80,27,Threshold rule,5,13
+straight,80,27,Hit classifier,4,8
+straight,80,27,Q-learning,4,6
+straight,80,27,DQN,4,8
+straight,80,28,Always fire,8,14
+straight,80,28,Threshold rule,8,13
+straight,80,28,Hit classifier,5,9
+straight,80,28,Q-learning,6,8
+straight,80,28,DQN,5,7
+straight,80,29,Always fire,5,14
+straight,80,29,Threshold rule,5,13
+straight,80,29,Hit classifier,5,9
+straight,80,29,Q-learning,6,9
+straight,80,29,DQN,4,7
+straight,80,30,Always fire,6,14
+straight,80,30,Threshold rule,6,13
+straight,80,30,Hit classifier,7,9
+straight,80,30,Q-learning,7,8
+straight,80,30,DQN,6,8
+straight,100,1,Always fire,5,14
+straight,100,1,Threshold rule,2,13
+straight,100,1,Hit classifier,1,4
+straight,100,1,Q-learning,2,5
+straight,100,1,DQN,4,6
+straight,100,2,Always fire,4,14
+straight,100,2,Threshold rule,3,13
+straight,100,2,Hit classifier,4,6
+straight,100,2,Q-learning,3,7
+straight,100,2,DQN,3,6
+straight,100,3,Always fire,3,14
+straight,100,3,Threshold rule,2,12
+straight,100,3,Hit classifier,2,5
+straight,100,3,Q-learning,3,7
+straight,100,3,DQN,1,5
+straight,100,4,Always fire,6,14
+straight,100,4,Threshold rule,6,13
+straight,100,4,Hit classifier,5,7
+straight,100,4,Q-learning,5,7
+straight,100,4,DQN,3,5
+straight,100,5,Always fire,6,14
+straight,100,5,Threshold rule,6,13
+straight,100,5,Hit classifier,5,7
+straight,100,5,Q-learning,5,8
+straight,100,5,DQN,4,6
+straight,100,6,Always fire,6,14
+straight,100,6,Threshold rule,5,13
+straight,100,6,Hit classifier,3,7
+straight,100,6,Q-learning,6,7
+straight,100,6,DQN,4,6
+straight,100,7,Always fire,3,14
+straight,100,7,Threshold rule,3,13
+straight,100,7,Hit classifier,2,6
+straight,100,7,Q-learning,3,6
+straight,100,7,DQN,3,6
+straight,100,8,Always fire,1,14
+straight,100,8,Threshold rule,1,13
+straight,100,8,Hit classifier,4,7
+straight,100,8,Q-learning,2,5
+straight,100,8,DQN,1,7
+straight,100,9,Always fire,5,14
+straight,100,9,Threshold rule,5,13
+straight,100,9,Hit classifier,5,7
+straight,100,9,Q-learning,6,8
+straight,100,9,DQN,1,4
+straight,100,10,Always fire,7,14
+straight,100,10,Threshold rule,7,13
+straight,100,10,Hit classifier,5,7
+straight,100,10,Q-learning,6,9
+straight,100,10,DQN,2,5
+straight,100,11,Always fire,4,14
+straight,100,11,Threshold rule,4,13
+straight,100,11,Hit classifier,2,7
+straight,100,11,Q-learning,2,7
+straight,100,11,DQN,1,5
+straight,100,12,Always fire,3,14
+straight,100,12,Threshold rule,3,13
+straight,100,12,Hit classifier,4,8
+straight,100,12,Q-learning,3,6
+straight,100,12,DQN,3,7
+straight,100,13,Always fire,3,14
+straight,100,13,Threshold rule,3,13
+straight,100,13,Hit classifier,1,6
+straight,100,13,Q-learning,3,6
+straight,100,13,DQN,2,5
+straight,100,14,Always fire,6,14
+straight,100,14,Threshold rule,6,13
+straight,100,14,Hit classifier,6,7
+straight,100,14,Q-learning,6,8
+straight,100,14,DQN,4,5
+straight,100,15,Always fire,4,14
+straight,100,15,Threshold rule,4,13
+straight,100,15,Hit classifier,1,5
+straight,100,15,Q-learning,3,7
+straight,100,15,DQN,0,4
+straight,100,16,Always fire,5,14
+straight,100,16,Threshold rule,5,12
+straight,100,16,Hit classifier,5,7
+straight,100,16,Q-learning,5,8
+straight,100,16,DQN,3,6
+straight,100,17,Always fire,4,14
+straight,100,17,Threshold rule,2,13
+straight,100,17,Hit classifier,3,7
+straight,100,17,Q-learning,3,7
+straight,100,17,DQN,3,6
+straight,100,18,Always fire,5,14
+straight,100,18,Threshold rule,5,13
+straight,100,18,Hit classifier,3,7
+straight,100,18,Q-learning,4,9
+straight,100,18,DQN,2,7
+straight,100,19,Always fire,4,14
+straight,100,19,Threshold rule,5,13
+straight,100,19,Hit classifier,5,6
+straight,100,19,Q-learning,3,6
+straight,100,19,DQN,3,5
+straight,100,20,Always fire,2,14
+straight,100,20,Threshold rule,2,13
+straight,100,20,Hit classifier,2,8
+straight,100,20,Q-learning,2,8
+straight,100,20,DQN,1,7
+straight,100,21,Always fire,5,14
+straight,100,21,Threshold rule,4,13
+straight,100,21,Hit classifier,5,8
+straight,100,21,Q-learning,4,8
+straight,100,21,DQN,2,5
+straight,100,22,Always fire,3,14
+straight,100,22,Threshold rule,3,13
+straight,100,22,Hit classifier,2,7
+straight,100,22,Q-learning,2,8
+straight,100,22,DQN,2,6
+straight,100,23,Always fire,3,14
+straight,100,23,Threshold rule,5,12
+straight,100,23,Hit classifier,5,5
+straight,100,23,Q-learning,4,4
+straight,100,23,DQN,2,4
+straight,100,24,Always fire,3,14
+straight,100,24,Threshold rule,3,13
+straight,100,24,Hit classifier,1,4
+straight,100,24,Q-learning,2,6
+straight,100,24,DQN,3,7
+straight,100,25,Always fire,3,14
+straight,100,25,Threshold rule,3,13
+straight,100,25,Hit classifier,2,6
+straight,100,25,Q-learning,2,6
+straight,100,25,DQN,2,7
+straight,100,26,Always fire,1,14
+straight,100,26,Threshold rule,1,13
+straight,100,26,Hit classifier,2,7
+straight,100,26,Q-learning,1,8
+straight,100,26,DQN,1,5
+straight,100,27,Always fire,3,14
+straight,100,27,Threshold rule,3,13
+straight,100,27,Hit classifier,2,7
+straight,100,27,Q-learning,3,4
+straight,100,27,DQN,1,7
+straight,100,28,Always fire,6,14
+straight,100,28,Threshold rule,6,13
+straight,100,28,Hit classifier,3,8
+straight,100,28,Q-learning,5,8
+straight,100,28,DQN,2,7
+straight,100,29,Always fire,3,14
+straight,100,29,Threshold rule,3,13
+straight,100,29,Hit classifier,4,7
+straight,100,29,Q-learning,4,8
+straight,100,29,DQN,2,5
+straight,100,30,Always fire,6,14
+straight,100,30,Threshold rule,6,13
+straight,100,30,Hit classifier,4,7
+straight,100,30,Q-learning,4,8
+straight,100,30,DQN,4,6
+diagonal,15,1,Always fire,10,14
+diagonal,15,1,Threshold rule,10,11
+diagonal,15,1,Hit classifier,10,11
+diagonal,15,1,Q-learning,10,11
+diagonal,15,1,DQN,10,11
+diagonal,15,2,Always fire,10,14
+diagonal,15,2,Threshold rule,10,11
+diagonal,15,2,Hit classifier,10,11
+diagonal,15,2,Q-learning,10,11
+diagonal,15,2,DQN,10,11
+diagonal,15,3,Always fire,10,14
+diagonal,15,3,Threshold rule,10,11
+diagonal,15,3,Hit classifier,10,11
+diagonal,15,3,Q-learning,10,11
+diagonal,15,3,DQN,10,11
+diagonal,15,4,Always fire,10,14
+diagonal,15,4,Threshold rule,9,11
+diagonal,15,4,Hit classifier,9,11
+diagonal,15,4,Q-learning,9,11
+diagonal,15,4,DQN,10,11
+diagonal,15,5,Always fire,11,14
+diagonal,15,5,Threshold rule,10,11
+diagonal,15,5,Hit classifier,10,11
+diagonal,15,5,Q-learning,11,11
+diagonal,15,5,DQN,10,11
+diagonal,15,6,Always fire,11,14
+diagonal,15,6,Threshold rule,11,11
+diagonal,15,6,Hit classifier,11,11
+diagonal,15,6,Q-learning,10,11
+diagonal,15,6,DQN,11,11
+diagonal,15,7,Always fire,11,14
+diagonal,15,7,Threshold rule,10,11
+diagonal,15,7,Hit classifier,10,11
+diagonal,15,7,Q-learning,10,11
+diagonal,15,7,DQN,10,11
+diagonal,15,8,Always fire,9,14
+diagonal,15,8,Threshold rule,9,11
+diagonal,15,8,Hit classifier,9,11
+diagonal,15,8,Q-learning,10,11
+diagonal,15,8,DQN,10,11
+diagonal,15,9,Always fire,10,14
+diagonal,15,9,Threshold rule,10,11
+diagonal,15,9,Hit classifier,10,11
+diagonal,15,9,Q-learning,10,11
+diagonal,15,9,DQN,10,11
+diagonal,15,10,Always fire,10,14
+diagonal,15,10,Threshold rule,10,11
+diagonal,15,10,Hit classifier,10,11
+diagonal,15,10,Q-learning,10,11
+diagonal,15,10,DQN,10,11
+diagonal,15,11,Always fire,12,14
+diagonal,15,11,Threshold rule,11,11
+diagonal,15,11,Hit classifier,11,11
+diagonal,15,11,Q-learning,11,11
+diagonal,15,11,DQN,9,11
+diagonal,15,12,Always fire,9,14
+diagonal,15,12,Threshold rule,9,11
+diagonal,15,12,Hit classifier,9,11
+diagonal,15,12,Q-learning,9,11
+diagonal,15,12,DQN,11,11
+diagonal,15,13,Always fire,11,14
+diagonal,15,13,Threshold rule,11,11
+diagonal,15,13,Hit classifier,11,11
+diagonal,15,13,Q-learning,9,10
+diagonal,15,13,DQN,10,11
+diagonal,15,14,Always fire,11,14
+diagonal,15,14,Threshold rule,10,11
+diagonal,15,14,Hit classifier,10,11
+diagonal,15,14,Q-learning,9,11
+diagonal,15,14,DQN,10,11
+diagonal,15,15,Always fire,10,14
+diagonal,15,15,Threshold rule,10,11
+diagonal,15,15,Hit classifier,10,11
+diagonal,15,15,Q-learning,10,11
+diagonal,15,15,DQN,10,11
+diagonal,15,16,Always fire,10,14
+diagonal,15,16,Threshold rule,10,11
+diagonal,15,16,Hit classifier,10,11
+diagonal,15,16,Q-learning,10,11
+diagonal,15,16,DQN,10,11
+diagonal,15,17,Always fire,10,14
+diagonal,15,17,Threshold rule,10,11
+diagonal,15,17,Hit classifier,10,11
+diagonal,15,17,Q-learning,10,11
+diagonal,15,17,DQN,10,11
+diagonal,15,18,Always fire,11,14
+diagonal,15,18,Threshold rule,10,11
+diagonal,15,18,Hit classifier,10,11
+diagonal,15,18,Q-learning,9,11
+diagonal,15,18,DQN,10,11
+diagonal,15,19,Always fire,10,14
+diagonal,15,19,Threshold rule,9,11
+diagonal,15,19,Hit classifier,9,11
+diagonal,15,19,Q-learning,9,11
+diagonal,15,19,DQN,11,11
+diagonal,15,20,Always fire,11,14
+diagonal,15,20,Threshold rule,10,11
+diagonal,15,20,Hit classifier,10,11
+diagonal,15,20,Q-learning,10,11
+diagonal,15,20,DQN,10,11
+diagonal,15,21,Always fire,9,14
+diagonal,15,21,Threshold rule,9,11
+diagonal,15,21,Hit classifier,9,11
+diagonal,15,21,Q-learning,9,11
+diagonal,15,21,DQN,10,11
+diagonal,15,22,Always fire,10,14
+diagonal,15,22,Threshold rule,10,11
+diagonal,15,22,Hit classifier,10,11
+diagonal,15,22,Q-learning,10,11
+diagonal,15,22,DQN,10,11
+diagonal,15,23,Always fire,10,14
+diagonal,15,23,Threshold rule,10,11
+diagonal,15,23,Hit classifier,10,11
+diagonal,15,23,Q-learning,10,11
+diagonal,15,23,DQN,10,11
+diagonal,15,24,Always fire,9,14
+diagonal,15,24,Threshold rule,9,11
+diagonal,15,24,Hit classifier,9,11
+diagonal,15,24,Q-learning,9,11
+diagonal,15,24,DQN,10,11
+diagonal,15,25,Always fire,10,14
+diagonal,15,25,Threshold rule,10,11
+diagonal,15,25,Hit classifier,10,11
+diagonal,15,25,Q-learning,10,11
+diagonal,15,25,DQN,10,11
+diagonal,15,26,Always fire,9,14
+diagonal,15,26,Threshold rule,9,11
+diagonal,15,26,Hit classifier,9,11
+diagonal,15,26,Q-learning,10,11
+diagonal,15,26,DQN,10,11
+diagonal,15,27,Always fire,11,14
+diagonal,15,27,Threshold rule,10,11
+diagonal,15,27,Hit classifier,10,11
+diagonal,15,27,Q-learning,10,11
+diagonal,15,27,DQN,11,11
+diagonal,15,28,Always fire,10,14
+diagonal,15,28,Threshold rule,10,11
+diagonal,15,28,Hit classifier,10,11
+diagonal,15,28,Q-learning,10,11
+diagonal,15,28,DQN,10,11
+diagonal,15,29,Always fire,11,14
+diagonal,15,29,Threshold rule,11,11
+diagonal,15,29,Hit classifier,11,11
+diagonal,15,29,Q-learning,11,11
+diagonal,15,29,DQN,10,11
+diagonal,15,30,Always fire,10,14
+diagonal,15,30,Threshold rule,10,11
+diagonal,15,30,Hit classifier,10,11
+diagonal,15,30,Q-learning,10,11
+diagonal,15,30,DQN,10,11
+diagonal,40,1,Always fire,5,14
+diagonal,40,1,Threshold rule,5,11
+diagonal,40,1,Hit classifier,6,10
+diagonal,40,1,Q-learning,6,9
+diagonal,40,1,DQN,6,9
+diagonal,40,2,Always fire,8,14
+diagonal,40,2,Threshold rule,8,11
+diagonal,40,2,Hit classifier,9,11
+diagonal,40,2,Q-learning,7,9
+diagonal,40,2,DQN,8,10
+diagonal,40,3,Always fire,6,14
+diagonal,40,3,Threshold rule,7,11
+diagonal,40,3,Hit classifier,8,9
+diagonal,40,3,Q-learning,8,9
+diagonal,40,3,DQN,9,10
+diagonal,40,4,Always fire,9,14
+diagonal,40,4,Threshold rule,9,11
+diagonal,40,4,Hit classifier,9,11
+diagonal,40,4,Q-learning,10,10
+diagonal,40,4,DQN,9,10
+diagonal,40,5,Always fire,9,14
+diagonal,40,5,Threshold rule,8,11
+diagonal,40,5,Hit classifier,7,10
+diagonal,40,5,Q-learning,8,10
+diagonal,40,5,DQN,8,10
+diagonal,40,6,Always fire,10,14
+diagonal,40,6,Threshold rule,10,11
+diagonal,40,6,Hit classifier,11,11
+diagonal,40,6,Q-learning,10,10
+diagonal,40,6,DQN,10,10
+diagonal,40,7,Always fire,6,14
+diagonal,40,7,Threshold rule,6,11
+diagonal,40,7,Hit classifier,8,10
+diagonal,40,7,Q-learning,6,9
+diagonal,40,7,DQN,6,10
+diagonal,40,8,Always fire,5,14
+diagonal,40,8,Threshold rule,5,11
+diagonal,40,8,Hit classifier,7,11
+diagonal,40,8,Q-learning,6,10
+diagonal,40,8,DQN,5,10
+diagonal,40,9,Always fire,8,14
+diagonal,40,9,Threshold rule,8,11
+diagonal,40,9,Hit classifier,9,11
+diagonal,40,9,Q-learning,9,11
+diagonal,40,9,DQN,8,10
+diagonal,40,10,Always fire,9,14
+diagonal,40,10,Threshold rule,8,11
+diagonal,40,10,Hit classifier,9,11
+diagonal,40,10,Q-learning,9,11
+diagonal,40,10,DQN,9,11
+diagonal,40,11,Always fire,8,14
+diagonal,40,11,Threshold rule,8,11
+diagonal,40,11,Hit classifier,8,11
+diagonal,40,11,Q-learning,8,11
+diagonal,40,11,DQN,7,10
+diagonal,40,12,Always fire,5,14
+diagonal,40,12,Threshold rule,5,12
+diagonal,40,12,Hit classifier,8,11
+diagonal,40,12,Q-learning,8,11
+diagonal,40,12,DQN,7,10
+diagonal,40,13,Always fire,8,14
+diagonal,40,13,Threshold rule,8,11
+diagonal,40,13,Hit classifier,8,10
+diagonal,40,13,Q-learning,7,10
+diagonal,40,13,DQN,8,10
+diagonal,40,14,Always fire,7,14
+diagonal,40,14,Threshold rule,7,11
+diagonal,40,14,Hit classifier,9,11
+diagonal,40,14,Q-learning,7,9
+diagonal,40,14,DQN,8,10
+diagonal,40,15,Always fire,9,14
+diagonal,40,15,Threshold rule,9,11
+diagonal,40,15,Hit classifier,8,11
+diagonal,40,15,Q-learning,9,10
+diagonal,40,15,DQN,11,11
+diagonal,40,16,Always fire,8,14
+diagonal,40,16,Threshold rule,8,11
+diagonal,40,16,Hit classifier,9,11
+diagonal,40,16,Q-learning,9,10
+diagonal,40,16,DQN,9,10
+diagonal,40,17,Always fire,9,14
+diagonal,40,17,Threshold rule,9,11
+diagonal,40,17,Hit classifier,8,11
+diagonal,40,17,Q-learning,8,10
+diagonal,40,17,DQN,9,10
+diagonal,40,18,Always fire,7,14
+diagonal,40,18,Threshold rule,7,11
+diagonal,40,18,Hit classifier,8,11
+diagonal,40,18,Q-learning,8,11
+diagonal,40,18,DQN,8,10
+diagonal,40,19,Always fire,7,14
+diagonal,40,19,Threshold rule,6,11
+diagonal,40,19,Hit classifier,5,10
+diagonal,40,19,Q-learning,5,9
+diagonal,40,19,DQN,6,10
+diagonal,40,20,Always fire,5,14
+diagonal,40,20,Threshold rule,5,12
+diagonal,40,20,Hit classifier,8,11
+diagonal,40,20,Q-learning,8,10
+diagonal,40,20,DQN,8,10
+diagonal,40,21,Always fire,8,14
+diagonal,40,21,Threshold rule,8,12
+diagonal,40,21,Hit classifier,8,11
+diagonal,40,21,Q-learning,8,10
+diagonal,40,21,DQN,8,10
+diagonal,40,22,Always fire,7,14
+diagonal,40,22,Threshold rule,7,11
+diagonal,40,22,Hit classifier,7,10
+diagonal,40,22,Q-learning,6,10
+diagonal,40,22,DQN,6,10
+diagonal,40,23,Always fire,6,14
+diagonal,40,23,Threshold rule,6,11
+diagonal,40,23,Hit classifier,6,10
+diagonal,40,23,Q-learning,6,10
+diagonal,40,23,DQN,7,10
+diagonal,40,24,Always fire,6,14
+diagonal,40,24,Threshold rule,6,11
+diagonal,40,24,Hit classifier,4,10
+diagonal,40,24,Q-learning,5,9
+diagonal,40,24,DQN,5,10
+diagonal,40,25,Always fire,8,14
+diagonal,40,25,Threshold rule,8,11
+diagonal,40,25,Hit classifier,8,10
+diagonal,40,25,Q-learning,8,10
+diagonal,40,25,DQN,8,10
+diagonal,40,26,Always fire,7,14
+diagonal,40,26,Threshold rule,7,11
+diagonal,40,26,Hit classifier,8,11
+diagonal,40,26,Q-learning,6,11
+diagonal,40,26,DQN,7,10
+diagonal,40,27,Always fire,7,14
+diagonal,40,27,Threshold rule,7,11
+diagonal,40,27,Hit classifier,5,11
+diagonal,40,27,Q-learning,6,10
+diagonal,40,27,DQN,8,10
+diagonal,40,28,Always fire,10,14
+diagonal,40,28,Threshold rule,9,11
+diagonal,40,28,Hit classifier,8,11
+diagonal,40,28,Q-learning,10,10
+diagonal,40,28,DQN,9,11
+diagonal,40,29,Always fire,8,14
+diagonal,40,29,Threshold rule,8,11
+diagonal,40,29,Hit classifier,8,10
+diagonal,40,29,Q-learning,10,11
+diagonal,40,29,DQN,8,10
+diagonal,40,30,Always fire,8,14
+diagonal,40,30,Threshold rule,8,11
+diagonal,40,30,Hit classifier,8,11
+diagonal,40,30,Q-learning,8,10
+diagonal,40,30,DQN,8,10
+diagonal,60,1,Always fire,4,14
+diagonal,60,1,Threshold rule,4,11
+diagonal,60,1,Hit classifier,5,9
+diagonal,60,1,Q-learning,4,8
+diagonal,60,1,DQN,4,7
+diagonal,60,2,Always fire,7,14
+diagonal,60,2,Threshold rule,7,11
+diagonal,60,2,Hit classifier,8,9
+diagonal,60,2,Q-learning,8,9
+diagonal,60,2,DQN,6,7
+diagonal,60,3,Always fire,5,14
+diagonal,60,3,Threshold rule,5,11
+diagonal,60,3,Hit classifier,7,9
+diagonal,60,3,Q-learning,8,9
+diagonal,60,3,DQN,5,7
+diagonal,60,4,Always fire,7,14
+diagonal,60,4,Threshold rule,7,11
+diagonal,60,4,Hit classifier,9,10
+diagonal,60,4,Q-learning,9,9
+diagonal,60,4,DQN,8,9
+diagonal,60,5,Always fire,8,14
+diagonal,60,5,Threshold rule,7,11
+diagonal,60,5,Hit classifier,6,10
+diagonal,60,5,Q-learning,7,8
+diagonal,60,5,DQN,5,9
+diagonal,60,6,Always fire,10,14
+diagonal,60,6,Threshold rule,10,11
+diagonal,60,6,Hit classifier,9,10
+diagonal,60,6,Q-learning,8,9
+diagonal,60,6,DQN,7,7
+diagonal,60,7,Always fire,5,14
+diagonal,60,7,Threshold rule,5,11
+diagonal,60,7,Hit classifier,4,9
+diagonal,60,7,Q-learning,4,7
+diagonal,60,7,DQN,6,8
+diagonal,60,8,Always fire,2,14
+diagonal,60,8,Threshold rule,2,11
+diagonal,60,8,Hit classifier,4,10
+diagonal,60,8,Q-learning,4,9
+diagonal,60,8,DQN,2,8
+diagonal,60,9,Always fire,8,14
+diagonal,60,9,Threshold rule,8,11
+diagonal,60,9,Hit classifier,8,10
+diagonal,60,9,Q-learning,8,9
+diagonal,60,9,DQN,7,7
+diagonal,60,10,Always fire,8,14
+diagonal,60,10,Threshold rule,7,11
+diagonal,60,10,Hit classifier,6,10
+diagonal,60,10,Q-learning,6,9
+diagonal,60,10,DQN,7,7
+diagonal,60,11,Always fire,4,14
+diagonal,60,11,Threshold rule,4,11
+diagonal,60,11,Hit classifier,3,10
+diagonal,60,11,Q-learning,3,9
+diagonal,60,11,DQN,2,7
+diagonal,60,12,Always fire,3,14
+diagonal,60,12,Threshold rule,3,12
+diagonal,60,12,Hit classifier,4,9
+diagonal,60,12,Q-learning,4,8
+diagonal,60,12,DQN,4,8
+diagonal,60,13,Always fire,5,14
+diagonal,60,13,Threshold rule,5,11
+diagonal,60,13,Hit classifier,7,10
+diagonal,60,13,Q-learning,6,9
+diagonal,60,13,DQN,4,8
+diagonal,60,14,Always fire,6,14
+diagonal,60,14,Threshold rule,6,11
+diagonal,60,14,Hit classifier,7,9
+diagonal,60,14,Q-learning,7,8
+diagonal,60,14,DQN,7,8
+diagonal,60,15,Always fire,7,14
+diagonal,60,15,Threshold rule,7,11
+diagonal,60,15,Hit classifier,2,9
+diagonal,60,15,Q-learning,4,7
+diagonal,60,15,DQN,3,7
+diagonal,60,16,Always fire,7,14
+diagonal,60,16,Threshold rule,7,11
+diagonal,60,16,Hit classifier,6,10
+diagonal,60,16,Q-learning,5,9
+diagonal,60,16,DQN,5,7
+diagonal,60,17,Always fire,7,14
+diagonal,60,17,Threshold rule,7,11
+diagonal,60,17,Hit classifier,7,9
+diagonal,60,17,Q-learning,7,8
+diagonal,60,17,DQN,7,8
+diagonal,60,18,Always fire,6,14
+diagonal,60,18,Threshold rule,6,11
+diagonal,60,18,Hit classifier,5,11
+diagonal,60,18,Q-learning,5,10
+diagonal,60,18,DQN,7,7
+diagonal,60,19,Always fire,6,14
+diagonal,60,19,Threshold rule,5,11
+diagonal,60,19,Hit classifier,6,9
+diagonal,60,19,Q-learning,6,8
+diagonal,60,19,DQN,4,7
+diagonal,60,20,Always fire,2,14
+diagonal,60,20,Threshold rule,2,12
+diagonal,60,20,Hit classifier,3,10
+diagonal,60,20,Q-learning,2,10
+diagonal,60,20,DQN,4,7
+diagonal,60,21,Always fire,6,14
+diagonal,60,21,Threshold rule,6,12
+diagonal,60,21,Hit classifier,5,10
+diagonal,60,21,Q-learning,5,9
+diagonal,60,21,DQN,7,9
+diagonal,60,22,Always fire,6,14
+diagonal,60,22,Threshold rule,6,11
+diagonal,60,22,Hit classifier,5,8
+diagonal,60,22,Q-learning,4,8
+diagonal,60,22,DQN,6,8
+diagonal,60,23,Always fire,5,14
+diagonal,60,23,Threshold rule,6,11
+diagonal,60,23,Hit classifier,5,7
+diagonal,60,23,Q-learning,5,8
+diagonal,60,23,DQN,6,8
+diagonal,60,24,Always fire,2,14
+diagonal,60,24,Threshold rule,2,11
+diagonal,60,24,Hit classifier,2,8
+diagonal,60,24,Q-learning,4,7
+diagonal,60,24,DQN,2,8
+diagonal,60,25,Always fire,7,14
+diagonal,60,25,Threshold rule,7,11
+diagonal,60,25,Hit classifier,6,10
+diagonal,60,25,Q-learning,6,9
+diagonal,60,25,DQN,6,7
+diagonal,60,26,Always fire,4,14
+diagonal,60,26,Threshold rule,4,11
+diagonal,60,26,Hit classifier,7,10
+diagonal,60,26,Q-learning,7,9
+diagonal,60,26,DQN,7,8
+diagonal,60,27,Always fire,5,14
+diagonal,60,27,Threshold rule,5,11
+diagonal,60,27,Hit classifier,5,10
+diagonal,60,27,Q-learning,5,8
+diagonal,60,27,DQN,3,9
+diagonal,60,28,Always fire,8,14
+diagonal,60,28,Threshold rule,8,12
+diagonal,60,28,Hit classifier,7,10
+diagonal,60,28,Q-learning,7,8
+diagonal,60,28,DQN,4,8
+diagonal,60,29,Always fire,6,14
+diagonal,60,29,Threshold rule,6,11
+diagonal,60,29,Hit classifier,6,10
+diagonal,60,29,Q-learning,6,9
+diagonal,60,29,DQN,6,8
+diagonal,60,30,Always fire,8,14
+diagonal,60,30,Threshold rule,8,11
+diagonal,60,30,Hit classifier,7,9
+diagonal,60,30,Q-learning,6,8
+diagonal,60,30,DQN,7,7
+diagonal,80,1,Always fire,3,14
+diagonal,80,1,Threshold rule,3,11
+diagonal,80,1,Hit classifier,2,6
+diagonal,80,1,Q-learning,1,6
+diagonal,80,1,DQN,3,7
+diagonal,80,2,Always fire,6,14
+diagonal,80,2,Threshold rule,7,11
+diagonal,80,2,Hit classifier,8,8
+diagonal,80,2,Q-learning,8,8
+diagonal,80,2,DQN,6,8
+diagonal,80,3,Always fire,3,14
+diagonal,80,3,Threshold rule,5,11
+diagonal,80,3,Hit classifier,4,7
+diagonal,80,3,Q-learning,4,7
+diagonal,80,3,DQN,3,6
+diagonal,80,4,Always fire,7,14
+diagonal,80,4,Threshold rule,7,11
+diagonal,80,4,Hit classifier,7,9
+diagonal,80,4,Q-learning,9,9
+diagonal,80,4,DQN,6,8
+diagonal,80,5,Always fire,5,14
+diagonal,80,5,Threshold rule,5,11
+diagonal,80,5,Hit classifier,5,8
+diagonal,80,5,Q-learning,6,8
+diagonal,80,5,DQN,5,7
+diagonal,80,6,Always fire,6,14
+diagonal,80,6,Threshold rule,6,11
+diagonal,80,6,Hit classifier,5,8
+diagonal,80,6,Q-learning,7,9
+diagonal,80,6,DQN,5,7
+diagonal,80,7,Always fire,3,14
+diagonal,80,7,Threshold rule,3,11
+diagonal,80,7,Hit classifier,2,7
+diagonal,80,7,Q-learning,2,5
+diagonal,80,7,DQN,3,8
+diagonal,80,8,Always fire,2,14
+diagonal,80,8,Threshold rule,2,11
+diagonal,80,8,Hit classifier,3,9
+diagonal,80,8,Q-learning,3,6
+diagonal,80,8,DQN,3,8
+diagonal,80,9,Always fire,8,14
+diagonal,80,9,Threshold rule,8,11
+diagonal,80,9,Hit classifier,8,9
+diagonal,80,9,Q-learning,7,9
+diagonal,80,9,DQN,7,7
+diagonal,80,10,Always fire,6,14
+diagonal,80,10,Threshold rule,5,11
+diagonal,80,10,Hit classifier,6,9
+diagonal,80,10,Q-learning,5,9
+diagonal,80,10,DQN,7,8
+diagonal,80,11,Always fire,2,14
+diagonal,80,11,Threshold rule,2,11
+diagonal,80,11,Hit classifier,1,9
+diagonal,80,11,Q-learning,1,9
+diagonal,80,11,DQN,1,7
+diagonal,80,12,Always fire,3,14
+diagonal,80,12,Threshold rule,3,12
+diagonal,80,12,Hit classifier,4,9
+diagonal,80,12,Q-learning,4,8
+diagonal,80,12,DQN,4,7
+diagonal,80,13,Always fire,2,14
+diagonal,80,13,Threshold rule,2,11
+diagonal,80,13,Hit classifier,2,7
+diagonal,80,13,Q-learning,4,8
+diagonal,80,13,DQN,4,8
+diagonal,80,14,Always fire,6,14
+diagonal,80,14,Threshold rule,6,11
+diagonal,80,14,Hit classifier,6,8
+diagonal,80,14,Q-learning,6,8
+diagonal,80,14,DQN,5,7
+diagonal,80,15,Always fire,5,14
+diagonal,80,15,Threshold rule,5,12
+diagonal,80,15,Hit classifier,3,6
+diagonal,80,15,Q-learning,1,6
+diagonal,80,15,DQN,0,6
+diagonal,80,16,Always fire,6,14
+diagonal,80,16,Threshold rule,6,11
+diagonal,80,16,Hit classifier,5,9
+diagonal,80,16,Q-learning,6,9
+diagonal,80,16,DQN,4,7
+diagonal,80,17,Always fire,6,14
+diagonal,80,17,Threshold rule,6,11
+diagonal,80,17,Hit classifier,5,8
+diagonal,80,17,Q-learning,6,8
+diagonal,80,17,DQN,6,7
+diagonal,80,18,Always fire,4,14
+diagonal,80,18,Threshold rule,4,12
+diagonal,80,18,Hit classifier,5,9
+diagonal,80,18,Q-learning,5,9
+diagonal,80,18,DQN,6,7
+diagonal,80,19,Always fire,5,14
+diagonal,80,19,Threshold rule,4,11
+diagonal,80,19,Hit classifier,5,7
+diagonal,80,19,Q-learning,5,7
+diagonal,80,19,DQN,4,7
+diagonal,80,20,Always fire,2,14
+diagonal,80,20,Threshold rule,2,12
+diagonal,80,20,Hit classifier,2,8
+diagonal,80,20,Q-learning,2,7
+diagonal,80,20,DQN,3,8
+diagonal,80,21,Always fire,5,14
+diagonal,80,21,Threshold rule,5,12
+diagonal,80,21,Hit classifier,4,8
+diagonal,80,21,Q-learning,5,8
+diagonal,80,21,DQN,5,9
+diagonal,80,22,Always fire,3,14
+diagonal,80,22,Threshold rule,3,12
+diagonal,80,22,Hit classifier,3,6
+diagonal,80,22,Q-learning,2,7
+diagonal,80,22,DQN,3,8
+diagonal,80,23,Always fire,5,14
+diagonal,80,23,Threshold rule,5,11
+diagonal,80,23,Hit classifier,5,6
+diagonal,80,23,Q-learning,5,7
+diagonal,80,23,DQN,4,6
+diagonal,80,24,Always fire,0,14
+diagonal,80,24,Threshold rule,0,11
+diagonal,80,24,Hit classifier,0,5
+diagonal,80,24,Q-learning,1,6
+diagonal,80,24,DQN,2,8
+diagonal,80,25,Always fire,6,14
+diagonal,80,25,Threshold rule,6,11
+diagonal,80,25,Hit classifier,5,8
+diagonal,80,25,Q-learning,4,9
+diagonal,80,25,DQN,6,8
+diagonal,80,26,Always fire,1,14
+diagonal,80,26,Threshold rule,1,11
+diagonal,80,26,Hit classifier,2,9
+diagonal,80,26,Q-learning,1,9
+diagonal,80,26,DQN,1,7
+diagonal,80,27,Always fire,2,14
+diagonal,80,27,Threshold rule,2,11
+diagonal,80,27,Hit classifier,2,8
+diagonal,80,27,Q-learning,2,7
+diagonal,80,27,DQN,3,9
+diagonal,80,28,Always fire,4,14
+diagonal,80,28,Threshold rule,4,12
+diagonal,80,28,Hit classifier,7,10
+diagonal,80,28,Q-learning,4,8
+diagonal,80,28,DQN,6,8
+diagonal,80,29,Always fire,5,14
+diagonal,80,29,Threshold rule,5,11
+diagonal,80,29,Hit classifier,5,9
+diagonal,80,29,Q-learning,5,8
+diagonal,80,29,DQN,5,7
+diagonal,80,30,Always fire,8,14
+diagonal,80,30,Threshold rule,8,11
+diagonal,80,30,Hit classifier,6,9
+diagonal,80,30,Q-learning,6,8
+diagonal,80,30,DQN,5,6
+diagonal,100,1,Always fire,3,14
+diagonal,100,1,Threshold rule,3,11
+diagonal,100,1,Hit classifier,0,1
+diagonal,100,1,Q-learning,1,6
+diagonal,100,1,DQN,1,4
+diagonal,100,2,Always fire,3,14
+diagonal,100,2,Threshold rule,4,11
+diagonal,100,2,Hit classifier,5,6
+diagonal,100,2,Q-learning,4,7
+diagonal,100,2,DQN,3,6
+diagonal,100,3,Always fire,2,14
+diagonal,100,3,Threshold rule,3,11
+diagonal,100,3,Hit classifier,2,4
+diagonal,100,3,Q-learning,3,7
+diagonal,100,3,DQN,2,5
+diagonal,100,4,Always fire,5,14
+diagonal,100,4,Threshold rule,5,11
+diagonal,100,4,Hit classifier,4,7
+diagonal,100,4,Q-learning,6,8
+diagonal,100,4,DQN,4,6
+diagonal,100,5,Always fire,3,14
+diagonal,100,5,Threshold rule,3,11
+diagonal,100,5,Hit classifier,5,5
+diagonal,100,5,Q-learning,5,8
+diagonal,100,5,DQN,5,7
+diagonal,100,6,Always fire,5,14
+diagonal,100,6,Threshold rule,5,11
+diagonal,100,6,Hit classifier,4,6
+diagonal,100,6,Q-learning,5,7
+diagonal,100,6,DQN,2,5
+diagonal,100,7,Always fire,2,14
+diagonal,100,7,Threshold rule,2,11
+diagonal,100,7,Hit classifier,0,3
+diagonal,100,7,Q-learning,2,4
+diagonal,100,7,DQN,2,5
+diagonal,100,8,Always fire,2,14
+diagonal,100,8,Threshold rule,2,11
+diagonal,100,8,Hit classifier,1,4
+diagonal,100,8,Q-learning,3,5
+diagonal,100,8,DQN,2,5
+diagonal,100,9,Always fire,6,14
+diagonal,100,9,Threshold rule,6,11
+diagonal,100,9,Hit classifier,5,7
+diagonal,100,9,Q-learning,5,8
+diagonal,100,9,DQN,4,5
+diagonal,100,10,Always fire,4,14
+diagonal,100,10,Threshold rule,3,11
+diagonal,100,10,Hit classifier,2,7
+diagonal,100,10,Q-learning,2,8
+diagonal,100,10,DQN,4,7
+diagonal,100,11,Always fire,3,14
+diagonal,100,11,Threshold rule,3,11
+diagonal,100,11,Hit classifier,1,7
+diagonal,100,11,Q-learning,1,7
+diagonal,100,11,DQN,1,5
+diagonal,100,12,Always fire,3,14
+diagonal,100,12,Threshold rule,3,13
+diagonal,100,12,Hit classifier,3,7
+diagonal,100,12,Q-learning,3,7
+diagonal,100,12,DQN,3,7
+diagonal,100,13,Always fire,2,14
+diagonal,100,13,Threshold rule,2,11
+diagonal,100,13,Hit classifier,1,6
+diagonal,100,13,Q-learning,2,7
+diagonal,100,13,DQN,2,5
+diagonal,100,14,Always fire,4,14
+diagonal,100,14,Threshold rule,4,11
+diagonal,100,14,Hit classifier,4,6
+diagonal,100,14,Q-learning,5,6
+diagonal,100,14,DQN,4,6
+diagonal,100,15,Always fire,3,14
+diagonal,100,15,Threshold rule,3,12
+diagonal,100,15,Hit classifier,0,4
+diagonal,100,15,Q-learning,1,6
+diagonal,100,15,DQN,0,3
+diagonal,100,16,Always fire,5,14
+diagonal,100,16,Threshold rule,5,11
+diagonal,100,16,Hit classifier,2,6
+diagonal,100,16,Q-learning,5,9
+diagonal,100,16,DQN,3,7
+diagonal,100,17,Always fire,4,14
+diagonal,100,17,Threshold rule,4,11
+diagonal,100,17,Hit classifier,2,5
+diagonal,100,17,Q-learning,6,8
+diagonal,100,17,DQN,5,7
+diagonal,100,18,Always fire,1,14
+diagonal,100,18,Threshold rule,1,12
+diagonal,100,18,Hit classifier,1,6
+diagonal,100,18,Q-learning,3,8
+diagonal,100,18,DQN,2,7
+diagonal,100,19,Always fire,4,14
+diagonal,100,19,Threshold rule,3,12
+diagonal,100,19,Hit classifier,2,6
+diagonal,100,19,Q-learning,2,6
+diagonal,100,19,DQN,3,6
+diagonal,100,20,Always fire,1,14
+diagonal,100,20,Threshold rule,1,12
+diagonal,100,20,Hit classifier,2,7
+diagonal,100,20,Q-learning,1,7
+diagonal,100,20,DQN,2,6
+diagonal,100,21,Always fire,5,14
+diagonal,100,21,Threshold rule,5,12
+diagonal,100,21,Hit classifier,3,7
+diagonal,100,21,Q-learning,5,8
+diagonal,100,21,DQN,1,5
+diagonal,100,22,Always fire,3,14
+diagonal,100,22,Threshold rule,3,12
+diagonal,100,22,Hit classifier,0,3
+diagonal,100,22,Q-learning,0,6
+diagonal,100,22,DQN,0,6
+diagonal,100,23,Always fire,5,14
+diagonal,100,23,Threshold rule,5,11
+diagonal,100,23,Hit classifier,2,4
+diagonal,100,23,Q-learning,2,4
+diagonal,100,23,DQN,2,5
+diagonal,100,24,Always fire,1,14
+diagonal,100,24,Threshold rule,0,11
+diagonal,100,24,Hit classifier,0,3
+diagonal,100,24,Q-learning,0,5
+diagonal,100,24,DQN,0,4
+diagonal,100,25,Always fire,5,14
+diagonal,100,25,Threshold rule,5,11
+diagonal,100,25,Hit classifier,3,5
+diagonal,100,25,Q-learning,2,8
+diagonal,100,25,DQN,3,7
+diagonal,100,26,Always fire,1,14
+diagonal,100,26,Threshold rule,1,11
+diagonal,100,26,Hit classifier,1,6
+diagonal,100,26,Q-learning,1,8
+diagonal,100,26,DQN,1,5
+diagonal,100,27,Always fire,2,14
+diagonal,100,27,Threshold rule,2,11
+diagonal,100,27,Hit classifier,0,6
+diagonal,100,27,Q-learning,1,7
+diagonal,100,27,DQN,2,7
+diagonal,100,28,Always fire,2,14
+diagonal,100,28,Threshold rule,2,12
+diagonal,100,28,Hit classifier,1,8
+diagonal,100,28,Q-learning,2,9
+diagonal,100,28,DQN,1,8
+diagonal,100,29,Always fire,3,14
+diagonal,100,29,Threshold rule,3,11
+diagonal,100,29,Hit classifier,2,6
+diagonal,100,29,Q-learning,3,7
+diagonal,100,29,DQN,4,6
+diagonal,100,30,Always fire,4,14
+diagonal,100,30,Threshold rule,4,11
+diagonal,100,30,Hit classifier,4,7
+diagonal,100,30,Q-learning,5,7
+diagonal,100,30,DQN,5,6
+turning,15,1,Always fire,9,15
+turning,15,1,Threshold rule,9,11
+turning,15,1,Hit classifier,9,11
+turning,15,1,Q-learning,10,11
+turning,15,1,DQN,9,11
+turning,15,2,Always fire,9,15
+turning,15,2,Threshold rule,9,11
+turning,15,2,Hit classifier,9,11
+turning,15,2,Q-learning,8,11
+turning,15,2,DQN,9,11
+turning,15,3,Always fire,8,15
+turning,15,3,Threshold rule,8,11
+turning,15,3,Hit classifier,8,11
+turning,15,3,Q-learning,8,11
+turning,15,3,DQN,9,11
+turning,15,4,Always fire,8,15
+turning,15,4,Threshold rule,8,11
+turning,15,4,Hit classifier,8,11
+turning,15,4,Q-learning,9,11
+turning,15,4,DQN,9,11
+turning,15,5,Always fire,9,15
+turning,15,5,Threshold rule,9,11
+turning,15,5,Hit classifier,9,11
+turning,15,5,Q-learning,8,11
+turning,15,5,DQN,8,11
+turning,15,6,Always fire,9,15
+turning,15,6,Threshold rule,9,11
+turning,15,6,Hit classifier,9,11
+turning,15,6,Q-learning,8,11
+turning,15,6,DQN,10,11
+turning,15,7,Always fire,8,15
+turning,15,7,Threshold rule,8,11
+turning,15,7,Hit classifier,8,11
+turning,15,7,Q-learning,10,11
+turning,15,7,DQN,11,11
+turning,15,8,Always fire,8,15
+turning,15,8,Threshold rule,8,11
+turning,15,8,Hit classifier,8,11
+turning,15,8,Q-learning,8,11
+turning,15,8,DQN,10,11
+turning,15,9,Always fire,10,15
+turning,15,9,Threshold rule,10,11
+turning,15,9,Hit classifier,10,11
+turning,15,9,Q-learning,10,11
+turning,15,9,DQN,10,11
+turning,15,10,Always fire,10,15
+turning,15,10,Threshold rule,10,11
+turning,15,10,Hit classifier,10,11
+turning,15,10,Q-learning,9,11
+turning,15,10,DQN,9,11
+turning,15,11,Always fire,11,15
+turning,15,11,Threshold rule,11,11
+turning,15,11,Hit classifier,11,11
+turning,15,11,Q-learning,11,11
+turning,15,11,DQN,9,11
+turning,15,12,Always fire,8,15
+turning,15,12,Threshold rule,8,11
+turning,15,12,Hit classifier,8,11
+turning,15,12,Q-learning,10,11
+turning,15,12,DQN,9,11
+turning,15,13,Always fire,10,15
+turning,15,13,Threshold rule,10,11
+turning,15,13,Hit classifier,10,11
+turning,15,13,Q-learning,8,11
+turning,15,13,DQN,8,11
+turning,15,14,Always fire,10,15
+turning,15,14,Threshold rule,10,11
+turning,15,14,Hit classifier,10,11
+turning,15,14,Q-learning,9,11
+turning,15,14,DQN,11,11
+turning,15,15,Always fire,11,15
+turning,15,15,Threshold rule,11,11
+turning,15,15,Hit classifier,11,11
+turning,15,15,Q-learning,9,11
+turning,15,15,DQN,10,11
+turning,15,16,Always fire,11,15
+turning,15,16,Threshold rule,11,11
+turning,15,16,Hit classifier,11,11
+turning,15,16,Q-learning,11,11
+turning,15,16,DQN,9,11
+turning,15,17,Always fire,10,15
+turning,15,17,Threshold rule,10,11
+turning,15,17,Hit classifier,10,11
+turning,15,17,Q-learning,8,11
+turning,15,17,DQN,8,11
+turning,15,18,Always fire,10,15
+turning,15,18,Threshold rule,10,11
+turning,15,18,Hit classifier,10,11
+turning,15,18,Q-learning,9,11
+turning,15,18,DQN,9,11
+turning,15,19,Always fire,10,15
+turning,15,19,Threshold rule,10,11
+turning,15,19,Hit classifier,10,11
+turning,15,19,Q-learning,10,11
+turning,15,19,DQN,10,11
+turning,15,20,Always fire,9,15
+turning,15,20,Threshold rule,9,11
+turning,15,20,Hit classifier,9,11
+turning,15,20,Q-learning,8,11
+turning,15,20,DQN,10,11
+turning,15,21,Always fire,9,15
+turning,15,21,Threshold rule,9,11
+turning,15,21,Hit classifier,9,11
+turning,15,21,Q-learning,8,11
+turning,15,21,DQN,9,11
+turning,15,22,Always fire,8,15
+turning,15,22,Threshold rule,8,11
+turning,15,22,Hit classifier,8,11
+turning,15,22,Q-learning,8,11
+turning,15,22,DQN,9,11
+turning,15,23,Always fire,9,15
+turning,15,23,Threshold rule,9,11
+turning,15,23,Hit classifier,9,11
+turning,15,23,Q-learning,9,11
+turning,15,23,DQN,9,11
+turning,15,24,Always fire,8,15
+turning,15,24,Threshold rule,8,11
+turning,15,24,Hit classifier,8,11
+turning,15,24,Q-learning,9,11
+turning,15,24,DQN,9,11
+turning,15,25,Always fire,10,15
+turning,15,25,Threshold rule,10,11
+turning,15,25,Hit classifier,10,11
+turning,15,25,Q-learning,9,11
+turning,15,25,DQN,10,11
+turning,15,26,Always fire,9,15
+turning,15,26,Threshold rule,9,11
+turning,15,26,Hit classifier,9,11
+turning,15,26,Q-learning,10,11
+turning,15,26,DQN,9,11
+turning,15,27,Always fire,10,15
+turning,15,27,Threshold rule,10,11
+turning,15,27,Hit classifier,10,11
+turning,15,27,Q-learning,11,11
+turning,15,27,DQN,8,11
+turning,15,28,Always fire,9,15
+turning,15,28,Threshold rule,9,11
+turning,15,28,Hit classifier,9,11
+turning,15,28,Q-learning,11,11
+turning,15,28,DQN,10,11
+turning,15,29,Always fire,10,15
+turning,15,29,Threshold rule,10,11
+turning,15,29,Hit classifier,10,11
+turning,15,29,Q-learning,10,11
+turning,15,29,DQN,10,11
+turning,15,30,Always fire,9,15
+turning,15,30,Threshold rule,9,11
+turning,15,30,Hit classifier,9,11
+turning,15,30,Q-learning,9,11
+turning,15,30,DQN,10,11
+turning,40,1,Always fire,5,15
+turning,40,1,Threshold rule,5,11
+turning,40,1,Hit classifier,5,10
+turning,40,1,Q-learning,4,8
+turning,40,1,DQN,5,9
+turning,40,2,Always fire,5,15
+turning,40,2,Threshold rule,5,11
+turning,40,2,Hit classifier,5,11
+turning,40,2,Q-learning,3,8
+turning,40,2,DQN,4,10
+turning,40,3,Always fire,6,15
+turning,40,3,Threshold rule,6,11
+turning,40,3,Hit classifier,5,9
+turning,40,3,Q-learning,6,8
+turning,40,3,DQN,5,9
+turning,40,4,Always fire,6,15
+turning,40,4,Threshold rule,6,11
+turning,40,4,Hit classifier,6,11
+turning,40,4,Q-learning,7,9
+turning,40,4,DQN,7,9
+turning,40,5,Always fire,5,15
+turning,40,5,Threshold rule,5,11
+turning,40,5,Hit classifier,6,11
+turning,40,5,Q-learning,5,10
+turning,40,5,DQN,4,9
+turning,40,6,Always fire,7,15
+turning,40,6,Threshold rule,7,11
+turning,40,6,Hit classifier,7,10
+turning,40,6,Q-learning,4,8
+turning,40,6,DQN,5,10
+turning,40,7,Always fire,4,15
+turning,40,7,Threshold rule,4,11
+turning,40,7,Hit classifier,3,10
+turning,40,7,Q-learning,1,8
+turning,40,7,DQN,3,9
+turning,40,8,Always fire,3,15
+turning,40,8,Threshold rule,3,11
+turning,40,8,Hit classifier,3,10
+turning,40,8,Q-learning,4,9
+turning,40,8,DQN,3,9
+turning,40,9,Always fire,5,15
+turning,40,9,Threshold rule,5,11
+turning,40,9,Hit classifier,7,11
+turning,40,9,Q-learning,6,10
+turning,40,9,DQN,5,10
+turning,40,10,Always fire,7,15
+turning,40,10,Threshold rule,7,11
+turning,40,10,Hit classifier,7,11
+turning,40,10,Q-learning,5,10
+turning,40,10,DQN,6,10
+turning,40,11,Always fire,7,15
+turning,40,11,Threshold rule,7,11
+turning,40,11,Hit classifier,6,11
+turning,40,11,Q-learning,4,8
+turning,40,11,DQN,5,10
+turning,40,12,Always fire,3,15
+turning,40,12,Threshold rule,3,12
+turning,40,12,Hit classifier,5,11
+turning,40,12,Q-learning,3,10
+turning,40,12,DQN,4,10
+turning,40,13,Always fire,4,15
+turning,40,13,Threshold rule,4,11
+turning,40,13,Hit classifier,5,11
+turning,40,13,Q-learning,5,10
+turning,40,13,DQN,6,10
+turning,40,14,Always fire,4,15
+turning,40,14,Threshold rule,4,11
+turning,40,14,Hit classifier,7,11
+turning,40,14,Q-learning,6,8
+turning,40,14,DQN,6,11
+turning,40,15,Always fire,8,15
+turning,40,15,Threshold rule,8,11
+turning,40,15,Hit classifier,9,11
+turning,40,15,Q-learning,5,8
+turning,40,15,DQN,8,10
+turning,40,16,Always fire,10,15
+turning,40,16,Threshold rule,10,11
+turning,40,16,Hit classifier,8,11
+turning,40,16,Q-learning,6,9
+turning,40,16,DQN,10,10
+turning,40,17,Always fire,6,15
+turning,40,17,Threshold rule,6,11
+turning,40,17,Hit classifier,8,11
+turning,40,17,Q-learning,6,10
+turning,40,17,DQN,7,10
+turning,40,18,Always fire,5,15
+turning,40,18,Threshold rule,5,11
+turning,40,18,Hit classifier,4,11
+turning,40,18,Q-learning,5,10
+turning,40,18,DQN,6,10
+turning,40,19,Always fire,4,15
+turning,40,19,Threshold rule,4,11
+turning,40,19,Hit classifier,6,11
+turning,40,19,Q-learning,4,8
+turning,40,19,DQN,5,10
+turning,40,20,Always fire,7,15
+turning,40,20,Threshold rule,7,11
+turning,40,20,Hit classifier,7,11
+turning,40,20,Q-learning,8,10
+turning,40,20,DQN,6,10
+turning,40,21,Always fire,4,15
+turning,40,21,Threshold rule,4,11
+turning,40,21,Hit classifier,4,10
+turning,40,21,Q-learning,4,10
+turning,40,21,DQN,3,10
+turning,40,22,Always fire,6,15
+turning,40,22,Threshold rule,6,11
+turning,40,22,Hit classifier,6,10
+turning,40,22,Q-learning,4,9
+turning,40,22,DQN,6,10
+turning,40,23,Always fire,6,15
+turning,40,23,Threshold rule,6,11
+turning,40,23,Hit classifier,4,10
+turning,40,23,Q-learning,2,8
+turning,40,23,DQN,6,10
+turning,40,24,Always fire,5,15
+turning,40,24,Threshold rule,5,11
+turning,40,24,Hit classifier,4,10
+turning,40,24,Q-learning,7,10
+turning,40,24,DQN,6,9
+turning,40,25,Always fire,6,15
+turning,40,25,Threshold rule,6,11
+turning,40,25,Hit classifier,7,10
+turning,40,25,Q-learning,6,9
+turning,40,25,DQN,7,10
+turning,40,26,Always fire,4,15
+turning,40,26,Threshold rule,4,11
+turning,40,26,Hit classifier,4,11
+turning,40,26,Q-learning,3,9
+turning,40,26,DQN,4,10
+turning,40,27,Always fire,3,15
+turning,40,27,Threshold rule,3,11
+turning,40,27,Hit classifier,4,11
+turning,40,27,Q-learning,4,8
+turning,40,27,DQN,4,10
+turning,40,28,Always fire,7,15
+turning,40,28,Threshold rule,7,11
+turning,40,28,Hit classifier,6,11
+turning,40,28,Q-learning,4,9
+turning,40,28,DQN,7,10
+turning,40,29,Always fire,5,15
+turning,40,29,Threshold rule,5,11
+turning,40,29,Hit classifier,8,10
+turning,40,29,Q-learning,5,10
+turning,40,29,DQN,6,10
+turning,40,30,Always fire,4,15
+turning,40,30,Threshold rule,4,11
+turning,40,30,Hit classifier,6,11
+turning,40,30,Q-learning,6,10
+turning,40,30,DQN,7,10
+turning,60,1,Always fire,4,15
+turning,60,1,Threshold rule,4,11
+turning,60,1,Hit classifier,5,9
+turning,60,1,Q-learning,3,8
+turning,60,1,DQN,3,8
+turning,60,2,Always fire,3,15
+turning,60,2,Threshold rule,3,11
+turning,60,2,Hit classifier,2,8
+turning,60,2,Q-learning,2,8
+turning,60,2,DQN,2,8
+turning,60,3,Always fire,3,15
+turning,60,3,Threshold rule,4,11
+turning,60,3,Hit classifier,5,8
+turning,60,3,Q-learning,3,6
+turning,60,3,DQN,3,7
+turning,60,4,Always fire,3,15
+turning,60,4,Threshold rule,3,11
+turning,60,4,Hit classifier,6,8
+turning,60,4,Q-learning,5,9
+turning,60,4,DQN,5,7
+turning,60,5,Always fire,4,15
+turning,60,5,Threshold rule,4,11
+turning,60,5,Hit classifier,3,9
+turning,60,5,Q-learning,3,6
+turning,60,5,DQN,3,9
+turning,60,6,Always fire,3,15
+turning,60,6,Threshold rule,3,11
+turning,60,6,Hit classifier,7,10
+turning,60,6,Q-learning,4,7
+turning,60,6,DQN,4,8
+turning,60,7,Always fire,1,15
+turning,60,7,Threshold rule,1,11
+turning,60,7,Hit classifier,2,8
+turning,60,7,Q-learning,2,6
+turning,60,7,DQN,1,7
+turning,60,8,Always fire,2,15
+turning,60,8,Threshold rule,2,11
+turning,60,8,Hit classifier,2,9
+turning,60,8,Q-learning,3,8
+turning,60,8,DQN,3,9
+turning,60,9,Always fire,4,15
+turning,60,9,Threshold rule,4,11
+turning,60,9,Hit classifier,5,9
+turning,60,9,Q-learning,5,8
+turning,60,9,DQN,4,8
+turning,60,10,Always fire,5,15
+turning,60,10,Threshold rule,5,11
+turning,60,10,Hit classifier,5,9
+turning,60,10,Q-learning,3,8
+turning,60,10,DQN,4,9
+turning,60,11,Always fire,5,15
+turning,60,11,Threshold rule,5,11
+turning,60,11,Hit classifier,3,9
+turning,60,11,Q-learning,2,7
+turning,60,11,DQN,4,9
+turning,60,12,Always fire,0,15
+turning,60,12,Threshold rule,0,12
+turning,60,12,Hit classifier,1,9
+turning,60,12,Q-learning,1,7
+turning,60,12,DQN,3,9
+turning,60,13,Always fire,3,15
+turning,60,13,Threshold rule,3,11
+turning,60,13,Hit classifier,5,9
+turning,60,13,Q-learning,3,7
+turning,60,13,DQN,4,9
+turning,60,14,Always fire,4,15
+turning,60,14,Threshold rule,4,11
+turning,60,14,Hit classifier,5,9
+turning,60,14,Q-learning,3,7
+turning,60,14,DQN,5,8
+turning,60,15,Always fire,7,15
+turning,60,15,Threshold rule,7,11
+turning,60,15,Hit classifier,6,8
+turning,60,15,Q-learning,4,6
+turning,60,15,DQN,3,5
+turning,60,16,Always fire,7,15
+turning,60,16,Threshold rule,7,11
+turning,60,16,Hit classifier,7,9
+turning,60,16,Q-learning,6,8
+turning,60,16,DQN,6,7
+turning,60,17,Always fire,4,15
+turning,60,17,Threshold rule,4,11
+turning,60,17,Hit classifier,4,9
+turning,60,17,Q-learning,1,8
+turning,60,17,DQN,3,7
+turning,60,18,Always fire,4,15
+turning,60,18,Threshold rule,4,11
+turning,60,18,Hit classifier,3,10
+turning,60,18,Q-learning,2,7
+turning,60,18,DQN,1,8
+turning,60,19,Always fire,3,15
+turning,60,19,Threshold rule,3,11
+turning,60,19,Hit classifier,5,9
+turning,60,19,Q-learning,3,7
+turning,60,19,DQN,6,8
+turning,60,20,Always fire,4,15
+turning,60,20,Threshold rule,4,11
+turning,60,20,Hit classifier,6,10
+turning,60,20,Q-learning,5,8
+turning,60,20,DQN,4,8
+turning,60,21,Always fire,3,15
+turning,60,21,Threshold rule,3,11
+turning,60,21,Hit classifier,3,10
+turning,60,21,Q-learning,1,9
+turning,60,21,DQN,2,9
+turning,60,22,Always fire,6,15
+turning,60,22,Threshold rule,6,11
+turning,60,22,Hit classifier,3,9
+turning,60,22,Q-learning,3,7
+turning,60,22,DQN,4,9
+turning,60,23,Always fire,3,15
+turning,60,23,Threshold rule,3,10
+turning,60,23,Hit classifier,2,7
+turning,60,23,Q-learning,3,7
+turning,60,23,DQN,4,8
+turning,60,24,Always fire,5,15
+turning,60,24,Threshold rule,5,11
+turning,60,24,Hit classifier,3,7
+turning,60,24,Q-learning,3,7
+turning,60,24,DQN,3,9
+turning,60,25,Always fire,5,15
+turning,60,25,Threshold rule,5,11
+turning,60,25,Hit classifier,4,10
+turning,60,25,Q-learning,3,8
+turning,60,25,DQN,4,8
+turning,60,26,Always fire,5,15
+turning,60,26,Threshold rule,5,11
+turning,60,26,Hit classifier,2,9
+turning,60,26,Q-learning,2,8
+turning,60,26,DQN,1,7
+turning,60,27,Always fire,1,15
+turning,60,27,Threshold rule,1,11
+turning,60,27,Hit classifier,3,9
+turning,60,27,Q-learning,2,8
+turning,60,27,DQN,3,9
+turning,60,28,Always fire,7,15
+turning,60,28,Threshold rule,7,11
+turning,60,28,Hit classifier,5,10
+turning,60,28,Q-learning,3,8
+turning,60,28,DQN,3,10
+turning,60,29,Always fire,4,15
+turning,60,29,Threshold rule,4,11
+turning,60,29,Hit classifier,3,9
+turning,60,29,Q-learning,4,6
+turning,60,29,DQN,3,7
+turning,60,30,Always fire,4,15
+turning,60,30,Threshold rule,4,11
+turning,60,30,Hit classifier,4,10
+turning,60,30,Q-learning,5,8
+turning,60,30,DQN,7,9
+turning,80,1,Always fire,3,15
+turning,80,1,Threshold rule,3,11
+turning,80,1,Hit classifier,3,7
+turning,80,1,Q-learning,3,5
+turning,80,1,DQN,2,7
+turning,80,2,Always fire,4,15
+turning,80,2,Threshold rule,2,11
+turning,80,2,Hit classifier,1,6
+turning,80,2,Q-learning,1,6
+turning,80,2,DQN,2,7
+turning,80,3,Always fire,2,15
+turning,80,3,Threshold rule,3,10
+turning,80,3,Hit classifier,2,4
+turning,80,3,Q-learning,1,4
+turning,80,3,DQN,1,3
+turning,80,4,Always fire,3,15
+turning,80,4,Threshold rule,3,11
+turning,80,4,Hit classifier,4,7
+turning,80,4,Q-learning,4,6
+turning,80,4,DQN,4,6
+turning,80,5,Always fire,3,15
+turning,80,5,Threshold rule,3,11
+turning,80,5,Hit classifier,3,4
+turning,80,5,Q-learning,3,3
+turning,80,5,DQN,3,6
+turning,80,6,Always fire,2,15
+turning,80,6,Threshold rule,1,11
+turning,80,6,Hit classifier,3,7
+turning,80,6,Q-learning,1,6
+turning,80,6,DQN,2,7
+turning,80,7,Always fire,0,15
+turning,80,7,Threshold rule,0,10
+turning,80,7,Hit classifier,0,5
+turning,80,7,Q-learning,0,2
+turning,80,7,DQN,0,4
+turning,80,8,Always fire,2,15
+turning,80,8,Threshold rule,2,11
+turning,80,8,Hit classifier,1,5
+turning,80,8,Q-learning,2,5
+turning,80,8,DQN,2,6
+turning,80,9,Always fire,3,15
+turning,80,9,Threshold rule,3,11
+turning,80,9,Hit classifier,2,7
+turning,80,9,Q-learning,2,6
+turning,80,9,DQN,2,6
+turning,80,10,Always fire,5,15
+turning,80,10,Threshold rule,5,11
+turning,80,10,Hit classifier,3,7
+turning,80,10,Q-learning,3,5
+turning,80,10,DQN,6,8
+turning,80,11,Always fire,5,15
+turning,80,11,Threshold rule,5,11
+turning,80,11,Hit classifier,2,7
+turning,80,11,Q-learning,1,6
+turning,80,11,DQN,2,7
+turning,80,12,Always fire,1,15
+turning,80,12,Threshold rule,1,12
+turning,80,12,Hit classifier,1,6
+turning,80,12,Q-learning,1,5
+turning,80,12,DQN,0,8
+turning,80,13,Always fire,2,15
+turning,80,13,Threshold rule,2,11
+turning,80,13,Hit classifier,1,7
+turning,80,13,Q-learning,3,6
+turning,80,13,DQN,4,8
+turning,80,14,Always fire,3,15
+turning,80,14,Threshold rule,3,11
+turning,80,14,Hit classifier,3,7
+turning,80,14,Q-learning,4,6
+turning,80,14,DQN,4,7
+turning,80,15,Always fire,5,15
+turning,80,15,Threshold rule,5,12
+turning,80,15,Hit classifier,3,5
+turning,80,15,Q-learning,3,4
+turning,80,15,DQN,3,5
+turning,80,16,Always fire,5,15
+turning,80,16,Threshold rule,5,11
+turning,80,16,Hit classifier,3,7
+turning,80,16,Q-learning,3,7
+turning,80,16,DQN,3,5
+turning,80,17,Always fire,3,15
+turning,80,17,Threshold rule,3,11
+turning,80,17,Hit classifier,1,6
+turning,80,17,Q-learning,2,4
+turning,80,17,DQN,2,5
+turning,80,18,Always fire,3,15
+turning,80,18,Threshold rule,3,11
+turning,80,18,Hit classifier,1,6
+turning,80,18,Q-learning,1,6
+turning,80,18,DQN,1,6
+turning,80,19,Always fire,3,15
+turning,80,19,Threshold rule,3,11
+turning,80,19,Hit classifier,2,5
+turning,80,19,Q-learning,1,3
+turning,80,19,DQN,2,6
+turning,80,20,Always fire,4,15
+turning,80,20,Threshold rule,4,12
+turning,80,20,Hit classifier,3,8
+turning,80,20,Q-learning,4,7
+turning,80,20,DQN,3,8
+turning,80,21,Always fire,3,15
+turning,80,21,Threshold rule,3,11
+turning,80,21,Hit classifier,1,7
+turning,80,21,Q-learning,2,5
+turning,80,21,DQN,2,8
+turning,80,22,Always fire,4,15
+turning,80,22,Threshold rule,4,11
+turning,80,22,Hit classifier,3,7
+turning,80,22,Q-learning,2,6
+turning,80,22,DQN,1,7
+turning,80,23,Always fire,4,15
+turning,80,23,Threshold rule,3,10
+turning,80,23,Hit classifier,1,3
+turning,80,23,Q-learning,1,2
+turning,80,23,DQN,3,5
+turning,80,24,Always fire,3,15
+turning,80,24,Threshold rule,3,11
+turning,80,24,Hit classifier,3,6
+turning,80,24,Q-learning,3,6
+turning,80,24,DQN,3,7
+turning,80,25,Always fire,4,15
+turning,80,25,Threshold rule,4,11
+turning,80,25,Hit classifier,3,6
+turning,80,25,Q-learning,2,4
+turning,80,25,DQN,4,6
+turning,80,26,Always fire,1,15
+turning,80,26,Threshold rule,1,11
+turning,80,26,Hit classifier,1,7
+turning,80,26,Q-learning,1,7
+turning,80,26,DQN,0,6
+turning,80,27,Always fire,2,15
+turning,80,27,Threshold rule,2,11
+turning,80,27,Hit classifier,1,5
+turning,80,27,Q-learning,1,4
+turning,80,27,DQN,2,9
+turning,80,28,Always fire,6,15
+turning,80,28,Threshold rule,6,11
+turning,80,28,Hit classifier,4,7
+turning,80,28,Q-learning,4,6
+turning,80,28,DQN,5,6
+turning,80,29,Always fire,3,15
+turning,80,29,Threshold rule,3,11
+turning,80,29,Hit classifier,2,6
+turning,80,29,Q-learning,2,6
+turning,80,29,DQN,3,6
+turning,80,30,Always fire,5,15
+turning,80,30,Threshold rule,5,11
+turning,80,30,Hit classifier,4,7
+turning,80,30,Q-learning,4,5
+turning,80,30,DQN,4,8
+turning,100,1,Always fire,3,15
+turning,100,1,Threshold rule,3,11
+turning,100,1,Hit classifier,0,4
+turning,100,1,Q-learning,2,6
+turning,100,1,DQN,3,7
+turning,100,2,Always fire,2,15
+turning,100,2,Threshold rule,3,11
+turning,100,2,Hit classifier,1,3
+turning,100,2,Q-learning,0,4
+turning,100,2,DQN,1,7
+turning,100,3,Always fire,1,15
+turning,100,3,Threshold rule,2,10
+turning,100,3,Hit classifier,1,2
+turning,100,3,Q-learning,0,3
+turning,100,3,DQN,1,4
+turning,100,4,Always fire,2,15
+turning,100,4,Threshold rule,2,11
+turning,100,4,Hit classifier,2,6
+turning,100,4,Q-learning,3,5
+turning,100,4,DQN,3,6
+turning,100,5,Always fire,3,15
+turning,100,5,Threshold rule,3,11
+turning,100,5,Hit classifier,2,3
+turning,100,5,Q-learning,1,2
+turning,100,5,DQN,2,3
+turning,100,6,Always fire,2,15
+turning,100,6,Threshold rule,3,11
+turning,100,6,Hit classifier,1,4
+turning,100,6,Q-learning,1,5
+turning,100,6,DQN,2,6
+turning,100,7,Always fire,1,15
+turning,100,7,Threshold rule,1,10
+turning,100,7,Hit classifier,0,4
+turning,100,7,Q-learning,0,1
+turning,100,7,DQN,0,3
+turning,100,8,Always fire,3,15
+turning,100,8,Threshold rule,3,11
+turning,100,8,Hit classifier,1,3
+turning,100,8,Q-learning,2,4
+turning,100,8,DQN,2,5
+turning,100,9,Always fire,1,15
+turning,100,9,Threshold rule,1,11
+turning,100,9,Hit classifier,0,5
+turning,100,9,Q-learning,1,7
+turning,100,9,DQN,1,5
+turning,100,10,Always fire,4,15
+turning,100,10,Threshold rule,4,11
+turning,100,10,Hit classifier,1,5
+turning,100,10,Q-learning,1,5
+turning,100,10,DQN,4,5
+turning,100,11,Always fire,4,15
+turning,100,11,Threshold rule,4,11
+turning,100,11,Hit classifier,1,4
+turning,100,11,Q-learning,1,4
+turning,100,11,DQN,1,5
+turning,100,12,Always fire,2,15
+turning,100,12,Threshold rule,2,12
+turning,100,12,Hit classifier,0,4
+turning,100,12,Q-learning,0,3
+turning,100,12,DQN,1,5
+turning,100,13,Always fire,2,15
+turning,100,13,Threshold rule,2,11
+turning,100,13,Hit classifier,2,6
+turning,100,13,Q-learning,1,4
+turning,100,13,DQN,1,6
+turning,100,14,Always fire,2,15
+turning,100,14,Threshold rule,2,11
+turning,100,14,Hit classifier,1,6
+turning,100,14,Q-learning,2,6
+turning,100,14,DQN,2,4
+turning,100,15,Always fire,3,15
+turning,100,15,Threshold rule,3,12
+turning,100,15,Hit classifier,0,4
+turning,100,15,Q-learning,1,3
+turning,100,15,DQN,0,4
+turning,100,16,Always fire,2,15
+turning,100,16,Threshold rule,2,11
+turning,100,16,Hit classifier,3,5
+turning,100,16,Q-learning,2,5
+turning,100,16,DQN,2,4
+turning,100,17,Always fire,1,15
+turning,100,17,Threshold rule,1,11
+turning,100,17,Hit classifier,2,5
+turning,100,17,Q-learning,1,3
+turning,100,17,DQN,1,4
+turning,100,18,Always fire,2,15
+turning,100,18,Threshold rule,2,12
+turning,100,18,Hit classifier,1,4
+turning,100,18,Q-learning,0,4
+turning,100,18,DQN,0,6
+turning,100,19,Always fire,1,15
+turning,100,19,Threshold rule,1,12
+turning,100,19,Hit classifier,2,4
+turning,100,19,Q-learning,0,2
+turning,100,19,DQN,1,4
+turning,100,20,Always fire,3,15
+turning,100,20,Threshold rule,3,12
+turning,100,20,Hit classifier,2,6
+turning,100,20,Q-learning,2,4
+turning,100,20,DQN,3,6
+turning,100,21,Always fire,2,15
+turning,100,21,Threshold rule,2,12
+turning,100,21,Hit classifier,1,4
+turning,100,21,Q-learning,0,4
+turning,100,21,DQN,1,5
+turning,100,22,Always fire,1,15
+turning,100,22,Threshold rule,1,12
+turning,100,22,Hit classifier,0,3
+turning,100,22,Q-learning,1,4
+turning,100,22,DQN,1,7
+turning,100,23,Always fire,3,15
+turning,100,23,Threshold rule,1,10
+turning,100,23,Hit classifier,0,2
+turning,100,23,Q-learning,0,1
+turning,100,23,DQN,1,3
+turning,100,24,Always fire,3,15
+turning,100,24,Threshold rule,3,12
+turning,100,24,Hit classifier,1,4
+turning,100,24,Q-learning,1,5
+turning,100,24,DQN,1,7
+turning,100,25,Always fire,4,15
+turning,100,25,Threshold rule,4,11
+turning,100,25,Hit classifier,2,2
+turning,100,25,Q-learning,1,2
+turning,100,25,DQN,2,7
+turning,100,26,Always fire,1,15
+turning,100,26,Threshold rule,1,11
+turning,100,26,Hit classifier,2,6
+turning,100,26,Q-learning,1,6
+turning,100,26,DQN,1,5
+turning,100,27,Always fire,2,15
+turning,100,27,Threshold rule,2,11
+turning,100,27,Hit classifier,1,4
+turning,100,27,Q-learning,1,1
+turning,100,27,DQN,3,5
+turning,100,28,Always fire,5,15
+turning,100,28,Threshold rule,5,12
+turning,100,28,Hit classifier,4,6
+turning,100,28,Q-learning,1,4
+turning,100,28,DQN,4,6
+turning,100,29,Always fire,2,15
+turning,100,29,Threshold rule,2,12
+turning,100,29,Hit classifier,1,5
+turning,100,29,Q-learning,2,5
+turning,100,29,DQN,1,4
+turning,100,30,Always fire,3,15
+turning,100,30,Threshold rule,3,11
+turning,100,30,Hit classifier,1,4
+turning,100,30,Q-learning,0,3
+turning,100,30,DQN,2,5

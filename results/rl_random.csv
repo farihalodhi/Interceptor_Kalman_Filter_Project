@@ -1,0 +1,5001 @@
+path,noise,seed,policy,hits,shots
+random,15,7000,Always fire,12,16
+random,15,7000,Threshold rule,12,13
+random,15,7000,Hit classifier,12,13
+random,15,7000,Q-learning,11,12
+random,15,7000,DQN,12,12
+random,15,7001,Always fire,10,19
+random,15,7001,Threshold rule,10,17
+random,15,7001,Hit classifier,10,16
+random,15,7001,Q-learning,12,16
+random,15,7001,DQN,10,15
+random,15,7002,Always fire,2,8
+random,15,7002,Threshold rule,1,4
+random,15,7002,Hit classifier,2,4
+random,15,7002,Q-learning,1,4
+random,15,7002,DQN,1,3
+random,15,7003,Always fire,8,11
+random,15,7003,Threshold rule,8,11
+random,15,7003,Hit classifier,8,9
+random,15,7003,Q-learning,8,9
+random,15,7003,DQN,7,9
+random,15,7004,Always fire,10,14
+random,15,7004,Threshold rule,10,14
+random,15,7004,Hit classifier,10,13
+random,15,7004,Q-learning,10,13
+random,15,7004,DQN,11,13
+random,15,7005,Always fire,11,14
+random,15,7005,Threshold rule,11,14
+random,15,7005,Hit classifier,11,12
+random,15,7005,Q-learning,11,12
+random,15,7005,DQN,11,12
+random,15,7006,Always fire,3,9
+random,15,7006,Threshold rule,3,9
+random,15,7006,Hit classifier,3,8
+random,15,7006,Q-learning,4,8
+random,15,7006,DQN,4,8
+random,15,7007,Always fire,9,12
+random,15,7007,Threshold rule,9,12
+random,15,7007,Hit classifier,9,10
+random,15,7007,Q-learning,9,10
+random,15,7007,DQN,8,9
+random,15,7008,Always fire,6,9
+random,15,7008,Threshold rule,6,9
+random,15,7008,Hit classifier,6,8
+random,15,7008,Q-learning,5,8
+random,15,7008,DQN,3,7
+random,15,7009,Always fire,8,15
+random,15,7009,Threshold rule,8,15
+random,15,7009,Hit classifier,8,13
+random,15,7009,Q-learning,9,14
+random,15,7009,DQN,10,13
+random,15,7010,Always fire,0,5
+random,15,7010,Threshold rule,0,5
+random,15,7010,Hit classifier,0,3
+random,15,7010,Q-learning,0,3
+random,15,7010,DQN,0,3
+random,15,7011,Always fire,3,9
+random,15,7011,Threshold rule,2,5
+random,15,7011,Hit classifier,2,5
+random,15,7011,Q-learning,2,5
+random,15,7011,DQN,1,4
+random,15,7012,Always fire,6,14
+random,15,7012,Threshold rule,6,12
+random,15,7012,Hit classifier,6,11
+random,15,7012,Q-learning,8,11
+random,15,7012,DQN,6,10
+random,15,7013,Always fire,3,6
+random,15,7013,Threshold rule,3,6
+random,15,7013,Hit classifier,3,5
+random,15,7013,Q-learning,4,5
+random,15,7013,DQN,5,5
+random,15,7014,Always fire,10,12
+random,15,7014,Threshold rule,10,12
+random,15,7014,Hit classifier,10,12
+random,15,7014,Q-learning,9,11
+random,15,7014,DQN,10,11
+random,15,7015,Always fire,12,18
+random,15,7015,Threshold rule,12,18
+random,15,7015,Hit classifier,11,16
+random,15,7015,Q-learning,12,16
+random,15,7015,DQN,12,16
+random,15,7016,Always fire,14,20
+random,15,7016,Threshold rule,14,20
+random,15,7016,Hit classifier,15,18
+random,15,7016,Q-learning,16,17
+random,15,7016,DQN,15,16
+random,15,7017,Always fire,6,10
+random,15,7017,Threshold rule,6,8
+random,15,7017,Hit classifier,6,8
+random,15,7017,Q-learning,6,8
+random,15,7017,DQN,5,7
+random,15,7018,Always fire,12,15
+random,15,7018,Threshold rule,12,15
+random,15,7018,Hit classifier,12,13
+random,15,7018,Q-learning,11,14
+random,15,7018,DQN,11,12
+random,15,7019,Always fire,2,11
+random,15,7019,Threshold rule,2,9
+random,15,7019,Hit classifier,3,8
+random,15,7019,Q-learning,1,8
+random,15,7019,DQN,2,5
+random,15,7020,Always fire,16,21
+random,15,7020,Threshold rule,16,21
+random,15,7020,Hit classifier,16,19
+random,15,7020,Q-learning,16,18
+random,15,7020,DQN,15,18
+random,15,7021,Always fire,1,8
+random,15,7021,Threshold rule,1,5
+random,15,7021,Hit classifier,1,5
+random,15,7021,Q-learning,1,5
+random,15,7021,DQN,0,3
+random,15,7022,Always fire,6,9
+random,15,7022,Threshold rule,6,8
+random,15,7022,Hit classifier,6,7
+random,15,7022,Q-learning,6,7
+random,15,7022,DQN,5,6
+random,15,7023,Always fire,1,9
+random,15,7023,Threshold rule,1,6
+random,15,7023,Hit classifier,1,6
+random,15,7023,Q-learning,3,5
+random,15,7023,DQN,1,5
+random,15,7024,Always fire,6,10
+random,15,7024,Threshold rule,6,8
+random,15,7024,Hit classifier,6,7
+random,15,7024,Q-learning,7,7
+random,15,7024,DQN,7,7
+random,15,7025,Always fire,8,12
+random,15,7025,Threshold rule,8,10
+random,15,7025,Hit classifier,8,9
+random,15,7025,Q-learning,8,9
+random,15,7025,DQN,9,9
+random,15,7026,Always fire,6,11
+random,15,7026,Threshold rule,6,11
+random,15,7026,Hit classifier,6,9
+random,15,7026,Q-learning,6,8
+random,15,7026,DQN,5,8
+random,15,7027,Always fire,5,10
+random,15,7027,Threshold rule,5,10
+random,15,7027,Hit classifier,6,9
+random,15,7027,Q-learning,5,9
+random,15,7027,DQN,5,9
+random,15,7028,Always fire,2,10
+random,15,7028,Threshold rule,2,9
+random,15,7028,Hit classifier,2,8
+random,15,7028,Q-learning,3,8
+random,15,7028,DQN,2,6
+random,15,7029,Always fire,3,11
+random,15,7029,Threshold rule,3,9
+random,15,7029,Hit classifier,3,9
+random,15,7029,Q-learning,3,9
+random,15,7029,DQN,4,8
+random,15,7030,Always fire,9,17
+random,15,7030,Threshold rule,9,15
+random,15,7030,Hit classifier,9,14
+random,15,7030,Q-learning,9,13
+random,15,7030,DQN,11,14
+random,15,7031,Always fire,13,15
+random,15,7031,Threshold rule,13,15
+random,15,7031,Hit classifier,13,13
+random,15,7031,Q-learning,13,13
+random,15,7031,DQN,11,13
+random,15,7032,Always fire,6,10
+random,15,7032,Threshold rule,5,6
+random,15,7032,Hit classifier,6,7
+random,15,7032,Q-learning,5,6
+random,15,7032,DQN,6,6
+random,15,7033,Always fire,2,9
+random,15,7033,Threshold rule,2,6
+random,15,7033,Hit classifier,2,6
+random,15,7033,Q-learning,1,6
+random,15,7033,DQN,1,4
+random,15,7034,Always fire,7,11
+random,15,7034,Threshold rule,7,9
+random,15,7034,Hit classifier,7,8
+random,15,7034,Q-learning,7,8
+random,15,7034,DQN,7,7
+random,15,7035,Always fire,7,12
+random,15,7035,Threshold rule,7,12
+random,15,7035,Hit classifier,7,10
+random,15,7035,Q-learning,6,9
+random,15,7035,DQN,6,9
+random,15,7036,Always fire,5,11
+random,15,7036,Threshold rule,5,10
+random,15,7036,Hit classifier,5,7
+random,15,7036,Q-learning,5,7
+random,15,7036,DQN,6,6
+random,15,7037,Always fire,10,17
+random,15,7037,Threshold rule,10,15
+random,15,7037,Hit classifier,10,14
+random,15,7037,Q-learning,11,14
+random,15,7037,DQN,12,14
+random,15,7038,Always fire,11,16
+random,15,7038,Threshold rule,11,16
+random,15,7038,Hit classifier,10,14
+random,15,7038,Q-learning,11,14
+random,15,7038,DQN,10,14
+random,15,7039,Always fire,13,23
+random,15,7039,Threshold rule,11,17
+random,15,7039,Hit classifier,13,19
+random,15,7039,Q-learning,14,19
+random,15,7039,DQN,13,18
+random,15,7040,Always fire,3,12
+random,15,7040,Threshold rule,3,12
+random,15,7040,Hit classifier,3,11
+random,15,7040,Q-learning,3,10
+random,15,7040,DQN,3,10
+random,15,7041,Always fire,5,11
+random,15,7041,Threshold rule,5,8
+random,15,7041,Hit classifier,5,8
+random,15,7041,Q-learning,5,8
+random,15,7041,DQN,5,8
+random,15,7042,Always fire,9,11
+random,15,7042,Threshold rule,9,10
+random,15,7042,Hit classifier,9,9
+random,15,7042,Q-learning,9,9
+random,15,7042,DQN,7,8
+random,15,7043,Always fire,20,26
+random,15,7043,Threshold rule,19,25
+random,15,7043,Hit classifier,19,23
+random,15,7043,Q-learning,19,23
+random,15,7043,DQN,17,23
+random,15,7044,Always fire,5,13
+random,15,7044,Threshold rule,5,11
+random,15,7044,Hit classifier,5,9
+random,15,7044,Q-learning,3,8
+random,15,7044,DQN,3,8
+random,15,7045,Always fire,6,13
+random,15,7045,Threshold rule,6,11
+random,15,7045,Hit classifier,6,10
+random,15,7045,Q-learning,6,9
+random,15,7045,DQN,6,10
+random,15,7046,Always fire,11,17
+random,15,7046,Threshold rule,11,14
+random,15,7046,Hit classifier,11,14
+random,15,7046,Q-learning,10,13
+random,15,7046,DQN,10,13
+random,15,7047,Always fire,12,17
+random,15,7047,Threshold rule,12,14
+random,15,7047,Hit classifier,12,14
+random,15,7047,Q-learning,10,13
+random,15,7047,DQN,11,13
+random,15,7048,Always fire,8,13
+random,15,7048,Threshold rule,8,13
+random,15,7048,Hit classifier,8,11
+random,15,7048,Q-learning,7,11
+random,15,7048,DQN,8,11
+random,15,7049,Always fire,7,9
+random,15,7049,Threshold rule,7,8
+random,15,7049,Hit classifier,7,7
+random,15,7049,Q-learning,7,7
+random,15,7049,DQN,6,7
+random,15,7050,Always fire,8,12
+random,15,7050,Threshold rule,8,11
+random,15,7050,Hit classifier,8,10
+random,15,7050,Q-learning,8,10
+random,15,7050,DQN,6,8
+random,15,7051,Always fire,5,8
+random,15,7051,Threshold rule,5,7
+random,15,7051,Hit classifier,5,7
+random,15,7051,Q-learning,5,7
+random,15,7051,DQN,3,7
+random,15,7052,Always fire,3,8
+random,15,7052,Threshold rule,3,8
+random,15,7052,Hit classifier,3,7
+random,15,7052,Q-learning,3,6
+random,15,7052,DQN,3,6
+random,15,7053,Always fire,5,9
+random,15,7053,Threshold rule,5,8
+random,15,7053,Hit classifier,5,7
+random,15,7053,Q-learning,3,6
+random,15,7053,DQN,4,6
+random,15,7054,Always fire,11,15
+random,15,7054,Threshold rule,11,15
+random,15,7054,Hit classifier,11,13
+random,15,7054,Q-learning,12,13
+random,15,7054,DQN,12,13
+random,15,7055,Always fire,3,8
+random,15,7055,Threshold rule,3,8
+random,15,7055,Hit classifier,3,7
+random,15,7055,Q-learning,3,7
+random,15,7055,DQN,2,6
+random,15,7056,Always fire,8,11
+random,15,7056,Threshold rule,8,10
+random,15,7056,Hit classifier,7,8
+random,15,7056,Q-learning,7,8
+random,15,7056,DQN,8,8
+random,15,7057,Always fire,8,12
+random,15,7057,Threshold rule,7,8
+random,15,7057,Hit classifier,7,8
+random,15,7057,Q-learning,7,8
+random,15,7057,DQN,7,8
+random,15,7058,Always fire,14,24
+random,15,7058,Threshold rule,12,19
+random,15,7058,Hit classifier,14,21
+random,15,7058,Q-learning,13,21
+random,15,7058,DQN,13,20
+random,15,7059,Always fire,7,11
+random,15,7059,Threshold rule,7,10
+random,15,7059,Hit classifier,6,8
+random,15,7059,Q-learning,6,8
+random,15,7059,DQN,7,8
+random,15,7060,Always fire,2,8
+random,15,7060,Threshold rule,2,5
+random,15,7060,Hit classifier,2,5
+random,15,7060,Q-learning,1,4
+random,15,7060,DQN,0,4
+random,15,7061,Always fire,12,16
+random,15,7061,Threshold rule,12,15
+random,15,7061,Hit classifier,11,13
+random,15,7061,Q-learning,10,13
+random,15,7061,DQN,11,13
+random,15,7062,Always fire,3,5
+random,15,7062,Threshold rule,3,5
+random,15,7062,Hit classifier,3,4
+random,15,7062,Q-learning,3,4
+random,15,7062,DQN,4,4
+random,15,7063,Always fire,4,10
+random,15,7063,Threshold rule,4,8
+random,15,7063,Hit classifier,4,7
+random,15,7063,Q-learning,4,7
+random,15,7063,DQN,3,7
+random,15,7064,Always fire,0,11
+random,15,7064,Threshold rule,0,9
+random,15,7064,Hit classifier,0,8
+random,15,7064,Q-learning,0,8
+random,15,7064,DQN,1,8
+random,15,7065,Always fire,12,16
+random,15,7065,Threshold rule,12,16
+random,15,7065,Hit classifier,12,14
+random,15,7065,Q-learning,13,14
+random,15,7065,DQN,12,13
+random,15,7066,Always fire,8,17
+random,15,7066,Threshold rule,8,17
+random,15,7066,Hit classifier,7,14
+random,15,7066,Q-learning,7,14
+random,15,7066,DQN,9,14
+random,15,7067,Always fire,10,14
+random,15,7067,Threshold rule,10,14
+random,15,7067,Hit classifier,10,14
+random,15,7067,Q-learning,11,13
+random,15,7067,DQN,8,13
+random,15,7068,Always fire,12,16
+random,15,7068,Threshold rule,11,12
+random,15,7068,Hit classifier,12,13
+random,15,7068,Q-learning,12,13
+random,15,7068,DQN,12,13
+random,15,7069,Always fire,7,15
+random,15,7069,Threshold rule,9,12
+random,15,7069,Hit classifier,7,12
+random,15,7069,Q-learning,7,12
+random,15,7069,DQN,7,12
+random,15,7070,Always fire,9,12
+random,15,7070,Threshold rule,9,12
+random,15,7070,Hit classifier,9,10
+random,15,7070,Q-learning,10,10
+random,15,7070,DQN,9,10
+random,15,7071,Always fire,5,10
+random,15,7071,Threshold rule,5,10
+random,15,7071,Hit classifier,5,9
+random,15,7071,Q-learning,4,8
+random,15,7071,DQN,4,8
+random,15,7072,Always fire,6,9
+random,15,7072,Threshold rule,6,9
+random,15,7072,Hit classifier,6,7
+random,15,7072,Q-learning,5,6
+random,15,7072,DQN,5,6
+random,15,7073,Always fire,3,10
+random,15,7073,Threshold rule,3,9
+random,15,7073,Hit classifier,3,8
+random,15,7073,Q-learning,2,7
+random,15,7073,DQN,3,7
+random,15,7074,Always fire,10,14
+random,15,7074,Threshold rule,10,14
+random,15,7074,Hit classifier,10,13
+random,15,7074,Q-learning,9,14
+random,15,7074,DQN,8,13
+random,15,7075,Always fire,8,17
+random,15,7075,Threshold rule,9,15
+random,15,7075,Hit classifier,8,13
+random,15,7075,Q-learning,8,13
+random,15,7075,DQN,8,12
+random,15,7076,Always fire,2,11
+random,15,7076,Threshold rule,2,9
+random,15,7076,Hit classifier,2,8
+random,15,7076,Q-learning,2,8
+random,15,7076,DQN,2,6
+random,15,7077,Always fire,16,20
+random,15,7077,Threshold rule,16,20
+random,15,7077,Hit classifier,15,17
+random,15,7077,Q-learning,15,17
+random,15,7077,DQN,15,17
+random,15,7078,Always fire,19,23
+random,15,7078,Threshold rule,20,23
+random,15,7078,Hit classifier,19,21
+random,15,7078,Q-learning,16,20
+random,15,7078,DQN,15,21
+random,15,7079,Always fire,3,6
+random,15,7079,Threshold rule,3,6
+random,15,7079,Hit classifier,3,6
+random,15,7079,Q-learning,3,6
+random,15,7079,DQN,2,5
+random,15,7080,Always fire,4,10
+random,15,7080,Threshold rule,4,7
+random,15,7080,Hit classifier,4,7
+random,15,7080,Q-learning,4,7
+random,15,7080,DQN,5,6
+random,15,7081,Always fire,8,15
+random,15,7081,Threshold rule,7,14
+random,15,7081,Hit classifier,7,11
+random,15,7081,Q-learning,8,12
+random,15,7081,DQN,7,12
+random,15,7082,Always fire,9,13
+random,15,7082,Threshold rule,9,11
+random,15,7082,Hit classifier,9,10
+random,15,7082,Q-learning,10,10
+random,15,7082,DQN,9,10
+random,15,7083,Always fire,6,9
+random,15,7083,Threshold rule,6,9
+random,15,7083,Hit classifier,6,8
+random,15,7083,Q-learning,3,7
+random,15,7083,DQN,5,7
+random,15,7084,Always fire,8,13
+random,15,7084,Threshold rule,8,13
+random,15,7084,Hit classifier,8,11
+random,15,7084,Q-learning,9,11
+random,15,7084,DQN,10,11
+random,15,7085,Always fire,2,11
+random,15,7085,Threshold rule,2,9
+random,15,7085,Hit classifier,1,8
+random,15,7085,Q-learning,1,8
+random,15,7085,DQN,1,7
+random,15,7086,Always fire,7,12
+random,15,7086,Threshold rule,7,12
+random,15,7086,Hit classifier,7,11
+random,15,7086,Q-learning,7,10
+random,15,7086,DQN,6,10
+random,15,7087,Always fire,13,19
+random,15,7087,Threshold rule,13,19
+random,15,7087,Hit classifier,13,17
+random,15,7087,Q-learning,14,17
+random,15,7087,DQN,11,16
+random,15,7088,Always fire,2,6
+random,15,7088,Threshold rule,2,6
+random,15,7088,Hit classifier,2,5
+random,15,7088,Q-learning,2,5
+random,15,7088,DQN,1,4
+random,15,7089,Always fire,9,14
+random,15,7089,Threshold rule,9,14
+random,15,7089,Hit classifier,9,12
+random,15,7089,Q-learning,9,12
+random,15,7089,DQN,10,12
+random,15,7090,Always fire,1,5
+random,15,7090,Threshold rule,1,3
+random,15,7090,Hit classifier,0,2
+random,15,7090,Q-learning,1,2
+random,15,7090,DQN,1,1
+random,15,7091,Always fire,7,11
+random,15,7091,Threshold rule,6,7
+random,15,7091,Hit classifier,7,8
+random,15,7091,Q-learning,6,7
+random,15,7091,DQN,6,7
+random,15,7092,Always fire,5,13
+random,15,7092,Threshold rule,5,13
+random,15,7092,Hit classifier,6,10
+random,15,7092,Q-learning,5,12
+random,15,7092,DQN,6,10
+random,15,7093,Always fire,12,15
+random,15,7093,Threshold rule,12,15
+random,15,7093,Hit classifier,12,13
+random,15,7093,Q-learning,12,13
+random,15,7093,DQN,11,12
+random,15,7094,Always fire,6,11
+random,15,7094,Threshold rule,6,11
+random,15,7094,Hit classifier,6,10
+random,15,7094,Q-learning,6,10
+random,15,7094,DQN,4,9
+random,15,7095,Always fire,7,10
+random,15,7095,Threshold rule,7,9
+random,15,7095,Hit classifier,7,8
+random,15,7095,Q-learning,6,7
+random,15,7095,DQN,6,7
+random,15,7096,Always fire,5,10
+random,15,7096,Threshold rule,5,10
+random,15,7096,Hit classifier,5,10
+random,15,7096,Q-learning,4,9
+random,15,7096,DQN,5,9
+random,15,7097,Always fire,13,21
+random,15,7097,Threshold rule,13,19
+random,15,7097,Hit classifier,12,18
+random,15,7097,Q-learning,12,18
+random,15,7097,DQN,13,18
+random,15,7098,Always fire,3,11
+random,15,7098,Threshold rule,3,11
+random,15,7098,Hit classifier,3,10
+random,15,7098,Q-learning,5,10
+random,15,7098,DQN,7,10
+random,15,7099,Always fire,6,11
+random,15,7099,Threshold rule,6,8
+random,15,7099,Hit classifier,6,8
+random,15,7099,Q-learning,7,8
+random,15,7099,DQN,6,7
+random,15,7100,Always fire,12,15
+random,15,7100,Threshold rule,12,15
+random,15,7100,Hit classifier,12,13
+random,15,7100,Q-learning,12,13
+random,15,7100,DQN,11,12
+random,15,7101,Always fire,9,16
+random,15,7101,Threshold rule,9,15
+random,15,7101,Hit classifier,9,13
+random,15,7101,Q-learning,9,13
+random,15,7101,DQN,10,13
+random,15,7102,Always fire,16,20
+random,15,7102,Threshold rule,16,20
+random,15,7102,Hit classifier,15,18
+random,15,7102,Q-learning,15,19
+random,15,7102,DQN,15,18
+random,15,7103,Always fire,4,10
+random,15,7103,Threshold rule,4,7
+random,15,7103,Hit classifier,4,8
+random,15,7103,Q-learning,2,7
+random,15,7103,DQN,2,7
+random,15,7104,Always fire,6,13
+random,15,7104,Threshold rule,6,11
+random,15,7104,Hit classifier,6,11
+random,15,7104,Q-learning,8,11
+random,15,7104,DQN,8,9
+random,15,7105,Always fire,5,15
+random,15,7105,Threshold rule,5,15
+random,15,7105,Hit classifier,5,12
+random,15,7105,Q-learning,3,11
+random,15,7105,DQN,4,11
+random,15,7106,Always fire,9,16
+random,15,7106,Threshold rule,8,12
+random,15,7106,Hit classifier,8,12
+random,15,7106,Q-learning,8,12
+random,15,7106,DQN,7,12
+random,15,7107,Always fire,5,10
+random,15,7107,Threshold rule,5,10
+random,15,7107,Hit classifier,5,10
+random,15,7107,Q-learning,5,9
+random,15,7107,DQN,3,8
+random,15,7108,Always fire,6,14
+random,15,7108,Threshold rule,6,11
+random,15,7108,Hit classifier,6,11
+random,15,7108,Q-learning,8,11
+random,15,7108,DQN,5,9
+random,15,7109,Always fire,16,19
+random,15,7109,Threshold rule,16,18
+random,15,7109,Hit classifier,16,17
+random,15,7109,Q-learning,16,17
+random,15,7109,DQN,15,17
+random,15,7110,Always fire,7,11
+random,15,7110,Threshold rule,7,10
+random,15,7110,Hit classifier,7,9
+random,15,7110,Q-learning,6,9
+random,15,7110,DQN,7,7
+random,15,7111,Always fire,5,12
+random,15,7111,Threshold rule,4,8
+random,15,7111,Hit classifier,5,9
+random,15,7111,Q-learning,4,9
+random,15,7111,DQN,5,8
+random,15,7112,Always fire,6,13
+random,15,7112,Threshold rule,6,13
+random,15,7112,Hit classifier,6,12
+random,15,7112,Q-learning,5,12
+random,15,7112,DQN,6,11
+random,15,7113,Always fire,14,17
+random,15,7113,Threshold rule,14,15
+random,15,7113,Hit classifier,14,14
+random,15,7113,Q-learning,14,14
+random,15,7113,DQN,12,14
+random,15,7114,Always fire,14,18
+random,15,7114,Threshold rule,13,14
+random,15,7114,Hit classifier,13,14
+random,15,7114,Q-learning,13,14
+random,15,7114,DQN,14,14
+random,15,7115,Always fire,5,9
+random,15,7115,Threshold rule,5,6
+random,15,7115,Hit classifier,5,6
+random,15,7115,Q-learning,5,6
+random,15,7115,DQN,5,5
+random,15,7116,Always fire,8,12
+random,15,7116,Threshold rule,8,12
+random,15,7116,Hit classifier,8,11
+random,15,7116,Q-learning,6,11
+random,15,7116,DQN,8,11
+random,15,7117,Always fire,12,17
+random,15,7117,Threshold rule,13,17
+random,15,7117,Hit classifier,13,15
+random,15,7117,Q-learning,13,15
+random,15,7117,DQN,12,14
+random,15,7118,Always fire,11,15
+random,15,7118,Threshold rule,11,13
+random,15,7118,Hit classifier,11,12
+random,15,7118,Q-learning,11,12
+random,15,7118,DQN,12,12
+random,15,7119,Always fire,10,15
+random,15,7119,Threshold rule,10,12
+random,15,7119,Hit classifier,10,12
+random,15,7119,Q-learning,11,12
+random,15,7119,DQN,11,12
+random,15,7120,Always fire,3,6
+random,15,7120,Threshold rule,3,6
+random,15,7120,Hit classifier,3,5
+random,15,7120,Q-learning,2,5
+random,15,7120,DQN,3,5
+random,15,7121,Always fire,6,9
+random,15,7121,Threshold rule,6,7
+random,15,7121,Hit classifier,6,7
+random,15,7121,Q-learning,7,7
+random,15,7121,DQN,4,6
+random,15,7122,Always fire,6,11
+random,15,7122,Threshold rule,6,9
+random,15,7122,Hit classifier,6,9
+random,15,7122,Q-learning,5,8
+random,15,7122,DQN,5,7
+random,15,7123,Always fire,4,10
+random,15,7123,Threshold rule,4,8
+random,15,7123,Hit classifier,4,8
+random,15,7123,Q-learning,5,8
+random,15,7123,DQN,4,7
+random,15,7124,Always fire,5,7
+random,15,7124,Threshold rule,5,7
+random,15,7124,Hit classifier,5,7
+random,15,7124,Q-learning,6,7
+random,15,7124,DQN,6,7
+random,15,7125,Always fire,10,17
+random,15,7125,Threshold rule,10,17
+random,15,7125,Hit classifier,10,15
+random,15,7125,Q-learning,10,15
+random,15,7125,DQN,9,14
+random,15,7126,Always fire,9,16
+random,15,7126,Threshold rule,9,16
+random,15,7126,Hit classifier,9,14
+random,15,7126,Q-learning,9,14
+random,15,7126,DQN,11,14
+random,15,7127,Always fire,13,19
+random,15,7127,Threshold rule,13,17
+random,15,7127,Hit classifier,13,16
+random,15,7127,Q-learning,13,16
+random,15,7127,DQN,14,16
+random,15,7128,Always fire,15,22
+random,15,7128,Threshold rule,15,22
+random,15,7128,Hit classifier,15,20
+random,15,7128,Q-learning,15,19
+random,15,7128,DQN,16,19
+random,15,7129,Always fire,15,22
+random,15,7129,Threshold rule,13,16
+random,15,7129,Hit classifier,15,18
+random,15,7129,Q-learning,15,17
+random,15,7129,DQN,16,18
+random,15,7130,Always fire,8,10
+random,15,7130,Threshold rule,8,8
+random,15,7130,Hit classifier,7,7
+random,15,7130,Q-learning,6,7
+random,15,7130,DQN,6,7
+random,15,7131,Always fire,13,22
+random,15,7131,Threshold rule,13,21
+random,15,7131,Hit classifier,13,19
+random,15,7131,Q-learning,13,19
+random,15,7131,DQN,14,19
+random,15,7132,Always fire,6,11
+random,15,7132,Threshold rule,6,11
+random,15,7132,Hit classifier,5,9
+random,15,7132,Q-learning,6,8
+random,15,7132,DQN,6,8
+random,15,7133,Always fire,6,16
+random,15,7133,Threshold rule,6,13
+random,15,7133,Hit classifier,7,12
+random,15,7133,Q-learning,4,11
+random,15,7133,DQN,8,12
+random,15,7134,Always fire,6,14
+random,15,7134,Threshold rule,6,11
+random,15,7134,Hit classifier,6,11
+random,15,7134,Q-learning,7,11
+random,15,7134,DQN,6,10
+random,15,7135,Always fire,3,10
+random,15,7135,Threshold rule,3,8
+random,15,7135,Hit classifier,3,8
+random,15,7135,Q-learning,2,8
+random,15,7135,DQN,1,6
+random,15,7136,Always fire,8,20
+random,15,7136,Threshold rule,7,11
+random,15,7136,Hit classifier,9,14
+random,15,7136,Q-learning,8,13
+random,15,7136,DQN,9,14
+random,15,7137,Always fire,14,17
+random,15,7137,Threshold rule,14,14
+random,15,7137,Hit classifier,14,14
+random,15,7137,Q-learning,14,14
+random,15,7137,DQN,12,14
+random,15,7138,Always fire,4,9
+random,15,7138,Threshold rule,4,6
+random,15,7138,Hit classifier,4,6
+random,15,7138,Q-learning,4,6
+random,15,7138,DQN,4,6
+random,15,7139,Always fire,6,12
+random,15,7139,Threshold rule,6,12
+random,15,7139,Hit classifier,6,11
+random,15,7139,Q-learning,7,11
+random,15,7139,DQN,5,10
+random,15,7140,Always fire,3,14
+random,15,7140,Threshold rule,3,11
+random,15,7140,Hit classifier,3,11
+random,15,7140,Q-learning,3,11
+random,15,7140,DQN,2,10
+random,15,7141,Always fire,2,8
+random,15,7141,Threshold rule,2,5
+random,15,7141,Hit classifier,2,5
+random,15,7141,Q-learning,1,5
+random,15,7141,DQN,2,5
+random,15,7142,Always fire,14,17
+random,15,7142,Threshold rule,14,17
+random,15,7142,Hit classifier,14,15
+random,15,7142,Q-learning,15,15
+random,15,7142,DQN,13,14
+random,15,7143,Always fire,1,6
+random,15,7143,Threshold rule,1,4
+random,15,7143,Hit classifier,1,4
+random,15,7143,Q-learning,2,4
+random,15,7143,DQN,2,4
+random,15,7144,Always fire,14,18
+random,15,7144,Threshold rule,14,18
+random,15,7144,Hit classifier,14,17
+random,15,7144,Q-learning,12,16
+random,15,7144,DQN,12,16
+random,15,7145,Always fire,4,11
+random,15,7145,Threshold rule,4,10
+random,15,7145,Hit classifier,4,9
+random,15,7145,Q-learning,4,9
+random,15,7145,DQN,3,7
+random,15,7146,Always fire,7,10
+random,15,7146,Threshold rule,7,9
+random,15,7146,Hit classifier,6,7
+random,15,7146,Q-learning,6,7
+random,15,7146,DQN,6,7
+random,15,7147,Always fire,10,13
+random,15,7147,Threshold rule,10,11
+random,15,7147,Hit classifier,10,10
+random,15,7147,Q-learning,10,10
+random,15,7147,DQN,10,10
+random,15,7148,Always fire,4,10
+random,15,7148,Threshold rule,4,8
+random,15,7148,Hit classifier,4,7
+random,15,7148,Q-learning,4,7
+random,15,7148,DQN,4,7
+random,15,7149,Always fire,6,13
+random,15,7149,Threshold rule,6,13
+random,15,7149,Hit classifier,6,13
+random,15,7149,Q-learning,6,12
+random,15,7149,DQN,5,12
+random,15,7150,Always fire,7,11
+random,15,7150,Threshold rule,7,8
+random,15,7150,Hit classifier,7,8
+random,15,7150,Q-learning,6,8
+random,15,7150,DQN,8,8
+random,15,7151,Always fire,14,19
+random,15,7151,Threshold rule,13,14
+random,15,7151,Hit classifier,14,15
+random,15,7151,Q-learning,14,15
+random,15,7151,DQN,14,15
+random,15,7152,Always fire,6,11
+random,15,7152,Threshold rule,6,11
+random,15,7152,Hit classifier,6,9
+random,15,7152,Q-learning,6,8
+random,15,7152,DQN,6,7
+random,15,7153,Always fire,6,15
+random,15,7153,Threshold rule,6,15
+random,15,7153,Hit classifier,5,12
+random,15,7153,Q-learning,5,11
+random,15,7153,DQN,6,11
+random,15,7154,Always fire,5,11
+random,15,7154,Threshold rule,5,9
+random,15,7154,Hit classifier,5,9
+random,15,7154,Q-learning,4,9
+random,15,7154,DQN,4,8
+random,15,7155,Always fire,3,8
+random,15,7155,Threshold rule,3,8
+random,15,7155,Hit classifier,3,7
+random,15,7155,Q-learning,2,7
+random,15,7155,DQN,3,6
+random,15,7156,Always fire,18,22
+random,15,7156,Threshold rule,18,22
+random,15,7156,Hit classifier,18,20
+random,15,7156,Q-learning,19,20
+random,15,7156,DQN,18,20
+random,15,7157,Always fire,3,10
+random,15,7157,Threshold rule,3,8
+random,15,7157,Hit classifier,2,7
+random,15,7157,Q-learning,2,7
+random,15,7157,DQN,2,7
+random,15,7158,Always fire,2,6
+random,15,7158,Threshold rule,2,6
+random,15,7158,Hit classifier,2,5
+random,15,7158,Q-learning,2,5
+random,15,7158,DQN,3,4
+random,15,7159,Always fire,8,12
+random,15,7159,Threshold rule,8,12
+random,15,7159,Hit classifier,8,11
+random,15,7159,Q-learning,8,11
+random,15,7159,DQN,8,11
+random,15,7160,Always fire,6,9
+random,15,7160,Threshold rule,6,8
+random,15,7160,Hit classifier,6,7
+random,15,7160,Q-learning,6,7
+random,15,7160,DQN,5,6
+random,15,7161,Always fire,6,14
+random,15,7161,Threshold rule,6,14
+random,15,7161,Hit classifier,6,12
+random,15,7161,Q-learning,7,13
+random,15,7161,DQN,8,12
+random,15,7162,Always fire,5,7
+random,15,7162,Threshold rule,5,7
+random,15,7162,Hit classifier,5,6
+random,15,7162,Q-learning,5,6
+random,15,7162,DQN,5,6
+random,15,7163,Always fire,2,9
+random,15,7163,Threshold rule,2,7
+random,15,7163,Hit classifier,2,7
+random,15,7163,Q-learning,3,7
+random,15,7163,DQN,2,6
+random,15,7164,Always fire,9,14
+random,15,7164,Threshold rule,9,13
+random,15,7164,Hit classifier,10,12
+random,15,7164,Q-learning,10,11
+random,15,7164,DQN,10,11
+random,15,7165,Always fire,0,6
+random,15,7165,Threshold rule,0,4
+random,15,7165,Hit classifier,0,4
+random,15,7165,Q-learning,0,4
+random,15,7165,DQN,0,3
+random,15,7166,Always fire,3,10
+random,15,7166,Threshold rule,3,10
+random,15,7166,Hit classifier,3,9
+random,15,7166,Q-learning,3,8
+random,15,7166,DQN,2,7
+random,15,7167,Always fire,8,13
+random,15,7167,Threshold rule,9,12
+random,15,7167,Hit classifier,8,11
+random,15,7167,Q-learning,7,10
+random,15,7167,DQN,7,11
+random,15,7168,Always fire,6,13
+random,15,7168,Threshold rule,6,13
+random,15,7168,Hit classifier,6,11
+random,15,7168,Q-learning,8,11
+random,15,7168,DQN,7,11
+random,15,7169,Always fire,10,15
+random,15,7169,Threshold rule,10,15
+random,15,7169,Hit classifier,10,13
+random,15,7169,Q-learning,11,13
+random,15,7169,DQN,11,13
+random,15,7170,Always fire,13,18
+random,15,7170,Threshold rule,13,17
+random,15,7170,Hit classifier,12,15
+random,15,7170,Q-learning,12,15
+random,15,7170,DQN,13,15
+random,15,7171,Always fire,1,8
+random,15,7171,Threshold rule,1,5
+random,15,7171,Hit classifier,1,5
+random,15,7171,Q-learning,1,5
+random,15,7171,DQN,2,4
+random,15,7172,Always fire,7,11
+random,15,7172,Threshold rule,6,7
+random,15,7172,Hit classifier,6,7
+random,15,7172,Q-learning,6,7
+random,15,7172,DQN,7,7
+random,15,7173,Always fire,7,11
+random,15,7173,Threshold rule,7,10
+random,15,7173,Hit classifier,7,9
+random,15,7173,Q-learning,7,9
+random,15,7173,DQN,8,9
+random,15,7174,Always fire,7,11
+random,15,7174,Threshold rule,7,10
+random,15,7174,Hit classifier,7,8
+random,15,7174,Q-learning,7,8
+random,15,7174,DQN,6,7
+random,15,7175,Always fire,5,10
+random,15,7175,Threshold rule,4,6
+random,15,7175,Hit classifier,5,7
+random,15,7175,Q-learning,4,5
+random,15,7175,DQN,4,6
+random,15,7176,Always fire,2,4
+random,15,7176,Threshold rule,2,4
+random,15,7176,Hit classifier,2,3
+random,15,7176,Q-learning,2,3
+random,15,7176,DQN,2,2
+random,15,7177,Always fire,5,11
+random,15,7177,Threshold rule,5,7
+random,15,7177,Hit classifier,5,7
+random,15,7177,Q-learning,6,7
+random,15,7177,DQN,6,7
+random,15,7178,Always fire,10,13
+random,15,7178,Threshold rule,10,11
+random,15,7178,Hit classifier,9,10
+random,15,7178,Q-learning,8,10
+random,15,7178,DQN,10,10
+random,15,7179,Always fire,12,17
+random,15,7179,Threshold rule,12,17
+random,15,7179,Hit classifier,12,16
+random,15,7179,Q-learning,12,17
+random,15,7179,DQN,11,16
+random,15,7180,Always fire,6,13
+random,15,7180,Threshold rule,6,13
+random,15,7180,Hit classifier,6,11
+random,15,7180,Q-learning,8,11
+random,15,7180,DQN,6,10
+random,15,7181,Always fire,10,15
+random,15,7181,Threshold rule,10,13
+random,15,7181,Hit classifier,9,12
+random,15,7181,Q-learning,10,12
+random,15,7181,DQN,10,11
+random,15,7182,Always fire,10,15
+random,15,7182,Threshold rule,9,10
+random,15,7182,Hit classifier,10,11
+random,15,7182,Q-learning,10,11
+random,15,7182,DQN,9,11
+random,15,7183,Always fire,5,12
+random,15,7183,Threshold rule,4,8
+random,15,7183,Hit classifier,4,9
+random,15,7183,Q-learning,5,8
+random,15,7183,DQN,5,8
+random,15,7184,Always fire,5,11
+random,15,7184,Threshold rule,5,10
+random,15,7184,Hit classifier,5,10
+random,15,7184,Q-learning,6,10
+random,15,7184,DQN,7,9
+random,15,7185,Always fire,7,12
+random,15,7185,Threshold rule,7,12
+random,15,7185,Hit classifier,7,12
+random,15,7185,Q-learning,9,11
+random,15,7185,DQN,7,11
+random,15,7186,Always fire,4,10
+random,15,7186,Threshold rule,4,7
+random,15,7186,Hit classifier,4,7
+random,15,7186,Q-learning,3,6
+random,15,7186,DQN,4,7
+random,15,7187,Always fire,10,13
+random,15,7187,Threshold rule,10,13
+random,15,7187,Hit classifier,10,11
+random,15,7187,Q-learning,10,11
+random,15,7187,DQN,7,10
+random,15,7188,Always fire,10,14
+random,15,7188,Threshold rule,10,14
+random,15,7188,Hit classifier,10,14
+random,15,7188,Q-learning,8,13
+random,15,7188,DQN,10,13
+random,15,7189,Always fire,3,8
+random,15,7189,Threshold rule,3,7
+random,15,7189,Hit classifier,3,5
+random,15,7189,Q-learning,3,5
+random,15,7189,DQN,3,5
+random,15,7190,Always fire,9,18
+random,15,7190,Threshold rule,9,18
+random,15,7190,Hit classifier,9,16
+random,15,7190,Q-learning,8,16
+random,15,7190,DQN,9,15
+random,15,7191,Always fire,5,9
+random,15,7191,Threshold rule,5,8
+random,15,7191,Hit classifier,5,7
+random,15,7191,Q-learning,6,7
+random,15,7191,DQN,6,7
+random,15,7192,Always fire,15,18
+random,15,7192,Threshold rule,15,18
+random,15,7192,Hit classifier,14,15
+random,15,7192,Q-learning,15,15
+random,15,7192,DQN,15,15
+random,15,7193,Always fire,6,15
+random,15,7193,Threshold rule,6,14
+random,15,7193,Hit classifier,5,12
+random,15,7193,Q-learning,7,12
+random,15,7193,DQN,9,12
+random,15,7194,Always fire,5,13
+random,15,7194,Threshold rule,5,11
+random,15,7194,Hit classifier,5,11
+random,15,7194,Q-learning,3,10
+random,15,7194,DQN,3,9
+random,15,7195,Always fire,6,16
+random,15,7195,Threshold rule,6,13
+random,15,7195,Hit classifier,6,13
+random,15,7195,Q-learning,6,13
+random,15,7195,DQN,6,13
+random,15,7196,Always fire,7,12
+random,15,7196,Threshold rule,7,12
+random,15,7196,Hit classifier,7,10
+random,15,7196,Q-learning,9,10
+random,15,7196,DQN,8,10
+random,15,7197,Always fire,6,12
+random,15,7197,Threshold rule,6,10
+random,15,7197,Hit classifier,6,9
+random,15,7197,Q-learning,7,9
+random,15,7197,DQN,6,8
+random,15,7198,Always fire,6,16
+random,15,7198,Threshold rule,6,14
+random,15,7198,Hit classifier,6,13
+random,15,7198,Q-learning,6,13
+random,15,7198,DQN,6,13
+random,15,7199,Always fire,2,15
+random,15,7199,Threshold rule,3,11
+random,15,7199,Hit classifier,4,11
+random,15,7199,Q-learning,2,11
+random,15,7199,DQN,3,11
+random,40,7000,Always fire,9,16
+random,40,7000,Threshold rule,9,13
+random,40,7000,Hit classifier,10,12
+random,40,7000,Q-learning,10,12
+random,40,7000,DQN,10,11
+random,40,7001,Always fire,3,19
+random,40,7001,Threshold rule,3,17
+random,40,7001,Hit classifier,3,15
+random,40,7001,Q-learning,5,13
+random,40,7001,DQN,3,13
+random,40,7002,Always fire,3,8
+random,40,7002,Threshold rule,2,5
+random,40,7002,Hit classifier,1,3
+random,40,7002,Q-learning,0,2
+random,40,7002,DQN,0,2
+random,40,7003,Always fire,6,11
+random,40,7003,Threshold rule,6,11
+random,40,7003,Hit classifier,7,9
+random,40,7003,Q-learning,6,8
+random,40,7003,DQN,6,8
+random,40,7004,Always fire,5,14
+random,40,7004,Threshold rule,5,14
+random,40,7004,Hit classifier,3,13
+random,40,7004,Q-learning,4,12
+random,40,7004,DQN,3,12
+random,40,7005,Always fire,9,14
+random,40,7005,Threshold rule,9,14
+random,40,7005,Hit classifier,7,12
+random,40,7005,Q-learning,9,11
+random,40,7005,DQN,9,11
+random,40,7006,Always fire,2,9
+random,40,7006,Threshold rule,2,9
+random,40,7006,Hit classifier,3,7
+random,40,7006,Q-learning,2,6
+random,40,7006,DQN,3,7
+random,40,7007,Always fire,9,12
+random,40,7007,Threshold rule,9,12
+random,40,7007,Hit classifier,8,10
+random,40,7007,Q-learning,9,10
+random,40,7007,DQN,8,9
+random,40,7008,Always fire,4,9
+random,40,7008,Threshold rule,4,9
+random,40,7008,Hit classifier,5,7
+random,40,7008,Q-learning,2,6
+random,40,7008,DQN,2,6
+random,40,7009,Always fire,5,15
+random,40,7009,Threshold rule,5,15
+random,40,7009,Hit classifier,5,11
+random,40,7009,Q-learning,5,9
+random,40,7009,DQN,5,11
+random,40,7010,Always fire,0,5
+random,40,7010,Threshold rule,0,5
+random,40,7010,Hit classifier,0,2
+random,40,7010,Q-learning,0,3
+random,40,7010,DQN,0,2
+random,40,7011,Always fire,0,9
+random,40,7011,Threshold rule,0,5
+random,40,7011,Hit classifier,1,4
+random,40,7011,Q-learning,1,4
+random,40,7011,DQN,1,3
+random,40,7012,Always fire,4,14
+random,40,7012,Threshold rule,4,13
+random,40,7012,Hit classifier,5,8
+random,40,7012,Q-learning,5,6
+random,40,7012,DQN,4,8
+random,40,7013,Always fire,2,6
+random,40,7013,Threshold rule,2,6
+random,40,7013,Hit classifier,3,4
+random,40,7013,Q-learning,4,5
+random,40,7013,DQN,4,4
+random,40,7014,Always fire,9,12
+random,40,7014,Threshold rule,9,12
+random,40,7014,Hit classifier,8,10
+random,40,7014,Q-learning,8,10
+random,40,7014,DQN,8,9
+random,40,7015,Always fire,7,18
+random,40,7015,Threshold rule,7,18
+random,40,7015,Hit classifier,8,15
+random,40,7015,Q-learning,8,13
+random,40,7015,DQN,8,14
+random,40,7016,Always fire,12,20
+random,40,7016,Threshold rule,12,20
+random,40,7016,Hit classifier,12,15
+random,40,7016,Q-learning,11,14
+random,40,7016,DQN,12,15
+random,40,7017,Always fire,4,10
+random,40,7017,Threshold rule,4,9
+random,40,7017,Hit classifier,4,7
+random,40,7017,Q-learning,2,8
+random,40,7017,DQN,3,6
+random,40,7018,Always fire,9,15
+random,40,7018,Threshold rule,9,15
+random,40,7018,Hit classifier,9,13
+random,40,7018,Q-learning,9,12
+random,40,7018,DQN,11,12
+random,40,7019,Always fire,0,11
+random,40,7019,Threshold rule,0,9
+random,40,7019,Hit classifier,0,8
+random,40,7019,Q-learning,0,7
+random,40,7019,DQN,0,5
+random,40,7020,Always fire,11,21
+random,40,7020,Threshold rule,11,21
+random,40,7020,Hit classifier,14,18
+random,40,7020,Q-learning,12,16
+random,40,7020,DQN,13,18
+random,40,7021,Always fire,1,8
+random,40,7021,Threshold rule,1,5
+random,40,7021,Hit classifier,0,4
+random,40,7021,Q-learning,0,4
+random,40,7021,DQN,0,2
+random,40,7022,Always fire,6,9
+random,40,7022,Threshold rule,6,8
+random,40,7022,Hit classifier,4,7
+random,40,7022,Q-learning,2,6
+random,40,7022,DQN,4,6
+random,40,7023,Always fire,1,9
+random,40,7023,Threshold rule,1,6
+random,40,7023,Hit classifier,0,4
+random,40,7023,Q-learning,0,3
+random,40,7023,DQN,1,4
+random,40,7024,Always fire,5,10
+random,40,7024,Threshold rule,5,8
+random,40,7024,Hit classifier,5,7
+random,40,7024,Q-learning,4,6
+random,40,7024,DQN,6,6
+random,40,7025,Always fire,4,12
+random,40,7025,Threshold rule,4,10
+random,40,7025,Hit classifier,7,9
+random,40,7025,Q-learning,4,8
+random,40,7025,DQN,4,8
+random,40,7026,Always fire,3,11
+random,40,7026,Threshold rule,3,10
+random,40,7026,Hit classifier,3,8
+random,40,7026,Q-learning,2,6
+random,40,7026,DQN,3,6
+random,40,7027,Always fire,4,10
+random,40,7027,Threshold rule,4,10
+random,40,7027,Hit classifier,3,8
+random,40,7027,Q-learning,3,6
+random,40,7027,DQN,3,6
+random,40,7028,Always fire,0,10
+random,40,7028,Threshold rule,0,9
+random,40,7028,Hit classifier,1,6
+random,40,7028,Q-learning,1,4
+random,40,7028,DQN,1,4
+random,40,7029,Always fire,2,11
+random,40,7029,Threshold rule,2,9
+random,40,7029,Hit classifier,3,8
+random,40,7029,Q-learning,4,6
+random,40,7029,DQN,3,8
+random,40,7030,Always fire,7,17
+random,40,7030,Threshold rule,7,14
+random,40,7030,Hit classifier,8,13
+random,40,7030,Q-learning,8,14
+random,40,7030,DQN,7,12
+random,40,7031,Always fire,9,15
+random,40,7031,Threshold rule,9,15
+random,40,7031,Hit classifier,8,12
+random,40,7031,Q-learning,10,13
+random,40,7031,DQN,7,12
+random,40,7032,Always fire,5,10
+random,40,7032,Threshold rule,3,6
+random,40,7032,Hit classifier,4,6
+random,40,7032,Q-learning,2,4
+random,40,7032,DQN,2,4
+random,40,7033,Always fire,0,9
+random,40,7033,Threshold rule,0,5
+random,40,7033,Hit classifier,0,2
+random,40,7033,Q-learning,0,2
+random,40,7033,DQN,0,2
+random,40,7034,Always fire,4,11
+random,40,7034,Threshold rule,4,9
+random,40,7034,Hit classifier,4,7
+random,40,7034,Q-learning,3,7
+random,40,7034,DQN,4,6
+random,40,7035,Always fire,4,12
+random,40,7035,Threshold rule,4,12
+random,40,7035,Hit classifier,5,9
+random,40,7035,Q-learning,4,8
+random,40,7035,DQN,5,9
+random,40,7036,Always fire,4,11
+random,40,7036,Threshold rule,4,10
+random,40,7036,Hit classifier,4,6
+random,40,7036,Q-learning,3,6
+random,40,7036,DQN,3,5
+random,40,7037,Always fire,7,17
+random,40,7037,Threshold rule,7,15
+random,40,7037,Hit classifier,6,14
+random,40,7037,Q-learning,6,12
+random,40,7037,DQN,6,12
+random,40,7038,Always fire,10,16
+random,40,7038,Threshold rule,10,16
+random,40,7038,Hit classifier,8,14
+random,40,7038,Q-learning,7,13
+random,40,7038,DQN,7,14
+random,40,7039,Always fire,13,23
+random,40,7039,Threshold rule,11,17
+random,40,7039,Hit classifier,11,19
+random,40,7039,Q-learning,11,16
+random,40,7039,DQN,11,16
+random,40,7040,Always fire,1,12
+random,40,7040,Threshold rule,2,11
+random,40,7040,Hit classifier,0,9
+random,40,7040,Q-learning,0,7
+random,40,7040,DQN,2,7
+random,40,7041,Always fire,4,11
+random,40,7041,Threshold rule,4,9
+random,40,7041,Hit classifier,4,8
+random,40,7041,Q-learning,5,8
+random,40,7041,DQN,4,7
+random,40,7042,Always fire,7,11
+random,40,7042,Threshold rule,7,10
+random,40,7042,Hit classifier,7,8
+random,40,7042,Q-learning,6,8
+random,40,7042,DQN,6,8
+random,40,7043,Always fire,13,26
+random,40,7043,Threshold rule,15,25
+random,40,7043,Hit classifier,15,22
+random,40,7043,Q-learning,12,18
+random,40,7043,DQN,13,19
+random,40,7044,Always fire,1,13
+random,40,7044,Threshold rule,1,11
+random,40,7044,Hit classifier,1,8
+random,40,7044,Q-learning,0,5
+random,40,7044,DQN,1,4
+random,40,7045,Always fire,2,13
+random,40,7045,Threshold rule,2,11
+random,40,7045,Hit classifier,3,8
+random,40,7045,Q-learning,2,6
+random,40,7045,DQN,2,9
+random,40,7046,Always fire,8,17
+random,40,7046,Threshold rule,8,15
+random,40,7046,Hit classifier,7,13
+random,40,7046,Q-learning,8,12
+random,40,7046,DQN,9,12
+random,40,7047,Always fire,9,17
+random,40,7047,Threshold rule,7,14
+random,40,7047,Hit classifier,9,13
+random,40,7047,Q-learning,7,10
+random,40,7047,DQN,8,11
+random,40,7048,Always fire,4,13
+random,40,7048,Threshold rule,4,13
+random,40,7048,Hit classifier,3,10
+random,40,7048,Q-learning,5,10
+random,40,7048,DQN,5,10
+random,40,7049,Always fire,5,9
+random,40,7049,Threshold rule,5,8
+random,40,7049,Hit classifier,4,7
+random,40,7049,Q-learning,3,6
+random,40,7049,DQN,3,6
+random,40,7050,Always fire,7,12
+random,40,7050,Threshold rule,7,11
+random,40,7050,Hit classifier,4,10
+random,40,7050,Q-learning,4,8
+random,40,7050,DQN,7,8
+random,40,7051,Always fire,1,8
+random,40,7051,Threshold rule,1,7
+random,40,7051,Hit classifier,1,5
+random,40,7051,Q-learning,1,5
+random,40,7051,DQN,1,5
+random,40,7052,Always fire,2,8
+random,40,7052,Threshold rule,2,8
+random,40,7052,Hit classifier,1,5
+random,40,7052,Q-learning,0,4
+random,40,7052,DQN,2,5
+random,40,7053,Always fire,2,9
+random,40,7053,Threshold rule,2,8
+random,40,7053,Hit classifier,3,5
+random,40,7053,Q-learning,2,4
+random,40,7053,DQN,2,5
+random,40,7054,Always fire,9,15
+random,40,7054,Threshold rule,9,15
+random,40,7054,Hit classifier,8,12
+random,40,7054,Q-learning,9,11
+random,40,7054,DQN,9,12
+random,40,7055,Always fire,2,8
+random,40,7055,Threshold rule,2,8
+random,40,7055,Hit classifier,2,7
+random,40,7055,Q-learning,2,4
+random,40,7055,DQN,2,6
+random,40,7056,Always fire,6,11
+random,40,7056,Threshold rule,6,10
+random,40,7056,Hit classifier,5,8
+random,40,7056,Q-learning,5,7
+random,40,7056,DQN,5,7
+random,40,7057,Always fire,4,12
+random,40,7057,Threshold rule,3,8
+random,40,7057,Hit classifier,4,7
+random,40,7057,Q-learning,3,5
+random,40,7057,DQN,3,6
+random,40,7058,Always fire,12,24
+random,40,7058,Threshold rule,10,19
+random,40,7058,Hit classifier,9,20
+random,40,7058,Q-learning,10,18
+random,40,7058,DQN,9,17
+random,40,7059,Always fire,3,11
+random,40,7059,Threshold rule,3,10
+random,40,7059,Hit classifier,5,8
+random,40,7059,Q-learning,5,7
+random,40,7059,DQN,3,7
+random,40,7060,Always fire,1,8
+random,40,7060,Threshold rule,1,5
+random,40,7060,Hit classifier,0,4
+random,40,7060,Q-learning,0,4
+random,40,7060,DQN,0,3
+random,40,7061,Always fire,9,16
+random,40,7061,Threshold rule,9,16
+random,40,7061,Hit classifier,5,13
+random,40,7061,Q-learning,4,13
+random,40,7061,DQN,4,11
+random,40,7062,Always fire,2,5
+random,40,7062,Threshold rule,2,5
+random,40,7062,Hit classifier,2,3
+random,40,7062,Q-learning,2,4
+random,40,7062,DQN,2,3
+random,40,7063,Always fire,2,10
+random,40,7063,Threshold rule,2,8
+random,40,7063,Hit classifier,1,7
+random,40,7063,Q-learning,5,6
+random,40,7063,DQN,3,6
+random,40,7064,Always fire,0,11
+random,40,7064,Threshold rule,0,9
+random,40,7064,Hit classifier,0,7
+random,40,7064,Q-learning,0,4
+random,40,7064,DQN,0,5
+random,40,7065,Always fire,8,16
+random,40,7065,Threshold rule,8,16
+random,40,7065,Hit classifier,8,13
+random,40,7065,Q-learning,7,12
+random,40,7065,DQN,8,13
+random,40,7066,Always fire,5,17
+random,40,7066,Threshold rule,5,17
+random,40,7066,Hit classifier,1,14
+random,40,7066,Q-learning,3,11
+random,40,7066,DQN,2,13
+random,40,7067,Always fire,6,14
+random,40,7067,Threshold rule,7,14
+random,40,7067,Hit classifier,6,13
+random,40,7067,Q-learning,4,10
+random,40,7067,DQN,7,12
+random,40,7068,Always fire,10,16
+random,40,7068,Threshold rule,9,12
+random,40,7068,Hit classifier,10,12
+random,40,7068,Q-learning,9,11
+random,40,7068,DQN,11,12
+random,40,7069,Always fire,5,15
+random,40,7069,Threshold rule,5,13
+random,40,7069,Hit classifier,4,11
+random,40,7069,Q-learning,4,9
+random,40,7069,DQN,5,11
+random,40,7070,Always fire,6,12
+random,40,7070,Threshold rule,6,12
+random,40,7070,Hit classifier,5,9
+random,40,7070,Q-learning,5,8
+random,40,7070,DQN,5,9
+random,40,7071,Always fire,3,10
+random,40,7071,Threshold rule,3,10
+random,40,7071,Hit classifier,1,8
+random,40,7071,Q-learning,1,5
+random,40,7071,DQN,1,5
+random,40,7072,Always fire,3,9
+random,40,7072,Threshold rule,3,9
+random,40,7072,Hit classifier,3,7
+random,40,7072,Q-learning,3,6
+random,40,7072,DQN,3,6
+random,40,7073,Always fire,2,10
+random,40,7073,Threshold rule,2,9
+random,40,7073,Hit classifier,1,6
+random,40,7073,Q-learning,2,5
+random,40,7073,DQN,2,5
+random,40,7074,Always fire,4,14
+random,40,7074,Threshold rule,4,14
+random,40,7074,Hit classifier,4,12
+random,40,7074,Q-learning,7,12
+random,40,7074,DQN,3,12
+random,40,7075,Always fire,7,17
+random,40,7075,Threshold rule,6,15
+random,40,7075,Hit classifier,5,10
+random,40,7075,Q-learning,5,9
+random,40,7075,DQN,5,10
+random,40,7076,Always fire,3,11
+random,40,7076,Threshold rule,2,9
+random,40,7076,Hit classifier,2,7
+random,40,7076,Q-learning,2,5
+random,40,7076,DQN,0,3
+random,40,7077,Always fire,14,20
+random,40,7077,Threshold rule,14,20
+random,40,7077,Hit classifier,13,16
+random,40,7077,Q-learning,13,14
+random,40,7077,DQN,13,16
+random,40,7078,Always fire,14,23
+random,40,7078,Threshold rule,14,23
+random,40,7078,Hit classifier,14,21
+random,40,7078,Q-learning,14,16
+random,40,7078,DQN,12,19
+random,40,7079,Always fire,2,6
+random,40,7079,Threshold rule,2,6
+random,40,7079,Hit classifier,0,5
+random,40,7079,Q-learning,1,5
+random,40,7079,DQN,2,5
+random,40,7080,Always fire,3,10
+random,40,7080,Threshold rule,3,7
+random,40,7080,Hit classifier,2,6
+random,40,7080,Q-learning,3,5
+random,40,7080,DQN,3,5
+random,40,7081,Always fire,6,15
+random,40,7081,Threshold rule,7,13
+random,40,7081,Hit classifier,7,9
+random,40,7081,Q-learning,6,7
+random,40,7081,DQN,6,8
+random,40,7082,Always fire,9,13
+random,40,7082,Threshold rule,9,11
+random,40,7082,Hit classifier,9,10
+random,40,7082,Q-learning,8,9
+random,40,7082,DQN,9,9
+random,40,7083,Always fire,3,9
+random,40,7083,Threshold rule,3,9
+random,40,7083,Hit classifier,1,7
+random,40,7083,Q-learning,2,6
+random,40,7083,DQN,3,6
+random,40,7084,Always fire,8,13
+random,40,7084,Threshold rule,8,13
+random,40,7084,Hit classifier,8,10
+random,40,7084,Q-learning,7,10
+random,40,7084,DQN,7,10
+random,40,7085,Always fire,2,11
+random,40,7085,Threshold rule,2,9
+random,40,7085,Hit classifier,0,7
+random,40,7085,Q-learning,0,3
+random,40,7085,DQN,0,5
+random,40,7086,Always fire,6,12
+random,40,7086,Threshold rule,6,12
+random,40,7086,Hit classifier,5,10
+random,40,7086,Q-learning,5,8
+random,40,7086,DQN,4,9
+random,40,7087,Always fire,11,19
+random,40,7087,Threshold rule,11,19
+random,40,7087,Hit classifier,9,16
+random,40,7087,Q-learning,9,14
+random,40,7087,DQN,10,15
+random,40,7088,Always fire,0,6
+random,40,7088,Threshold rule,0,6
+random,40,7088,Hit classifier,0,4
+random,40,7088,Q-learning,0,2
+random,40,7088,DQN,0,3
+random,40,7089,Always fire,7,14
+random,40,7089,Threshold rule,7,14
+random,40,7089,Hit classifier,7,12
+random,40,7089,Q-learning,6,10
+random,40,7089,DQN,7,11
+random,40,7090,Always fire,1,5
+random,40,7090,Threshold rule,1,3
+random,40,7090,Hit classifier,0,0
+random,40,7090,Q-learning,0,0
+random,40,7090,DQN,0,0
+random,40,7091,Always fire,5,11
+random,40,7091,Threshold rule,4,7
+random,40,7091,Hit classifier,3,7
+random,40,7091,Q-learning,1,4
+random,40,7091,DQN,3,5
+random,40,7092,Always fire,4,13
+random,40,7092,Threshold rule,3,13
+random,40,7092,Hit classifier,3,9
+random,40,7092,Q-learning,4,8
+random,40,7092,DQN,2,8
+random,40,7093,Always fire,10,15
+random,40,7093,Threshold rule,10,15
+random,40,7093,Hit classifier,10,12
+random,40,7093,Q-learning,9,11
+random,40,7093,DQN,9,11
+random,40,7094,Always fire,4,11
+random,40,7094,Threshold rule,4,11
+random,40,7094,Hit classifier,2,9
+random,40,7094,Q-learning,3,8
+random,40,7094,DQN,3,8
+random,40,7095,Always fire,5,10
+random,40,7095,Threshold rule,5,9
+random,40,7095,Hit classifier,6,7
+random,40,7095,Q-learning,6,6
+random,40,7095,DQN,6,6
+random,40,7096,Always fire,2,10
+random,40,7096,Threshold rule,2,10
+random,40,7096,Hit classifier,2,8
+random,40,7096,Q-learning,3,7
+random,40,7096,DQN,4,8
+random,40,7097,Always fire,11,21
+random,40,7097,Threshold rule,11,19
+random,40,7097,Hit classifier,9,18
+random,40,7097,Q-learning,9,16
+random,40,7097,DQN,8,17
+random,40,7098,Always fire,2,11
+random,40,7098,Threshold rule,2,11
+random,40,7098,Hit classifier,0,9
+random,40,7098,Q-learning,2,9
+random,40,7098,DQN,3,9
+random,40,7099,Always fire,4,11
+random,40,7099,Threshold rule,4,8
+random,40,7099,Hit classifier,5,7
+random,40,7099,Q-learning,2,5
+random,40,7099,DQN,3,5
+random,40,7100,Always fire,10,15
+random,40,7100,Threshold rule,10,15
+random,40,7100,Hit classifier,11,12
+random,40,7100,Q-learning,9,11
+random,40,7100,DQN,10,12
+random,40,7101,Always fire,8,16
+random,40,7101,Threshold rule,8,15
+random,40,7101,Hit classifier,8,12
+random,40,7101,Q-learning,7,10
+random,40,7101,DQN,10,12
+random,40,7102,Always fire,11,20
+random,40,7102,Threshold rule,12,20
+random,40,7102,Hit classifier,12,16
+random,40,7102,Q-learning,11,15
+random,40,7102,DQN,14,17
+random,40,7103,Always fire,2,10
+random,40,7103,Threshold rule,2,7
+random,40,7103,Hit classifier,0,5
+random,40,7103,Q-learning,2,4
+random,40,7103,DQN,2,4
+random,40,7104,Always fire,4,13
+random,40,7104,Threshold rule,4,11
+random,40,7104,Hit classifier,4,10
+random,40,7104,Q-learning,4,9
+random,40,7104,DQN,4,9
+random,40,7105,Always fire,3,15
+random,40,7105,Threshold rule,4,15
+random,40,7105,Hit classifier,3,10
+random,40,7105,Q-learning,1,7
+random,40,7105,DQN,1,8
+random,40,7106,Always fire,8,16
+random,40,7106,Threshold rule,7,12
+random,40,7106,Hit classifier,8,11
+random,40,7106,Q-learning,5,9
+random,40,7106,DQN,7,10
+random,40,7107,Always fire,1,10
+random,40,7107,Threshold rule,1,10
+random,40,7107,Hit classifier,1,7
+random,40,7107,Q-learning,4,7
+random,40,7107,DQN,1,6
+random,40,7108,Always fire,5,14
+random,40,7108,Threshold rule,5,11
+random,40,7108,Hit classifier,6,10
+random,40,7108,Q-learning,6,10
+random,40,7108,DQN,4,7
+random,40,7109,Always fire,10,19
+random,40,7109,Threshold rule,9,18
+random,40,7109,Hit classifier,11,14
+random,40,7109,Q-learning,9,13
+random,40,7109,DQN,10,15
+random,40,7110,Always fire,5,11
+random,40,7110,Threshold rule,5,10
+random,40,7110,Hit classifier,4,8
+random,40,7110,Q-learning,4,7
+random,40,7110,DQN,4,6
+random,40,7111,Always fire,4,12
+random,40,7111,Threshold rule,4,9
+random,40,7111,Hit classifier,1,8
+random,40,7111,Q-learning,1,7
+random,40,7111,DQN,3,8
+random,40,7112,Always fire,3,13
+random,40,7112,Threshold rule,3,13
+random,40,7112,Hit classifier,5,11
+random,40,7112,Q-learning,3,8
+random,40,7112,DQN,5,9
+random,40,7113,Always fire,9,17
+random,40,7113,Threshold rule,9,15
+random,40,7113,Hit classifier,7,14
+random,40,7113,Q-learning,9,12
+random,40,7113,DQN,9,13
+random,40,7114,Always fire,7,18
+random,40,7114,Threshold rule,7,14
+random,40,7114,Hit classifier,12,14
+random,40,7114,Q-learning,12,13
+random,40,7114,DQN,10,13
+random,40,7115,Always fire,3,9
+random,40,7115,Threshold rule,3,6
+random,40,7115,Hit classifier,3,5
+random,40,7115,Q-learning,2,5
+random,40,7115,DQN,3,4
+random,40,7116,Always fire,5,12
+random,40,7116,Threshold rule,5,12
+random,40,7116,Hit classifier,3,10
+random,40,7116,Q-learning,5,9
+random,40,7116,DQN,4,9
+random,40,7117,Always fire,8,17
+random,40,7117,Threshold rule,9,16
+random,40,7117,Hit classifier,9,13
+random,40,7117,Q-learning,8,12
+random,40,7117,DQN,8,14
+random,40,7118,Always fire,11,15
+random,40,7118,Threshold rule,11,13
+random,40,7118,Hit classifier,10,11
+random,40,7118,Q-learning,10,10
+random,40,7118,DQN,9,11
+random,40,7119,Always fire,9,15
+random,40,7119,Threshold rule,7,12
+random,40,7119,Hit classifier,6,11
+random,40,7119,Q-learning,7,10
+random,40,7119,DQN,6,10
+random,40,7120,Always fire,4,6
+random,40,7120,Threshold rule,4,6
+random,40,7120,Hit classifier,2,5
+random,40,7120,Q-learning,1,4
+random,40,7120,DQN,1,4
+random,40,7121,Always fire,3,9
+random,40,7121,Threshold rule,3,7
+random,40,7121,Hit classifier,3,6
+random,40,7121,Q-learning,3,6
+random,40,7121,DQN,1,4
+random,40,7122,Always fire,3,11
+random,40,7122,Threshold rule,3,9
+random,40,7122,Hit classifier,3,7
+random,40,7122,Q-learning,3,6
+random,40,7122,DQN,4,6
+random,40,7123,Always fire,4,10
+random,40,7123,Threshold rule,3,9
+random,40,7123,Hit classifier,3,7
+random,40,7123,Q-learning,3,6
+random,40,7123,DQN,3,6
+random,40,7124,Always fire,4,7
+random,40,7124,Threshold rule,4,7
+random,40,7124,Hit classifier,4,7
+random,40,7124,Q-learning,5,7
+random,40,7124,DQN,4,7
+random,40,7125,Always fire,5,17
+random,40,7125,Threshold rule,5,17
+random,40,7125,Hit classifier,4,14
+random,40,7125,Q-learning,5,10
+random,40,7125,DQN,5,13
+random,40,7126,Always fire,7,16
+random,40,7126,Threshold rule,7,16
+random,40,7126,Hit classifier,6,13
+random,40,7126,Q-learning,5,11
+random,40,7126,DQN,6,12
+random,40,7127,Always fire,6,19
+random,40,7127,Threshold rule,6,17
+random,40,7127,Hit classifier,7,15
+random,40,7127,Q-learning,7,13
+random,40,7127,DQN,6,14
+random,40,7128,Always fire,12,22
+random,40,7128,Threshold rule,12,22
+random,40,7128,Hit classifier,11,19
+random,40,7128,Q-learning,11,16
+random,40,7128,DQN,11,18
+random,40,7129,Always fire,9,22
+random,40,7129,Threshold rule,9,16
+random,40,7129,Hit classifier,11,16
+random,40,7129,Q-learning,11,16
+random,40,7129,DQN,11,16
+random,40,7130,Always fire,4,10
+random,40,7130,Threshold rule,4,7
+random,40,7130,Hit classifier,4,7
+random,40,7130,Q-learning,4,7
+random,40,7130,DQN,4,6
+random,40,7131,Always fire,11,22
+random,40,7131,Threshold rule,11,21
+random,40,7131,Hit classifier,11,18
+random,40,7131,Q-learning,8,16
+random,40,7131,DQN,8,16
+random,40,7132,Always fire,5,11
+random,40,7132,Threshold rule,5,11
+random,40,7132,Hit classifier,5,9
+random,40,7132,Q-learning,4,9
+random,40,7132,DQN,4,9
+random,40,7133,Always fire,2,16
+random,40,7133,Threshold rule,3,13
+random,40,7133,Hit classifier,0,11
+random,40,7133,Q-learning,0,6
+random,40,7133,DQN,2,10
+random,40,7134,Always fire,5,14
+random,40,7134,Threshold rule,5,11
+random,40,7134,Hit classifier,4,9
+random,40,7134,Q-learning,2,6
+random,40,7134,DQN,3,9
+random,40,7135,Always fire,1,10
+random,40,7135,Threshold rule,1,8
+random,40,7135,Hit classifier,0,7
+random,40,7135,Q-learning,1,5
+random,40,7135,DQN,1,5
+random,40,7136,Always fire,8,20
+random,40,7136,Threshold rule,5,12
+random,40,7136,Hit classifier,6,11
+random,40,7136,Q-learning,5,9
+random,40,7136,DQN,6,12
+random,40,7137,Always fire,11,17
+random,40,7137,Threshold rule,12,14
+random,40,7137,Hit classifier,10,12
+random,40,7137,Q-learning,12,12
+random,40,7137,DQN,10,13
+random,40,7138,Always fire,0,9
+random,40,7138,Threshold rule,0,6
+random,40,7138,Hit classifier,0,5
+random,40,7138,Q-learning,0,5
+random,40,7138,DQN,0,5
+random,40,7139,Always fire,4,12
+random,40,7139,Threshold rule,4,12
+random,40,7139,Hit classifier,4,10
+random,40,7139,Q-learning,3,8
+random,40,7139,DQN,4,9
+random,40,7140,Always fire,0,14
+random,40,7140,Threshold rule,0,12
+random,40,7140,Hit classifier,0,10
+random,40,7140,Q-learning,0,6
+random,40,7140,DQN,0,6
+random,40,7141,Always fire,0,8
+random,40,7141,Threshold rule,0,6
+random,40,7141,Hit classifier,0,5
+random,40,7141,Q-learning,0,3
+random,40,7141,DQN,0,5
+random,40,7142,Always fire,10,17
+random,40,7142,Threshold rule,10,17
+random,40,7142,Hit classifier,12,14
+random,40,7142,Q-learning,10,13
+random,40,7142,DQN,10,13
+random,40,7143,Always fire,0,6
+random,40,7143,Threshold rule,0,4
+random,40,7143,Hit classifier,0,2
+random,40,7143,Q-learning,0,1
+random,40,7143,DQN,0,2
+random,40,7144,Always fire,11,18
+random,40,7144,Threshold rule,11,18
+random,40,7144,Hit classifier,9,16
+random,40,7144,Q-learning,10,15
+random,40,7144,DQN,11,15
+random,40,7145,Always fire,1,11
+random,40,7145,Threshold rule,1,10
+random,40,7145,Hit classifier,0,8
+random,40,7145,Q-learning,1,7
+random,40,7145,DQN,2,5
+random,40,7146,Always fire,6,10
+random,40,7146,Threshold rule,6,9
+random,40,7146,Hit classifier,6,7
+random,40,7146,Q-learning,4,7
+random,40,7146,DQN,4,6
+random,40,7147,Always fire,6,13
+random,40,7147,Threshold rule,6,11
+random,40,7147,Hit classifier,8,10
+random,40,7147,Q-learning,6,8
+random,40,7147,DQN,7,9
+random,40,7148,Always fire,2,10
+random,40,7148,Threshold rule,2,8
+random,40,7148,Hit classifier,4,7
+random,40,7148,Q-learning,3,7
+random,40,7148,DQN,4,7
+random,40,7149,Always fire,5,13
+random,40,7149,Threshold rule,5,13
+random,40,7149,Hit classifier,4,12
+random,40,7149,Q-learning,4,10
+random,40,7149,DQN,5,11
+random,40,7150,Always fire,2,11
+random,40,7150,Threshold rule,3,7
+random,40,7150,Hit classifier,1,7
+random,40,7150,Q-learning,1,4
+random,40,7150,DQN,4,6
+random,40,7151,Always fire,10,19
+random,40,7151,Threshold rule,9,14
+random,40,7151,Hit classifier,10,13
+random,40,7151,Q-learning,8,10
+random,40,7151,DQN,10,13
+random,40,7152,Always fire,4,11
+random,40,7152,Threshold rule,4,11
+random,40,7152,Hit classifier,3,8
+random,40,7152,Q-learning,5,8
+random,40,7152,DQN,3,6
+random,40,7153,Always fire,5,15
+random,40,7153,Threshold rule,4,14
+random,40,7153,Hit classifier,3,10
+random,40,7153,Q-learning,2,7
+random,40,7153,DQN,3,8
+random,40,7154,Always fire,2,11
+random,40,7154,Threshold rule,2,9
+random,40,7154,Hit classifier,2,8
+random,40,7154,Q-learning,2,7
+random,40,7154,DQN,1,6
+random,40,7155,Always fire,2,8
+random,40,7155,Threshold rule,2,8
+random,40,7155,Hit classifier,1,6
+random,40,7155,Q-learning,2,5
+random,40,7155,DQN,1,6
+random,40,7156,Always fire,17,22
+random,40,7156,Threshold rule,17,22
+random,40,7156,Hit classifier,17,19
+random,40,7156,Q-learning,17,18
+random,40,7156,DQN,17,18
+random,40,7157,Always fire,3,10
+random,40,7157,Threshold rule,3,9
+random,40,7157,Hit classifier,1,6
+random,40,7157,Q-learning,1,5
+random,40,7157,DQN,1,5
+random,40,7158,Always fire,1,6
+random,40,7158,Threshold rule,1,6
+random,40,7158,Hit classifier,1,5
+random,40,7158,Q-learning,1,4
+random,40,7158,DQN,1,4
+random,40,7159,Always fire,7,12
+random,40,7159,Threshold rule,7,12
+random,40,7159,Hit classifier,4,11
+random,40,7159,Q-learning,5,10
+random,40,7159,DQN,5,10
+random,40,7160,Always fire,5,9
+random,40,7160,Threshold rule,5,8
+random,40,7160,Hit classifier,6,7
+random,40,7160,Q-learning,5,7
+random,40,7160,DQN,4,6
+random,40,7161,Always fire,3,14
+random,40,7161,Threshold rule,3,14
+random,40,7161,Hit classifier,3,10
+random,40,7161,Q-learning,4,9
+random,40,7161,DQN,3,10
+random,40,7162,Always fire,4,7
+random,40,7162,Threshold rule,4,7
+random,40,7162,Hit classifier,4,6
+random,40,7162,Q-learning,4,6
+random,40,7162,DQN,5,6
+random,40,7163,Always fire,1,9
+random,40,7163,Threshold rule,1,7
+random,40,7163,Hit classifier,2,6
+random,40,7163,Q-learning,2,5
+random,40,7163,DQN,1,5
+random,40,7164,Always fire,9,14
+random,40,7164,Threshold rule,9,14
+random,40,7164,Hit classifier,7,11
+random,40,7164,Q-learning,6,10
+random,40,7164,DQN,7,9
+random,40,7165,Always fire,0,6
+random,40,7165,Threshold rule,0,5
+random,40,7165,Hit classifier,0,3
+random,40,7165,Q-learning,0,2
+random,40,7165,DQN,0,3
+random,40,7166,Always fire,3,10
+random,40,7166,Threshold rule,3,10
+random,40,7166,Hit classifier,2,6
+random,40,7166,Q-learning,4,6
+random,40,7166,DQN,4,6
+random,40,7167,Always fire,4,13
+random,40,7167,Threshold rule,4,12
+random,40,7167,Hit classifier,3,9
+random,40,7167,Q-learning,4,6
+random,40,7167,DQN,4,9
+random,40,7168,Always fire,1,13
+random,40,7168,Threshold rule,1,13
+random,40,7168,Hit classifier,5,11
+random,40,7168,Q-learning,4,10
+random,40,7168,DQN,3,9
+random,40,7169,Always fire,6,15
+random,40,7169,Threshold rule,6,15
+random,40,7169,Hit classifier,7,13
+random,40,7169,Q-learning,6,11
+random,40,7169,DQN,7,12
+random,40,7170,Always fire,10,18
+random,40,7170,Threshold rule,9,17
+random,40,7170,Hit classifier,11,13
+random,40,7170,Q-learning,10,13
+random,40,7170,DQN,9,14
+random,40,7171,Always fire,1,8
+random,40,7171,Threshold rule,1,5
+random,40,7171,Hit classifier,0,5
+random,40,7171,Q-learning,0,3
+random,40,7171,DQN,0,3
+random,40,7172,Always fire,6,11
+random,40,7172,Threshold rule,4,7
+random,40,7172,Hit classifier,5,6
+random,40,7172,Q-learning,5,6
+random,40,7172,DQN,3,5
+random,40,7173,Always fire,6,11
+random,40,7173,Threshold rule,6,10
+random,40,7173,Hit classifier,5,8
+random,40,7173,Q-learning,5,8
+random,40,7173,DQN,6,8
+random,40,7174,Always fire,5,11
+random,40,7174,Threshold rule,5,10
+random,40,7174,Hit classifier,5,7
+random,40,7174,Q-learning,5,6
+random,40,7174,DQN,5,7
+random,40,7175,Always fire,4,10
+random,40,7175,Threshold rule,2,5
+random,40,7175,Hit classifier,2,5
+random,40,7175,Q-learning,2,3
+random,40,7175,DQN,2,4
+random,40,7176,Always fire,2,4
+random,40,7176,Threshold rule,2,4
+random,40,7176,Hit classifier,2,3
+random,40,7176,Q-learning,2,3
+random,40,7176,DQN,2,2
+random,40,7177,Always fire,4,11
+random,40,7177,Threshold rule,4,7
+random,40,7177,Hit classifier,4,6
+random,40,7177,Q-learning,2,5
+random,40,7177,DQN,4,6
+random,40,7178,Always fire,7,13
+random,40,7178,Threshold rule,7,11
+random,40,7178,Hit classifier,5,9
+random,40,7178,Q-learning,7,9
+random,40,7178,DQN,6,9
+random,40,7179,Always fire,8,17
+random,40,7179,Threshold rule,7,17
+random,40,7179,Hit classifier,9,15
+random,40,7179,Q-learning,9,13
+random,40,7179,DQN,8,14
+random,40,7180,Always fire,5,13
+random,40,7180,Threshold rule,5,13
+random,40,7180,Hit classifier,5,9
+random,40,7180,Q-learning,5,7
+random,40,7180,DQN,5,8
+random,40,7181,Always fire,7,15
+random,40,7181,Threshold rule,7,13
+random,40,7181,Hit classifier,7,11
+random,40,7181,Q-learning,7,10
+random,40,7181,DQN,6,11
+random,40,7182,Always fire,7,15
+random,40,7182,Threshold rule,6,10
+random,40,7182,Hit classifier,8,10
+random,40,7182,Q-learning,8,9
+random,40,7182,DQN,7,9
+random,40,7183,Always fire,3,12
+random,40,7183,Threshold rule,2,8
+random,40,7183,Hit classifier,2,7
+random,40,7183,Q-learning,2,4
+random,40,7183,DQN,2,4
+random,40,7184,Always fire,4,11
+random,40,7184,Threshold rule,4,10
+random,40,7184,Hit classifier,4,9
+random,40,7184,Q-learning,4,7
+random,40,7184,DQN,4,7
+random,40,7185,Always fire,6,12
+random,40,7185,Threshold rule,5,12
+random,40,7185,Hit classifier,5,10
+random,40,7185,Q-learning,5,9
+random,40,7185,DQN,5,8
+random,40,7186,Always fire,2,10
+random,40,7186,Threshold rule,1,7
+random,40,7186,Hit classifier,2,6
+random,40,7186,Q-learning,1,5
+random,40,7186,DQN,2,5
+random,40,7187,Always fire,10,13
+random,40,7187,Threshold rule,10,13
+random,40,7187,Hit classifier,10,10
+random,40,7187,Q-learning,6,9
+random,40,7187,DQN,9,9
+random,40,7188,Always fire,4,14
+random,40,7188,Threshold rule,4,14
+random,40,7188,Hit classifier,5,13
+random,40,7188,Q-learning,3,10
+random,40,7188,DQN,6,12
+random,40,7189,Always fire,1,8
+random,40,7189,Threshold rule,1,7
+random,40,7189,Hit classifier,1,3
+random,40,7189,Q-learning,1,2
+random,40,7189,DQN,2,4
+random,40,7190,Always fire,6,18
+random,40,7190,Threshold rule,6,18
+random,40,7190,Hit classifier,6,13
+random,40,7190,Q-learning,5,13
+random,40,7190,DQN,7,13
+random,40,7191,Always fire,4,9
+random,40,7191,Threshold rule,5,8
+random,40,7191,Hit classifier,4,6
+random,40,7191,Q-learning,4,5
+random,40,7191,DQN,4,6
+random,40,7192,Always fire,13,18
+random,40,7192,Threshold rule,13,18
+random,40,7192,Hit classifier,13,15
+random,40,7192,Q-learning,12,14
+random,40,7192,DQN,14,14
+random,40,7193,Always fire,2,15
+random,40,7193,Threshold rule,2,14
+random,40,7193,Hit classifier,2,11
+random,40,7193,Q-learning,3,10
+random,40,7193,DQN,2,11
+random,40,7194,Always fire,3,13
+random,40,7194,Threshold rule,3,11
+random,40,7194,Hit classifier,4,10
+random,40,7194,Q-learning,2,7
+random,40,7194,DQN,1,5
+random,40,7195,Always fire,3,16
+random,40,7195,Threshold rule,3,13
+random,40,7195,Hit classifier,2,13
+random,40,7195,Q-learning,3,10
+random,40,7195,DQN,2,12
+random,40,7196,Always fire,5,12
+random,40,7196,Threshold rule,5,12
+random,40,7196,Hit classifier,5,10
+random,40,7196,Q-learning,4,6
+random,40,7196,DQN,5,7
+random,40,7197,Always fire,6,12
+random,40,7197,Threshold rule,6,10
+random,40,7197,Hit classifier,3,8
+random,40,7197,Q-learning,2,7
+random,40,7197,DQN,4,8
+random,40,7198,Always fire,2,16
+random,40,7198,Threshold rule,2,14
+random,40,7198,Hit classifier,4,13
+random,40,7198,Q-learning,1,11
+random,40,7198,DQN,1,11
+random,40,7199,Always fire,2,15
+random,40,7199,Threshold rule,1,10
+random,40,7199,Hit classifier,3,9
+random,40,7199,Q-learning,0,7
+random,40,7199,DQN,0,7
+random,60,7000,Always fire,6,16
+random,60,7000,Threshold rule,6,13
+random,60,7000,Hit classifier,5,11
+random,60,7000,Q-learning,5,9
+random,60,7000,DQN,7,10
+random,60,7001,Always fire,2,19
+random,60,7001,Threshold rule,2,17
+random,60,7001,Hit classifier,1,13
+random,60,7001,Q-learning,3,8
+random,60,7001,DQN,2,13
+random,60,7002,Always fire,1,8
+random,60,7002,Threshold rule,1,5
+random,60,7002,Hit classifier,1,2
+random,60,7002,Q-learning,0,2
+random,60,7002,DQN,0,1
+random,60,7003,Always fire,4,11
+random,60,7003,Threshold rule,4,11
+random,60,7003,Hit classifier,4,7
+random,60,7003,Q-learning,3,6
+random,60,7003,DQN,4,6
+random,60,7004,Always fire,3,14
+random,60,7004,Threshold rule,3,14
+random,60,7004,Hit classifier,2,11
+random,60,7004,Q-learning,3,11
+random,60,7004,DQN,1,11
+random,60,7005,Always fire,7,14
+random,60,7005,Threshold rule,7,14
+random,60,7005,Hit classifier,7,11
+random,60,7005,Q-learning,8,9
+random,60,7005,DQN,8,10
+random,60,7006,Always fire,0,9
+random,60,7006,Threshold rule,0,9
+random,60,7006,Hit classifier,1,6
+random,60,7006,Q-learning,1,4
+random,60,7006,DQN,2,5
+random,60,7007,Always fire,8,12
+random,60,7007,Threshold rule,8,12
+random,60,7007,Hit classifier,7,9
+random,60,7007,Q-learning,7,8
+random,60,7007,DQN,6,7
+random,60,7008,Always fire,2,9
+random,60,7008,Threshold rule,2,9
+random,60,7008,Hit classifier,2,6
+random,60,7008,Q-learning,1,3
+random,60,7008,DQN,1,6
+random,60,7009,Always fire,3,15
+random,60,7009,Threshold rule,3,15
+random,60,7009,Hit classifier,4,11
+random,60,7009,Q-learning,2,9
+random,60,7009,DQN,4,10
+random,60,7010,Always fire,0,5
+random,60,7010,Threshold rule,0,5
+random,60,7010,Hit classifier,0,1
+random,60,7010,Q-learning,0,1
+random,60,7010,DQN,0,0
+random,60,7011,Always fire,0,9
+random,60,7011,Threshold rule,0,5
+random,60,7011,Hit classifier,0,3
+random,60,7011,Q-learning,0,2
+random,60,7011,DQN,0,1
+random,60,7012,Always fire,3,14
+random,60,7012,Threshold rule,3,13
+random,60,7012,Hit classifier,4,7
+random,60,7012,Q-learning,4,7
+random,60,7012,DQN,4,7
+random,60,7013,Always fire,2,6
+random,60,7013,Threshold rule,2,6
+random,60,7013,Hit classifier,2,4
+random,60,7013,Q-learning,2,2
+random,60,7013,DQN,3,3
+random,60,7014,Always fire,6,12
+random,60,7014,Threshold rule,6,12
+random,60,7014,Hit classifier,5,10
+random,60,7014,Q-learning,4,8
+random,60,7014,DQN,6,9
+random,60,7015,Always fire,7,18
+random,60,7015,Threshold rule,7,18
+random,60,7015,Hit classifier,5,13
+random,60,7015,Q-learning,7,12
+random,60,7015,DQN,7,14
+random,60,7016,Always fire,6,20
+random,60,7016,Threshold rule,6,20
+random,60,7016,Hit classifier,8,14
+random,60,7016,Q-learning,8,12
+random,60,7016,DQN,6,13
+random,60,7017,Always fire,1,10
+random,60,7017,Threshold rule,1,9
+random,60,7017,Hit classifier,0,5
+random,60,7017,Q-learning,0,3
+random,60,7017,DQN,0,4
+random,60,7018,Always fire,6,15
+random,60,7018,Threshold rule,6,15
+random,60,7018,Hit classifier,7,12
+random,60,7018,Q-learning,8,12
+random,60,7018,DQN,8,12
+random,60,7019,Always fire,0,11
+random,60,7019,Threshold rule,0,9
+random,60,7019,Hit classifier,0,6
+random,60,7019,Q-learning,0,4
+random,60,7019,DQN,0,3
+random,60,7020,Always fire,6,21
+random,60,7020,Threshold rule,9,21
+random,60,7020,Hit classifier,7,17
+random,60,7020,Q-learning,10,16
+random,60,7020,DQN,10,16
+random,60,7021,Always fire,1,8
+random,60,7021,Threshold rule,1,5
+random,60,7021,Hit classifier,0,2
+random,60,7021,Q-learning,0,1
+random,60,7021,DQN,0,2
+random,60,7022,Always fire,4,9
+random,60,7022,Threshold rule,4,8
+random,60,7022,Hit classifier,2,5
+random,60,7022,Q-learning,3,4
+random,60,7022,DQN,2,4
+random,60,7023,Always fire,1,9
+random,60,7023,Threshold rule,1,6
+random,60,7023,Hit classifier,0,3
+random,60,7023,Q-learning,0,3
+random,60,7023,DQN,0,2
+random,60,7024,Always fire,2,10
+random,60,7024,Threshold rule,2,8
+random,60,7024,Hit classifier,3,6
+random,60,7024,Q-learning,0,5
+random,60,7024,DQN,3,4
+random,60,7025,Always fire,3,12
+random,60,7025,Threshold rule,3,10
+random,60,7025,Hit classifier,3,8
+random,60,7025,Q-learning,2,7
+random,60,7025,DQN,2,6
+random,60,7026,Always fire,1,11
+random,60,7026,Threshold rule,1,11
+random,60,7026,Hit classifier,1,6
+random,60,7026,Q-learning,1,4
+random,60,7026,DQN,2,5
+random,60,7027,Always fire,4,10
+random,60,7027,Threshold rule,4,10
+random,60,7027,Hit classifier,1,7
+random,60,7027,Q-learning,2,5
+random,60,7027,DQN,2,6
+random,60,7028,Always fire,0,10
+random,60,7028,Threshold rule,0,9
+random,60,7028,Hit classifier,0,5
+random,60,7028,Q-learning,0,2
+random,60,7028,DQN,1,4
+random,60,7029,Always fire,2,11
+random,60,7029,Threshold rule,2,10
+random,60,7029,Hit classifier,2,7
+random,60,7029,Q-learning,3,7
+random,60,7029,DQN,2,7
+random,60,7030,Always fire,4,17
+random,60,7030,Threshold rule,4,14
+random,60,7030,Hit classifier,5,12
+random,60,7030,Q-learning,2,9
+random,60,7030,DQN,4,11
+random,60,7031,Always fire,6,15
+random,60,7031,Threshold rule,6,15
+random,60,7031,Hit classifier,6,12
+random,60,7031,Q-learning,6,11
+random,60,7031,DQN,4,10
+random,60,7032,Always fire,2,10
+random,60,7032,Threshold rule,0,6
+random,60,7032,Hit classifier,1,5
+random,60,7032,Q-learning,1,4
+random,60,7032,DQN,2,3
+random,60,7033,Always fire,0,9
+random,60,7033,Threshold rule,0,5
+random,60,7033,Hit classifier,0,1
+random,60,7033,Q-learning,0,0
+random,60,7033,DQN,0,0
+random,60,7034,Always fire,2,11
+random,60,7034,Threshold rule,2,9
+random,60,7034,Hit classifier,2,6
+random,60,7034,Q-learning,3,6
+random,60,7034,DQN,2,4
+random,60,7035,Always fire,0,12
+random,60,7035,Threshold rule,0,12
+random,60,7035,Hit classifier,1,7
+random,60,7035,Q-learning,1,4
+random,60,7035,DQN,1,7
+random,60,7036,Always fire,3,11
+random,60,7036,Threshold rule,3,10
+random,60,7036,Hit classifier,3,5
+random,60,7036,Q-learning,2,3
+random,60,7036,DQN,2,4
+random,60,7037,Always fire,1,17
+random,60,7037,Threshold rule,1,15
+random,60,7037,Hit classifier,1,13
+random,60,7037,Q-learning,0,12
+random,60,7037,DQN,1,12
+random,60,7038,Always fire,6,16
+random,60,7038,Threshold rule,6,16
+random,60,7038,Hit classifier,5,12
+random,60,7038,Q-learning,5,10
+random,60,7038,DQN,8,12
+random,60,7039,Always fire,9,23
+random,60,7039,Threshold rule,7,17
+random,60,7039,Hit classifier,12,18
+random,60,7039,Q-learning,11,17
+random,60,7039,DQN,12,17
+random,60,7040,Always fire,0,12
+random,60,7040,Threshold rule,0,11
+random,60,7040,Hit classifier,1,8
+random,60,7040,Q-learning,1,7
+random,60,7040,DQN,2,7
+random,60,7041,Always fire,3,11
+random,60,7041,Threshold rule,3,9
+random,60,7041,Hit classifier,3,7
+random,60,7041,Q-learning,3,5
+random,60,7041,DQN,3,6
+random,60,7042,Always fire,6,11
+random,60,7042,Threshold rule,6,10
+random,60,7042,Hit classifier,4,7
+random,60,7042,Q-learning,5,5
+random,60,7042,DQN,5,7
+random,60,7043,Always fire,13,26
+random,60,7043,Threshold rule,13,25
+random,60,7043,Hit classifier,8,18
+random,60,7043,Q-learning,9,15
+random,60,7043,DQN,10,17
+random,60,7044,Always fire,1,13
+random,60,7044,Threshold rule,0,11
+random,60,7044,Hit classifier,0,3
+random,60,7044,Q-learning,0,1
+random,60,7044,DQN,1,2
+random,60,7045,Always fire,0,13
+random,60,7045,Threshold rule,1,11
+random,60,7045,Hit classifier,1,6
+random,60,7045,Q-learning,0,5
+random,60,7045,DQN,1,7
+random,60,7046,Always fire,6,17
+random,60,7046,Threshold rule,6,15
+random,60,7046,Hit classifier,5,12
+random,60,7046,Q-learning,5,9
+random,60,7046,DQN,6,12
+random,60,7047,Always fire,5,17
+random,60,7047,Threshold rule,4,14
+random,60,7047,Hit classifier,4,11
+random,60,7047,Q-learning,4,10
+random,60,7047,DQN,5,11
+random,60,7048,Always fire,2,13
+random,60,7048,Threshold rule,2,13
+random,60,7048,Hit classifier,5,9
+random,60,7048,Q-learning,3,8
+random,60,7048,DQN,4,9
+random,60,7049,Always fire,2,9
+random,60,7049,Threshold rule,2,8
+random,60,7049,Hit classifier,2,5
+random,60,7049,Q-learning,2,4
+random,60,7049,DQN,2,5
+random,60,7050,Always fire,7,12
+random,60,7050,Threshold rule,7,11
+random,60,7050,Hit classifier,4,8
+random,60,7050,Q-learning,6,7
+random,60,7050,DQN,5,7
+random,60,7051,Always fire,2,8
+random,60,7051,Threshold rule,2,7
+random,60,7051,Hit classifier,0,4
+random,60,7051,Q-learning,0,3
+random,60,7051,DQN,1,4
+random,60,7052,Always fire,1,8
+random,60,7052,Threshold rule,1,8
+random,60,7052,Hit classifier,1,4
+random,60,7052,Q-learning,0,2
+random,60,7052,DQN,1,2
+random,60,7053,Always fire,1,9
+random,60,7053,Threshold rule,1,8
+random,60,7053,Hit classifier,1,4
+random,60,7053,Q-learning,1,3
+random,60,7053,DQN,2,3
+random,60,7054,Always fire,8,15
+random,60,7054,Threshold rule,8,15
+random,60,7054,Hit classifier,6,12
+random,60,7054,Q-learning,4,9
+random,60,7054,DQN,7,10
+random,60,7055,Always fire,2,8
+random,60,7055,Threshold rule,2,8
+random,60,7055,Hit classifier,2,5
+random,60,7055,Q-learning,1,3
+random,60,7055,DQN,2,3
+random,60,7056,Always fire,6,11
+random,60,7056,Threshold rule,6,10
+random,60,7056,Hit classifier,4,6
+random,60,7056,Q-learning,4,5
+random,60,7056,DQN,5,6
+random,60,7057,Always fire,4,12
+random,60,7057,Threshold rule,3,8
+random,60,7057,Hit classifier,2,6
+random,60,7057,Q-learning,1,4
+random,60,7057,DQN,3,4
+random,60,7058,Always fire,7,24
+random,60,7058,Threshold rule,6,18
+random,60,7058,Hit classifier,5,16
+random,60,7058,Q-learning,7,13
+random,60,7058,DQN,7,16
+random,60,7059,Always fire,1,11
+random,60,7059,Threshold rule,1,10
+random,60,7059,Hit classifier,2,7
+random,60,7059,Q-learning,1,5
+random,60,7059,DQN,1,6
+random,60,7060,Always fire,1,8
+random,60,7060,Threshold rule,1,6
+random,60,7060,Hit classifier,0,3
+random,60,7060,Q-learning,0,1
+random,60,7060,DQN,0,0
+random,60,7061,Always fire,2,16
+random,60,7061,Threshold rule,2,16
+random,60,7061,Hit classifier,2,12
+random,60,7061,Q-learning,2,10
+random,60,7061,DQN,2,9
+random,60,7062,Always fire,1,5
+random,60,7062,Threshold rule,1,5
+random,60,7062,Hit classifier,2,3
+random,60,7062,Q-learning,1,1
+random,60,7062,DQN,2,2
+random,60,7063,Always fire,2,10
+random,60,7063,Threshold rule,2,8
+random,60,7063,Hit classifier,2,6
+random,60,7063,Q-learning,1,4
+random,60,7063,DQN,1,6
+random,60,7064,Always fire,0,11
+random,60,7064,Threshold rule,0,10
+random,60,7064,Hit classifier,0,3
+random,60,7064,Q-learning,0,2
+random,60,7064,DQN,0,3
+random,60,7065,Always fire,6,16
+random,60,7065,Threshold rule,6,16
+random,60,7065,Hit classifier,5,12
+random,60,7065,Q-learning,4,11
+random,60,7065,DQN,4,11
+random,60,7066,Always fire,1,17
+random,60,7066,Threshold rule,1,17
+random,60,7066,Hit classifier,1,12
+random,60,7066,Q-learning,1,5
+random,60,7066,DQN,2,11
+random,60,7067,Always fire,5,14
+random,60,7067,Threshold rule,3,14
+random,60,7067,Hit classifier,4,10
+random,60,7067,Q-learning,4,8
+random,60,7067,DQN,4,10
+random,60,7068,Always fire,9,16
+random,60,7068,Threshold rule,8,12
+random,60,7068,Hit classifier,7,11
+random,60,7068,Q-learning,6,10
+random,60,7068,DQN,6,10
+random,60,7069,Always fire,2,15
+random,60,7069,Threshold rule,3,13
+random,60,7069,Hit classifier,1,8
+random,60,7069,Q-learning,1,9
+random,60,7069,DQN,2,10
+random,60,7070,Always fire,3,12
+random,60,7070,Threshold rule,3,12
+random,60,7070,Hit classifier,3,9
+random,60,7070,Q-learning,3,7
+random,60,7070,DQN,3,8
+random,60,7071,Always fire,1,10
+random,60,7071,Threshold rule,1,10
+random,60,7071,Hit classifier,2,5
+random,60,7071,Q-learning,0,1
+random,60,7071,DQN,2,4
+random,60,7072,Always fire,3,9
+random,60,7072,Threshold rule,3,9
+random,60,7072,Hit classifier,1,6
+random,60,7072,Q-learning,1,4
+random,60,7072,DQN,3,5
+random,60,7073,Always fire,2,10
+random,60,7073,Threshold rule,2,8
+random,60,7073,Hit classifier,2,5
+random,60,7073,Q-learning,2,3
+random,60,7073,DQN,2,4
+random,60,7074,Always fire,3,14
+random,60,7074,Threshold rule,3,14
+random,60,7074,Hit classifier,5,11
+random,60,7074,Q-learning,3,9
+random,60,7074,DQN,2,10
+random,60,7075,Always fire,4,17
+random,60,7075,Threshold rule,2,15
+random,60,7075,Hit classifier,4,7
+random,60,7075,Q-learning,2,8
+random,60,7075,DQN,5,8
+random,60,7076,Always fire,1,11
+random,60,7076,Threshold rule,2,9
+random,60,7076,Hit classifier,0,4
+random,60,7076,Q-learning,1,5
+random,60,7076,DQN,0,3
+random,60,7077,Always fire,14,20
+random,60,7077,Threshold rule,14,20
+random,60,7077,Hit classifier,12,14
+random,60,7077,Q-learning,13,14
+random,60,7077,DQN,12,15
+random,60,7078,Always fire,10,23
+random,60,7078,Threshold rule,10,23
+random,60,7078,Hit classifier,8,17
+random,60,7078,Q-learning,9,15
+random,60,7078,DQN,9,17
+random,60,7079,Always fire,1,6
+random,60,7079,Threshold rule,1,6
+random,60,7079,Hit classifier,0,4
+random,60,7079,Q-learning,0,3
+random,60,7079,DQN,0,3
+random,60,7080,Always fire,2,10
+random,60,7080,Threshold rule,2,7
+random,60,7080,Hit classifier,2,5
+random,60,7080,Q-learning,3,5
+random,60,7080,DQN,1,3
+random,60,7081,Always fire,4,15
+random,60,7081,Threshold rule,5,14
+random,60,7081,Hit classifier,3,9
+random,60,7081,Q-learning,5,8
+random,60,7081,DQN,3,7
+random,60,7082,Always fire,7,13
+random,60,7082,Threshold rule,7,11
+random,60,7082,Hit classifier,8,9
+random,60,7082,Q-learning,7,8
+random,60,7082,DQN,6,8
+random,60,7083,Always fire,1,9
+random,60,7083,Threshold rule,1,9
+random,60,7083,Hit classifier,0,6
+random,60,7083,Q-learning,2,7
+random,60,7083,DQN,1,6
+random,60,7084,Always fire,7,13
+random,60,7084,Threshold rule,7,13
+random,60,7084,Hit classifier,7,9
+random,60,7084,Q-learning,7,8
+random,60,7084,DQN,6,8
+random,60,7085,Always fire,1,11
+random,60,7085,Threshold rule,0,9
+random,60,7085,Hit classifier,0,4
+random,60,7085,Q-learning,0,2
+random,60,7085,DQN,0,3
+random,60,7086,Always fire,5,12
+random,60,7086,Threshold rule,5,12
+random,60,7086,Hit classifier,4,9
+random,60,7086,Q-learning,3,6
+random,60,7086,DQN,4,7
+random,60,7087,Always fire,7,19
+random,60,7087,Threshold rule,9,19
+random,60,7087,Hit classifier,8,15
+random,60,7087,Q-learning,7,13
+random,60,7087,DQN,8,14
+random,60,7088,Always fire,0,6
+random,60,7088,Threshold rule,0,6
+random,60,7088,Hit classifier,0,1
+random,60,7088,Q-learning,0,1
+random,60,7088,DQN,1,1
+random,60,7089,Always fire,6,14
+random,60,7089,Threshold rule,6,14
+random,60,7089,Hit classifier,5,11
+random,60,7089,Q-learning,4,9
+random,60,7089,DQN,5,9
+random,60,7090,Always fire,1,5
+random,60,7090,Threshold rule,0,2
+random,60,7090,Hit classifier,0,0
+random,60,7090,Q-learning,0,0
+random,60,7090,DQN,0,0
+random,60,7091,Always fire,3,11
+random,60,7091,Threshold rule,2,7
+random,60,7091,Hit classifier,2,5
+random,60,7091,Q-learning,1,5
+random,60,7091,DQN,2,5
+random,60,7092,Always fire,2,13
+random,60,7092,Threshold rule,2,13
+random,60,7092,Hit classifier,2,7
+random,60,7092,Q-learning,2,6
+random,60,7092,DQN,2,6
+random,60,7093,Always fire,9,15
+random,60,7093,Threshold rule,9,15
+random,60,7093,Hit classifier,7,11
+random,60,7093,Q-learning,6,9
+random,60,7093,DQN,5,10
+random,60,7094,Always fire,5,11
+random,60,7094,Threshold rule,5,11
+random,60,7094,Hit classifier,3,7
+random,60,7094,Q-learning,3,5
+random,60,7094,DQN,3,7
+random,60,7095,Always fire,5,10
+random,60,7095,Threshold rule,4,9
+random,60,7095,Hit classifier,5,5
+random,60,7095,Q-learning,3,3
+random,60,7095,DQN,5,6
+random,60,7096,Always fire,2,10
+random,60,7096,Threshold rule,2,10
+random,60,7096,Hit classifier,2,7
+random,60,7096,Q-learning,2,6
+random,60,7096,DQN,2,6
+random,60,7097,Always fire,9,21
+random,60,7097,Threshold rule,9,20
+random,60,7097,Hit classifier,9,17
+random,60,7097,Q-learning,7,15
+random,60,7097,DQN,9,17
+random,60,7098,Always fire,3,11
+random,60,7098,Threshold rule,3,11
+random,60,7098,Hit classifier,2,7
+random,60,7098,Q-learning,2,7
+random,60,7098,DQN,2,6
+random,60,7099,Always fire,3,11
+random,60,7099,Threshold rule,3,8
+random,60,7099,Hit classifier,0,4
+random,60,7099,Q-learning,0,3
+random,60,7099,DQN,2,5
+random,60,7100,Always fire,7,15
+random,60,7100,Threshold rule,7,15
+random,60,7100,Hit classifier,9,11
+random,60,7100,Q-learning,8,11
+random,60,7100,DQN,7,11
+random,60,7101,Always fire,8,16
+random,60,7101,Threshold rule,8,15
+random,60,7101,Hit classifier,5,12
+random,60,7101,Q-learning,5,9
+random,60,7101,DQN,6,10
+random,60,7102,Always fire,11,20
+random,60,7102,Threshold rule,11,20
+random,60,7102,Hit classifier,10,15
+random,60,7102,Q-learning,11,15
+random,60,7102,DQN,10,16
+random,60,7103,Always fire,2,10
+random,60,7103,Threshold rule,2,7
+random,60,7103,Hit classifier,1,3
+random,60,7103,Q-learning,1,3
+random,60,7103,DQN,1,3
+random,60,7104,Always fire,2,13
+random,60,7104,Threshold rule,2,11
+random,60,7104,Hit classifier,1,9
+random,60,7104,Q-learning,1,8
+random,60,7104,DQN,1,7
+random,60,7105,Always fire,2,15
+random,60,7105,Threshold rule,2,14
+random,60,7105,Hit classifier,1,6
+random,60,7105,Q-learning,1,7
+random,60,7105,DQN,2,5
+random,60,7106,Always fire,6,16
+random,60,7106,Threshold rule,7,12
+random,60,7106,Hit classifier,7,9
+random,60,7106,Q-learning,6,8
+random,60,7106,DQN,5,10
+random,60,7107,Always fire,1,10
+random,60,7107,Threshold rule,1,10
+random,60,7107,Hit classifier,1,6
+random,60,7107,Q-learning,0,3
+random,60,7107,DQN,1,6
+random,60,7108,Always fire,4,14
+random,60,7108,Threshold rule,4,11
+random,60,7108,Hit classifier,4,8
+random,60,7108,Q-learning,4,6
+random,60,7108,DQN,4,6
+random,60,7109,Always fire,10,19
+random,60,7109,Threshold rule,5,18
+random,60,7109,Hit classifier,8,12
+random,60,7109,Q-learning,7,12
+random,60,7109,DQN,8,13
+random,60,7110,Always fire,4,11
+random,60,7110,Threshold rule,4,10
+random,60,7110,Hit classifier,3,8
+random,60,7110,Q-learning,2,5
+random,60,7110,DQN,3,6
+random,60,7111,Always fire,1,12
+random,60,7111,Threshold rule,1,9
+random,60,7111,Hit classifier,0,6
+random,60,7111,Q-learning,0,5
+random,60,7111,DQN,0,5
+random,60,7112,Always fire,3,13
+random,60,7112,Threshold rule,3,13
+random,60,7112,Hit classifier,2,8
+random,60,7112,Q-learning,2,5
+random,60,7112,DQN,3,8
+random,60,7113,Always fire,7,17
+random,60,7113,Threshold rule,6,15
+random,60,7113,Hit classifier,3,13
+random,60,7113,Q-learning,4,11
+random,60,7113,DQN,4,12
+random,60,7114,Always fire,7,18
+random,60,7114,Threshold rule,7,14
+random,60,7114,Hit classifier,5,13
+random,60,7114,Q-learning,5,12
+random,60,7114,DQN,6,12
+random,60,7115,Always fire,3,9
+random,60,7115,Threshold rule,3,7
+random,60,7115,Hit classifier,1,4
+random,60,7115,Q-learning,2,3
+random,60,7115,DQN,2,2
+random,60,7116,Always fire,4,12
+random,60,7116,Threshold rule,2,12
+random,60,7116,Hit classifier,5,9
+random,60,7116,Q-learning,4,7
+random,60,7116,DQN,2,6
+random,60,7117,Always fire,6,17
+random,60,7117,Threshold rule,7,16
+random,60,7117,Hit classifier,6,13
+random,60,7117,Q-learning,5,13
+random,60,7117,DQN,8,14
+random,60,7118,Always fire,10,15
+random,60,7118,Threshold rule,10,14
+random,60,7118,Hit classifier,8,11
+random,60,7118,Q-learning,8,10
+random,60,7118,DQN,9,10
+random,60,7119,Always fire,5,15
+random,60,7119,Threshold rule,5,12
+random,60,7119,Hit classifier,4,9
+random,60,7119,Q-learning,6,9
+random,60,7119,DQN,3,8
+random,60,7120,Always fire,1,6
+random,60,7120,Threshold rule,1,6
+random,60,7120,Hit classifier,0,4
+random,60,7120,Q-learning,0,2
+random,60,7120,DQN,0,4
+random,60,7121,Always fire,3,9
+random,60,7121,Threshold rule,3,7
+random,60,7121,Hit classifier,3,5
+random,60,7121,Q-learning,1,2
+random,60,7121,DQN,1,2
+random,60,7122,Always fire,1,11
+random,60,7122,Threshold rule,4,9
+random,60,7122,Hit classifier,3,6
+random,60,7122,Q-learning,2,5
+random,60,7122,DQN,2,4
+random,60,7123,Always fire,3,10
+random,60,7123,Threshold rule,4,8
+random,60,7123,Hit classifier,2,6
+random,60,7123,Q-learning,3,6
+random,60,7123,DQN,2,5
+random,60,7124,Always fire,4,7
+random,60,7124,Threshold rule,4,7
+random,60,7124,Hit classifier,3,6
+random,60,7124,Q-learning,2,4
+random,60,7124,DQN,3,5
+random,60,7125,Always fire,4,17
+random,60,7125,Threshold rule,4,17
+random,60,7125,Hit classifier,3,12
+random,60,7125,Q-learning,0,8
+random,60,7125,DQN,3,12
+random,60,7126,Always fire,3,16
+random,60,7126,Threshold rule,3,16
+random,60,7126,Hit classifier,4,12
+random,60,7126,Q-learning,4,11
+random,60,7126,DQN,1,11
+random,60,7127,Always fire,4,19
+random,60,7127,Threshold rule,4,17
+random,60,7127,Hit classifier,4,13
+random,60,7127,Q-learning,4,13
+random,60,7127,DQN,3,13
+random,60,7128,Always fire,6,22
+random,60,7128,Threshold rule,6,22
+random,60,7128,Hit classifier,8,18
+random,60,7128,Q-learning,6,15
+random,60,7128,DQN,9,17
+random,60,7129,Always fire,8,22
+random,60,7129,Threshold rule,5,16
+random,60,7129,Hit classifier,6,14
+random,60,7129,Q-learning,8,14
+random,60,7129,DQN,9,15
+random,60,7130,Always fire,4,10
+random,60,7130,Threshold rule,4,7
+random,60,7130,Hit classifier,4,6
+random,60,7130,Q-learning,3,5
+random,60,7130,DQN,4,4
+random,60,7131,Always fire,9,22
+random,60,7131,Threshold rule,9,21
+random,60,7131,Hit classifier,8,17
+random,60,7131,Q-learning,8,14
+random,60,7131,DQN,8,16
+random,60,7132,Always fire,4,11
+random,60,7132,Threshold rule,3,11
+random,60,7132,Hit classifier,3,8
+random,60,7132,Q-learning,3,8
+random,60,7132,DQN,2,6
+random,60,7133,Always fire,0,16
+random,60,7133,Threshold rule,0,13
+random,60,7133,Hit classifier,0,6
+random,60,7133,Q-learning,0,5
+random,60,7133,DQN,0,9
+random,60,7134,Always fire,5,14
+random,60,7134,Threshold rule,5,11
+random,60,7134,Hit classifier,3,8
+random,60,7134,Q-learning,0,4
+random,60,7134,DQN,2,7
+random,60,7135,Always fire,1,10
+random,60,7135,Threshold rule,1,8
+random,60,7135,Hit classifier,0,3
+random,60,7135,Q-learning,0,3
+random,60,7135,DQN,0,3
+random,60,7136,Always fire,5,20
+random,60,7136,Threshold rule,1,12
+random,60,7136,Hit classifier,5,9
+random,60,7136,Q-learning,5,9
+random,60,7136,DQN,3,9
+random,60,7137,Always fire,9,17
+random,60,7137,Threshold rule,10,14
+random,60,7137,Hit classifier,9,11
+random,60,7137,Q-learning,9,12
+random,60,7137,DQN,8,11
+random,60,7138,Always fire,0,9
+random,60,7138,Threshold rule,0,6
+random,60,7138,Hit classifier,0,4
+random,60,7138,Q-learning,0,3
+random,60,7138,DQN,0,3
+random,60,7139,Always fire,2,12
+random,60,7139,Threshold rule,2,12
+random,60,7139,Hit classifier,3,10
+random,60,7139,Q-learning,3,8
+random,60,7139,DQN,3,10
+random,60,7140,Always fire,1,14
+random,60,7140,Threshold rule,1,12
+random,60,7140,Hit classifier,1,6
+random,60,7140,Q-learning,0,3
+random,60,7140,DQN,1,5
+random,60,7141,Always fire,0,8
+random,60,7141,Threshold rule,0,6
+random,60,7141,Hit classifier,0,2
+random,60,7141,Q-learning,0,3
+random,60,7141,DQN,0,3
+random,60,7142,Always fire,9,17
+random,60,7142,Threshold rule,9,17
+random,60,7142,Hit classifier,7,12
+random,60,7142,Q-learning,7,10
+random,60,7142,DQN,9,13
+random,60,7143,Always fire,0,6
+random,60,7143,Threshold rule,0,5
+random,60,7143,Hit classifier,0,1
+random,60,7143,Q-learning,0,0
+random,60,7143,DQN,0,1
+random,60,7144,Always fire,9,18
+random,60,7144,Threshold rule,9,18
+random,60,7144,Hit classifier,7,15
+random,60,7144,Q-learning,7,13
+random,60,7144,DQN,8,14
+random,60,7145,Always fire,0,11
+random,60,7145,Threshold rule,0,10
+random,60,7145,Hit classifier,0,6
+random,60,7145,Q-learning,0,3
+random,60,7145,DQN,0,5
+random,60,7146,Always fire,6,10
+random,60,7146,Threshold rule,6,9
+random,60,7146,Hit classifier,6,7
+random,60,7146,Q-learning,4,6
+random,60,7146,DQN,5,5
+random,60,7147,Always fire,5,13
+random,60,7147,Threshold rule,5,11
+random,60,7147,Hit classifier,5,8
+random,60,7147,Q-learning,4,7
+random,60,7147,DQN,4,5
+random,60,7148,Always fire,2,10
+random,60,7148,Threshold rule,2,9
+random,60,7148,Hit classifier,2,6
+random,60,7148,Q-learning,1,3
+random,60,7148,DQN,3,6
+random,60,7149,Always fire,3,13
+random,60,7149,Threshold rule,3,13
+random,60,7149,Hit classifier,2,11
+random,60,7149,Q-learning,3,10
+random,60,7149,DQN,3,10
+random,60,7150,Always fire,1,11
+random,60,7150,Threshold rule,2,7
+random,60,7150,Hit classifier,0,4
+random,60,7150,Q-learning,1,3
+random,60,7150,DQN,1,4
+random,60,7151,Always fire,7,19
+random,60,7151,Threshold rule,5,14
+random,60,7151,Hit classifier,6,12
+random,60,7151,Q-learning,5,10
+random,60,7151,DQN,7,12
+random,60,7152,Always fire,4,11
+random,60,7152,Threshold rule,4,11
+random,60,7152,Hit classifier,3,8
+random,60,7152,Q-learning,4,6
+random,60,7152,DQN,4,6
+random,60,7153,Always fire,5,15
+random,60,7153,Threshold rule,4,14
+random,60,7153,Hit classifier,2,7
+random,60,7153,Q-learning,2,5
+random,60,7153,DQN,1,4
+random,60,7154,Always fire,1,11
+random,60,7154,Threshold rule,1,9
+random,60,7154,Hit classifier,1,7
+random,60,7154,Q-learning,0,6
+random,60,7154,DQN,2,7
+random,60,7155,Always fire,2,8
+random,60,7155,Threshold rule,2,8
+random,60,7155,Hit classifier,2,6
+random,60,7155,Q-learning,1,3
+random,60,7155,DQN,1,4
+random,60,7156,Always fire,12,22
+random,60,7156,Threshold rule,12,22
+random,60,7156,Hit classifier,15,17
+random,60,7156,Q-learning,15,17
+random,60,7156,DQN,12,17
+random,60,7157,Always fire,2,10
+random,60,7157,Threshold rule,2,9
+random,60,7157,Hit classifier,0,4
+random,60,7157,Q-learning,1,4
+random,60,7157,DQN,1,3
+random,60,7158,Always fire,1,6
+random,60,7158,Threshold rule,1,6
+random,60,7158,Hit classifier,1,4
+random,60,7158,Q-learning,1,3
+random,60,7158,DQN,2,3
+random,60,7159,Always fire,4,12
+random,60,7159,Threshold rule,4,12
+random,60,7159,Hit classifier,2,10
+random,60,7159,Q-learning,3,8
+random,60,7159,DQN,3,9
+random,60,7160,Always fire,4,9
+random,60,7160,Threshold rule,4,8
+random,60,7160,Hit classifier,3,6
+random,60,7160,Q-learning,2,3
+random,60,7160,DQN,5,5
+random,60,7161,Always fire,2,14
+random,60,7161,Threshold rule,3,14
+random,60,7161,Hit classifier,3,9
+random,60,7161,Q-learning,2,6
+random,60,7161,DQN,3,9
+random,60,7162,Always fire,4,7
+random,60,7162,Threshold rule,4,7
+random,60,7162,Hit classifier,3,5
+random,60,7162,Q-learning,2,4
+random,60,7162,DQN,2,5
+random,60,7163,Always fire,1,9
+random,60,7163,Threshold rule,1,7
+random,60,7163,Hit classifier,1,4
+random,60,7163,Q-learning,1,3
+random,60,7163,DQN,0,3
+random,60,7164,Always fire,5,14
+random,60,7164,Threshold rule,5,14
+random,60,7164,Hit classifier,3,9
+random,60,7164,Q-learning,3,7
+random,60,7164,DQN,5,8
+random,60,7165,Always fire,0,6
+random,60,7165,Threshold rule,0,5
+random,60,7165,Hit classifier,0,2
+random,60,7165,Q-learning,0,2
+random,60,7165,DQN,0,2
+random,60,7166,Always fire,1,10
+random,60,7166,Threshold rule,1,10
+random,60,7166,Hit classifier,1,4
+random,60,7166,Q-learning,1,3
+random,60,7166,DQN,1,4
+random,60,7167,Always fire,4,13
+random,60,7167,Threshold rule,3,12
+random,60,7167,Hit classifier,4,8
+random,60,7167,Q-learning,4,8
+random,60,7167,DQN,3,8
+random,60,7168,Always fire,0,13
+random,60,7168,Threshold rule,0,13
+random,60,7168,Hit classifier,1,8
+random,60,7168,Q-learning,2,7
+random,60,7168,DQN,3,8
+random,60,7169,Always fire,6,15
+random,60,7169,Threshold rule,5,15
+random,60,7169,Hit classifier,5,10
+random,60,7169,Q-learning,5,10
+random,60,7169,DQN,6,10
+random,60,7170,Always fire,9,18
+random,60,7170,Threshold rule,8,17
+random,60,7170,Hit classifier,9,12
+random,60,7170,Q-learning,8,11
+random,60,7170,DQN,9,13
+random,60,7171,Always fire,1,8
+random,60,7171,Threshold rule,1,6
+random,60,7171,Hit classifier,0,3
+random,60,7171,Q-learning,0,3
+random,60,7171,DQN,0,1
+random,60,7172,Always fire,2,11
+random,60,7172,Threshold rule,2,8
+random,60,7172,Hit classifier,3,6
+random,60,7172,Q-learning,2,5
+random,60,7172,DQN,1,3
+random,60,7173,Always fire,3,11
+random,60,7173,Threshold rule,3,10
+random,60,7173,Hit classifier,3,7
+random,60,7173,Q-learning,3,7
+random,60,7173,DQN,3,7
+random,60,7174,Always fire,1,11
+random,60,7174,Threshold rule,1,10
+random,60,7174,Hit classifier,2,6
+random,60,7174,Q-learning,2,5
+random,60,7174,DQN,2,6
+random,60,7175,Always fire,3,10
+random,60,7175,Threshold rule,1,5
+random,60,7175,Hit classifier,1,4
+random,60,7175,Q-learning,1,4
+random,60,7175,DQN,1,3
+random,60,7176,Always fire,1,4
+random,60,7176,Threshold rule,1,4
+random,60,7176,Hit classifier,1,2
+random,60,7176,Q-learning,0,0
+random,60,7176,DQN,0,1
+random,60,7177,Always fire,1,11
+random,60,7177,Threshold rule,1,7
+random,60,7177,Hit classifier,1,5
+random,60,7177,Q-learning,1,5
+random,60,7177,DQN,2,4
+random,60,7178,Always fire,6,13
+random,60,7178,Threshold rule,6,11
+random,60,7178,Hit classifier,4,9
+random,60,7178,Q-learning,4,8
+random,60,7178,DQN,5,7
+random,60,7179,Always fire,4,17
+random,60,7179,Threshold rule,7,17
+random,60,7179,Hit classifier,5,12
+random,60,7179,Q-learning,5,12
+random,60,7179,DQN,6,14
+random,60,7180,Always fire,3,13
+random,60,7180,Threshold rule,3,13
+random,60,7180,Hit classifier,4,7
+random,60,7180,Q-learning,2,5
+random,60,7180,DQN,4,6
+random,60,7181,Always fire,3,15
+random,60,7181,Threshold rule,4,13
+random,60,7181,Hit classifier,3,10
+random,60,7181,Q-learning,3,9
+random,60,7181,DQN,3,10
+random,60,7182,Always fire,6,15
+random,60,7182,Threshold rule,5,11
+random,60,7182,Hit classifier,5,9
+random,60,7182,Q-learning,4,9
+random,60,7182,DQN,5,7
+random,60,7183,Always fire,3,12
+random,60,7183,Threshold rule,2,7
+random,60,7183,Hit classifier,1,1
+random,60,7183,Q-learning,2,3
+random,60,7183,DQN,0,2
+random,60,7184,Always fire,2,11
+random,60,7184,Threshold rule,2,10
+random,60,7184,Hit classifier,2,8
+random,60,7184,Q-learning,4,7
+random,60,7184,DQN,2,6
+random,60,7185,Always fire,5,12
+random,60,7185,Threshold rule,4,12
+random,60,7185,Hit classifier,4,8
+random,60,7185,Q-learning,3,7
+random,60,7185,DQN,4,8
+random,60,7186,Always fire,2,10
+random,60,7186,Threshold rule,1,7
+random,60,7186,Hit classifier,1,4
+random,60,7186,Q-learning,1,5
+random,60,7186,DQN,1,4
+random,60,7187,Always fire,9,13
+random,60,7187,Threshold rule,10,12
+random,60,7187,Hit classifier,7,8
+random,60,7187,Q-learning,7,7
+random,60,7187,DQN,7,7
+random,60,7188,Always fire,3,14
+random,60,7188,Threshold rule,3,14
+random,60,7188,Hit classifier,2,10
+random,60,7188,Q-learning,3,8
+random,60,7188,DQN,4,11
+random,60,7189,Always fire,0,8
+random,60,7189,Threshold rule,2,8
+random,60,7189,Hit classifier,1,1
+random,60,7189,Q-learning,1,3
+random,60,7189,DQN,0,3
+random,60,7190,Always fire,5,18
+random,60,7190,Threshold rule,5,18
+random,60,7190,Hit classifier,6,12
+random,60,7190,Q-learning,4,9
+random,60,7190,DQN,6,13
+random,60,7191,Always fire,4,9
+random,60,7191,Threshold rule,4,8
+random,60,7191,Hit classifier,3,5
+random,60,7191,Q-learning,2,2
+random,60,7191,DQN,3,5
+random,60,7192,Always fire,13,18
+random,60,7192,Threshold rule,13,18
+random,60,7192,Hit classifier,11,14
+random,60,7192,Q-learning,12,13
+random,60,7192,DQN,12,14
+random,60,7193,Always fire,1,15
+random,60,7193,Threshold rule,1,14
+random,60,7193,Hit classifier,0,10
+random,60,7193,Q-learning,1,6
+random,60,7193,DQN,0,9
+random,60,7194,Always fire,2,13
+random,60,7194,Threshold rule,2,11
+random,60,7194,Hit classifier,1,7
+random,60,7194,Q-learning,1,5
+random,60,7194,DQN,1,4
+random,60,7195,Always fire,2,16
+random,60,7195,Threshold rule,2,13
+random,60,7195,Hit classifier,2,10
+random,60,7195,Q-learning,1,8
+random,60,7195,DQN,1,10
+random,60,7196,Always fire,4,12
+random,60,7196,Threshold rule,4,12
+random,60,7196,Hit classifier,4,7
+random,60,7196,Q-learning,3,6
+random,60,7196,DQN,3,5
+random,60,7197,Always fire,1,12
+random,60,7197,Threshold rule,2,10
+random,60,7197,Hit classifier,4,6
+random,60,7197,Q-learning,1,6
+random,60,7197,DQN,2,7
+random,60,7198,Always fire,1,16
+random,60,7198,Threshold rule,1,14
+random,60,7198,Hit classifier,1,9
+random,60,7198,Q-learning,1,8
+random,60,7198,DQN,0,7
+random,60,7199,Always fire,2,15
+random,60,7199,Threshold rule,1,10
+random,60,7199,Hit classifier,1,7
+random,60,7199,Q-learning,1,5
+random,60,7199,DQN,1,6
+random,80,7000,Always fire,3,16
+random,80,7000,Threshold rule,3,13
+random,80,7000,Hit classifier,3,9
+random,80,7000,Q-learning,1,9
+random,80,7000,DQN,4,9
+random,80,7001,Always fire,4,19
+random,80,7001,Threshold rule,4,16
+random,80,7001,Hit classifier,2,9
+random,80,7001,Q-learning,2,8
+random,80,7001,DQN,2,10
+random,80,7002,Always fire,1,8
+random,80,7002,Threshold rule,1,5
+random,80,7002,Hit classifier,1,1
+random,80,7002,Q-learning,0,1
+random,80,7002,DQN,0,0
+random,80,7003,Always fire,2,11
+random,80,7003,Threshold rule,2,11
+random,80,7003,Hit classifier,1,7
+random,80,7003,Q-learning,1,5
+random,80,7003,DQN,1,6
+random,80,7004,Always fire,3,14
+random,80,7004,Threshold rule,4,14
+random,80,7004,Hit classifier,2,10
+random,80,7004,Q-learning,1,11
+random,80,7004,DQN,2,11
+random,80,7005,Always fire,6,14
+random,80,7005,Threshold rule,6,14
+random,80,7005,Hit classifier,5,10
+random,80,7005,Q-learning,4,7
+random,80,7005,DQN,5,10
+random,80,7006,Always fire,0,9
+random,80,7006,Threshold rule,0,9
+random,80,7006,Hit classifier,0,4
+random,80,7006,Q-learning,0,3
+random,80,7006,DQN,1,4
+random,80,7007,Always fire,7,12
+random,80,7007,Threshold rule,7,12
+random,80,7007,Hit classifier,5,7
+random,80,7007,Q-learning,5,6
+random,80,7007,DQN,4,8
+random,80,7008,Always fire,0,9
+random,80,7008,Threshold rule,0,9
+random,80,7008,Hit classifier,1,5
+random,80,7008,Q-learning,0,2
+random,80,7008,DQN,1,5
+random,80,7009,Always fire,0,15
+random,80,7009,Threshold rule,0,15
+random,80,7009,Hit classifier,0,10
+random,80,7009,Q-learning,1,10
+random,80,7009,DQN,2,10
+random,80,7010,Always fire,0,5
+random,80,7010,Threshold rule,0,5
+random,80,7010,Hit classifier,0,0
+random,80,7010,Q-learning,0,0
+random,80,7010,DQN,0,0
+random,80,7011,Always fire,0,9
+random,80,7011,Threshold rule,0,6
+random,80,7011,Hit classifier,0,2
+random,80,7011,Q-learning,0,3
+random,80,7011,DQN,0,1
+random,80,7012,Always fire,2,14
+random,80,7012,Threshold rule,2,12
+random,80,7012,Hit classifier,3,5
+random,80,7012,Q-learning,4,6
+random,80,7012,DQN,3,6
+random,80,7013,Always fire,1,6
+random,80,7013,Threshold rule,1,6
+random,80,7013,Hit classifier,1,3
+random,80,7013,Q-learning,0,0
+random,80,7013,DQN,1,3
+random,80,7014,Always fire,4,12
+random,80,7014,Threshold rule,4,12
+random,80,7014,Hit classifier,3,8
+random,80,7014,Q-learning,4,6
+random,80,7014,DQN,4,9
+random,80,7015,Always fire,6,18
+random,80,7015,Threshold rule,6,18
+random,80,7015,Hit classifier,6,12
+random,80,7015,Q-learning,4,9
+random,80,7015,DQN,6,13
+random,80,7016,Always fire,2,20
+random,80,7016,Threshold rule,2,20
+random,80,7016,Hit classifier,6,13
+random,80,7016,Q-learning,4,9
+random,80,7016,DQN,6,14
+random,80,7017,Always fire,1,10
+random,80,7017,Threshold rule,1,9
+random,80,7017,Hit classifier,0,5
+random,80,7017,Q-learning,0,1
+random,80,7017,DQN,0,4
+random,80,7018,Always fire,5,15
+random,80,7018,Threshold rule,5,15
+random,80,7018,Hit classifier,5,11
+random,80,7018,Q-learning,4,10
+random,80,7018,DQN,5,11
+random,80,7019,Always fire,0,11
+random,80,7019,Threshold rule,0,9
+random,80,7019,Hit classifier,0,2
+random,80,7019,Q-learning,0,1
+random,80,7019,DQN,0,3
+random,80,7020,Always fire,6,21
+random,80,7020,Threshold rule,7,21
+random,80,7020,Hit classifier,6,15
+random,80,7020,Q-learning,4,14
+random,80,7020,DQN,5,15
+random,80,7021,Always fire,1,8
+random,80,7021,Threshold rule,1,6
+random,80,7021,Hit classifier,0,1
+random,80,7021,Q-learning,0,0
+random,80,7021,DQN,0,2
+random,80,7022,Always fire,2,9
+random,80,7022,Threshold rule,2,8
+random,80,7022,Hit classifier,2,4
+random,80,7022,Q-learning,1,1
+random,80,7022,DQN,0,4
+random,80,7023,Always fire,1,9
+random,80,7023,Threshold rule,1,6
+random,80,7023,Hit classifier,0,1
+random,80,7023,Q-learning,0,2
+random,80,7023,DQN,0,2
+random,80,7024,Always fire,1,10
+random,80,7024,Threshold rule,1,8
+random,80,7024,Hit classifier,1,5
+random,80,7024,Q-learning,0,5
+random,80,7024,DQN,1,3
+random,80,7025,Always fire,2,12
+random,80,7025,Threshold rule,2,10
+random,80,7025,Hit classifier,2,7
+random,80,7025,Q-learning,1,6
+random,80,7025,DQN,3,6
+random,80,7026,Always fire,1,11
+random,80,7026,Threshold rule,1,10
+random,80,7026,Hit classifier,1,6
+random,80,7026,Q-learning,0,3
+random,80,7026,DQN,0,4
+random,80,7027,Always fire,3,10
+random,80,7027,Threshold rule,3,10
+random,80,7027,Hit classifier,1,6
+random,80,7027,Q-learning,0,2
+random,80,7027,DQN,2,6
+random,80,7028,Always fire,0,10
+random,80,7028,Threshold rule,0,9
+random,80,7028,Hit classifier,0,3
+random,80,7028,Q-learning,0,1
+random,80,7028,DQN,0,3
+random,80,7029,Always fire,2,11
+random,80,7029,Threshold rule,2,10
+random,80,7029,Hit classifier,1,5
+random,80,7029,Q-learning,2,7
+random,80,7029,DQN,2,7
+random,80,7030,Always fire,4,17
+random,80,7030,Threshold rule,4,14
+random,80,7030,Hit classifier,4,8
+random,80,7030,Q-learning,2,4
+random,80,7030,DQN,1,7
+random,80,7031,Always fire,4,15
+random,80,7031,Threshold rule,4,15
+random,80,7031,Hit classifier,3,10
+random,80,7031,Q-learning,3,9
+random,80,7031,DQN,4,10
+random,80,7032,Always fire,1,10
+random,80,7032,Threshold rule,0,6
+random,80,7032,Hit classifier,0,1
+random,80,7032,Q-learning,0,3
+random,80,7032,DQN,0,2
+random,80,7033,Always fire,0,9
+random,80,7033,Threshold rule,0,5
+random,80,7033,Hit classifier,0,1
+random,80,7033,Q-learning,0,0
+random,80,7033,DQN,0,0
+random,80,7034,Always fire,2,11
+random,80,7034,Threshold rule,2,9
+random,80,7034,Hit classifier,1,5
+random,80,7034,Q-learning,2,6
+random,80,7034,DQN,2,4
+random,80,7035,Always fire,0,12
+random,80,7035,Threshold rule,0,12
+random,80,7035,Hit classifier,0,6
+random,80,7035,Q-learning,0,1
+random,80,7035,DQN,1,5
+random,80,7036,Always fire,3,11
+random,80,7036,Threshold rule,3,10
+random,80,7036,Hit classifier,2,4
+random,80,7036,Q-learning,1,1
+random,80,7036,DQN,2,4
+random,80,7037,Always fire,0,17
+random,80,7037,Threshold rule,0,15
+random,80,7037,Hit classifier,0,11
+random,80,7037,Q-learning,0,10
+random,80,7037,DQN,1,11
+random,80,7038,Always fire,3,16
+random,80,7038,Threshold rule,4,16
+random,80,7038,Hit classifier,5,10
+random,80,7038,Q-learning,3,11
+random,80,7038,DQN,4,11
+random,80,7039,Always fire,7,23
+random,80,7039,Threshold rule,6,18
+random,80,7039,Hit classifier,10,16
+random,80,7039,Q-learning,8,16
+random,80,7039,DQN,10,16
+random,80,7040,Always fire,0,12
+random,80,7040,Threshold rule,1,10
+random,80,7040,Hit classifier,0,6
+random,80,7040,Q-learning,1,6
+random,80,7040,DQN,0,6
+random,80,7041,Always fire,2,11
+random,80,7041,Threshold rule,2,9
+random,80,7041,Hit classifier,2,5
+random,80,7041,Q-learning,1,5
+random,80,7041,DQN,1,4
+random,80,7042,Always fire,5,11
+random,80,7042,Threshold rule,5,10
+random,80,7042,Hit classifier,4,6
+random,80,7042,Q-learning,2,4
+random,80,7042,DQN,4,6
+random,80,7043,Always fire,10,26
+random,80,7043,Threshold rule,10,25
+random,80,7043,Hit classifier,9,15
+random,80,7043,Q-learning,6,14
+random,80,7043,DQN,9,16
+random,80,7044,Always fire,1,13
+random,80,7044,Threshold rule,0,10
+random,80,7044,Hit classifier,0,1
+random,80,7044,Q-learning,0,1
+random,80,7044,DQN,1,2
+random,80,7045,Always fire,0,13
+random,80,7045,Threshold rule,1,10
+random,80,7045,Hit classifier,0,3
+random,80,7045,Q-learning,0,4
+random,80,7045,DQN,1,6
+random,80,7046,Always fire,4,17
+random,80,7046,Threshold rule,4,15
+random,80,7046,Hit classifier,3,9
+random,80,7046,Q-learning,3,8
+random,80,7046,DQN,3,10
+random,80,7047,Always fire,3,17
+random,80,7047,Threshold rule,4,14
+random,80,7047,Hit classifier,1,6
+random,80,7047,Q-learning,1,7
+random,80,7047,DQN,2,8
+random,80,7048,Always fire,2,13
+random,80,7048,Threshold rule,3,13
+random,80,7048,Hit classifier,3,7
+random,80,7048,Q-learning,2,8
+random,80,7048,DQN,1,6
+random,80,7049,Always fire,1,9
+random,80,7049,Threshold rule,1,8
+random,80,7049,Hit classifier,3,4
+random,80,7049,Q-learning,0,1
+random,80,7049,DQN,0,3
+random,80,7050,Always fire,6,12
+random,80,7050,Threshold rule,6,11
+random,80,7050,Hit classifier,4,7
+random,80,7050,Q-learning,4,6
+random,80,7050,DQN,2,6
+random,80,7051,Always fire,2,8
+random,80,7051,Threshold rule,2,7
+random,80,7051,Hit classifier,0,2
+random,80,7051,Q-learning,0,2
+random,80,7051,DQN,0,2
+random,80,7052,Always fire,1,8
+random,80,7052,Threshold rule,0,8
+random,80,7052,Hit classifier,0,1
+random,80,7052,Q-learning,0,1
+random,80,7052,DQN,1,2
+random,80,7053,Always fire,1,9
+random,80,7053,Threshold rule,1,7
+random,80,7053,Hit classifier,0,2
+random,80,7053,Q-learning,1,2
+random,80,7053,DQN,1,2
+random,80,7054,Always fire,3,15
+random,80,7054,Threshold rule,3,15
+random,80,7054,Hit classifier,3,10
+random,80,7054,Q-learning,2,8
+random,80,7054,DQN,3,10
+random,80,7055,Always fire,2,8
+random,80,7055,Threshold rule,2,8
+random,80,7055,Hit classifier,1,3
+random,80,7055,Q-learning,0,1
+random,80,7055,DQN,0,2
+random,80,7056,Always fire,5,11
+random,80,7056,Threshold rule,3,10
+random,80,7056,Hit classifier,3,4
+random,80,7056,Q-learning,2,5
+random,80,7056,DQN,4,5
+random,80,7057,Always fire,4,12
+random,80,7057,Threshold rule,3,8
+random,80,7057,Hit classifier,1,3
+random,80,7057,Q-learning,0,2
+random,80,7057,DQN,3,4
+random,80,7058,Always fire,5,24
+random,80,7058,Threshold rule,5,18
+random,80,7058,Hit classifier,4,13
+random,80,7058,Q-learning,5,10
+random,80,7058,DQN,4,13
+random,80,7059,Always fire,1,11
+random,80,7059,Threshold rule,1,10
+random,80,7059,Hit classifier,0,6
+random,80,7059,Q-learning,0,2
+random,80,7059,DQN,1,5
+random,80,7060,Always fire,0,8
+random,80,7060,Threshold rule,0,6
+random,80,7060,Hit classifier,0,0
+random,80,7060,Q-learning,0,1
+random,80,7060,DQN,0,0
+random,80,7061,Always fire,1,16
+random,80,7061,Threshold rule,1,16
+random,80,7061,Hit classifier,0,6
+random,80,7061,Q-learning,0,6
+random,80,7061,DQN,2,8
+random,80,7062,Always fire,1,5
+random,80,7062,Threshold rule,1,5
+random,80,7062,Hit classifier,0,1
+random,80,7062,Q-learning,0,0
+random,80,7062,DQN,1,2
+random,80,7063,Always fire,2,10
+random,80,7063,Threshold rule,2,8
+random,80,7063,Hit classifier,1,3
+random,80,7063,Q-learning,0,2
+random,80,7063,DQN,0,5
+random,80,7064,Always fire,0,11
+random,80,7064,Threshold rule,0,10
+random,80,7064,Hit classifier,0,1
+random,80,7064,Q-learning,0,1
+random,80,7064,DQN,0,3
+random,80,7065,Always fire,3,16
+random,80,7065,Threshold rule,3,16
+random,80,7065,Hit classifier,4,10
+random,80,7065,Q-learning,4,11
+random,80,7065,DQN,3,9
+random,80,7066,Always fire,1,17
+random,80,7066,Threshold rule,1,17
+random,80,7066,Hit classifier,1,8
+random,80,7066,Q-learning,1,7
+random,80,7066,DQN,1,10
+random,80,7067,Always fire,3,14
+random,80,7067,Threshold rule,3,14
+random,80,7067,Hit classifier,3,7
+random,80,7067,Q-learning,1,6
+random,80,7067,DQN,4,8
+random,80,7068,Always fire,7,16
+random,80,7068,Threshold rule,6,12
+random,80,7068,Hit classifier,6,10
+random,80,7068,Q-learning,6,10
+random,80,7068,DQN,7,9
+random,80,7069,Always fire,2,15
+random,80,7069,Threshold rule,3,13
+random,80,7069,Hit classifier,0,5
+random,80,7069,Q-learning,2,7
+random,80,7069,DQN,2,9
+random,80,7070,Always fire,2,12
+random,80,7070,Threshold rule,2,12
+random,80,7070,Hit classifier,3,7
+random,80,7070,Q-learning,2,5
+random,80,7070,DQN,2,7
+random,80,7071,Always fire,0,10
+random,80,7071,Threshold rule,0,10
+random,80,7071,Hit classifier,0,3
+random,80,7071,Q-learning,0,0
+random,80,7071,DQN,1,4
+random,80,7072,Always fire,0,9
+random,80,7072,Threshold rule,0,8
+random,80,7072,Hit classifier,0,4
+random,80,7072,Q-learning,0,3
+random,80,7072,DQN,1,4
+random,80,7073,Always fire,1,10
+random,80,7073,Threshold rule,1,8
+random,80,7073,Hit classifier,0,3
+random,80,7073,Q-learning,1,2
+random,80,7073,DQN,0,3
+random,80,7074,Always fire,2,14
+random,80,7074,Threshold rule,2,14
+random,80,7074,Hit classifier,3,11
+random,80,7074,Q-learning,1,5
+random,80,7074,DQN,2,10
+random,80,7075,Always fire,4,17
+random,80,7075,Threshold rule,2,14
+random,80,7075,Hit classifier,1,5
+random,80,7075,Q-learning,1,7
+random,80,7075,DQN,3,7
+random,80,7076,Always fire,1,11
+random,80,7076,Threshold rule,0,9
+random,80,7076,Hit classifier,0,0
+random,80,7076,Q-learning,0,2
+random,80,7076,DQN,0,3
+random,80,7077,Always fire,10,20
+random,80,7077,Threshold rule,9,20
+random,80,7077,Hit classifier,11,13
+random,80,7077,Q-learning,11,14
+random,80,7077,DQN,10,14
+random,80,7078,Always fire,7,23
+random,80,7078,Threshold rule,7,23
+random,80,7078,Hit classifier,5,15
+random,80,7078,Q-learning,5,13
+random,80,7078,DQN,6,16
+random,80,7079,Always fire,1,6
+random,80,7079,Threshold rule,1,6
+random,80,7079,Hit classifier,0,2
+random,80,7079,Q-learning,1,1
+random,80,7079,DQN,0,3
+random,80,7080,Always fire,2,10
+random,80,7080,Threshold rule,2,7
+random,80,7080,Hit classifier,2,4
+random,80,7080,Q-learning,1,4
+random,80,7080,DQN,0,3
+random,80,7081,Always fire,3,15
+random,80,7081,Threshold rule,3,15
+random,80,7081,Hit classifier,2,7
+random,80,7081,Q-learning,3,7
+random,80,7081,DQN,1,7
+random,80,7082,Always fire,6,13
+random,80,7082,Threshold rule,6,11
+random,80,7082,Hit classifier,5,8
+random,80,7082,Q-learning,5,7
+random,80,7082,DQN,5,6
+random,80,7083,Always fire,1,9
+random,80,7083,Threshold rule,1,9
+random,80,7083,Hit classifier,0,5
+random,80,7083,Q-learning,1,6
+random,80,7083,DQN,0,5
+random,80,7084,Always fire,6,13
+random,80,7084,Threshold rule,6,13
+random,80,7084,Hit classifier,4,7
+random,80,7084,Q-learning,2,5
+random,80,7084,DQN,4,7
+random,80,7085,Always fire,1,11
+random,80,7085,Threshold rule,0,9
+random,80,7085,Hit classifier,0,4
+random,80,7085,Q-learning,0,3
+random,80,7085,DQN,0,4
+random,80,7086,Always fire,5,12
+random,80,7086,Threshold rule,5,12
+random,80,7086,Hit classifier,3,7
+random,80,7086,Q-learning,2,4
+random,80,7086,DQN,3,6
+random,80,7087,Always fire,7,19
+random,80,7087,Threshold rule,8,18
+random,80,7087,Hit classifier,6,13
+random,80,7087,Q-learning,6,11
+random,80,7087,DQN,5,12
+random,80,7088,Always fire,0,6
+random,80,7088,Threshold rule,0,6
+random,80,7088,Hit classifier,1,2
+random,80,7088,Q-learning,0,0
+random,80,7088,DQN,1,2
+random,80,7089,Always fire,3,14
+random,80,7089,Threshold rule,3,14
+random,80,7089,Hit classifier,3,9
+random,80,7089,Q-learning,1,7
+random,80,7089,DQN,0,8
+random,80,7090,Always fire,1,5
+random,80,7090,Threshold rule,0,2
+random,80,7090,Hit classifier,0,0
+random,80,7090,Q-learning,0,0
+random,80,7090,DQN,0,0
+random,80,7091,Always fire,3,11
+random,80,7091,Threshold rule,2,7
+random,80,7091,Hit classifier,0,1
+random,80,7091,Q-learning,0,2
+random,80,7091,DQN,1,3
+random,80,7092,Always fire,1,13
+random,80,7092,Threshold rule,1,13
+random,80,7092,Hit classifier,2,6
+random,80,7092,Q-learning,3,5
+random,80,7092,DQN,2,6
+random,80,7093,Always fire,3,15
+random,80,7093,Threshold rule,3,15
+random,80,7093,Hit classifier,5,9
+random,80,7093,Q-learning,4,8
+random,80,7093,DQN,6,10
+random,80,7094,Always fire,4,11
+random,80,7094,Threshold rule,4,11
+random,80,7094,Hit classifier,1,5
+random,80,7094,Q-learning,1,4
+random,80,7094,DQN,2,7
+random,80,7095,Always fire,3,10
+random,80,7095,Threshold rule,3,9
+random,80,7095,Hit classifier,2,4
+random,80,7095,Q-learning,1,1
+random,80,7095,DQN,2,5
+random,80,7096,Always fire,3,10
+random,80,7096,Threshold rule,3,10
+random,80,7096,Hit classifier,4,6
+random,80,7096,Q-learning,3,6
+random,80,7096,DQN,4,6
+random,80,7097,Always fire,5,21
+random,80,7097,Threshold rule,5,20
+random,80,7097,Hit classifier,5,14
+random,80,7097,Q-learning,4,13
+random,80,7097,DQN,8,16
+random,80,7098,Always fire,3,11
+random,80,7098,Threshold rule,3,11
+random,80,7098,Hit classifier,2,6
+random,80,7098,Q-learning,0,4
+random,80,7098,DQN,2,5
+random,80,7099,Always fire,2,11
+random,80,7099,Threshold rule,3,8
+random,80,7099,Hit classifier,0,3
+random,80,7099,Q-learning,0,3
+random,80,7099,DQN,0,4
+random,80,7100,Always fire,7,15
+random,80,7100,Threshold rule,7,15
+random,80,7100,Hit classifier,6,10
+random,80,7100,Q-learning,6,9
+random,80,7100,DQN,7,10
+random,80,7101,Always fire,6,16
+random,80,7101,Threshold rule,6,15
+random,80,7101,Hit classifier,7,10
+random,80,7101,Q-learning,8,10
+random,80,7101,DQN,4,10
+random,80,7102,Always fire,8,20
+random,80,7102,Threshold rule,11,20
+random,80,7102,Hit classifier,7,15
+random,80,7102,Q-learning,7,11
+random,80,7102,DQN,9,13
+random,80,7103,Always fire,2,10
+random,80,7103,Threshold rule,2,7
+random,80,7103,Hit classifier,1,2
+random,80,7103,Q-learning,0,3
+random,80,7103,DQN,1,3
+random,80,7104,Always fire,1,13
+random,80,7104,Threshold rule,1,11
+random,80,7104,Hit classifier,1,8
+random,80,7104,Q-learning,1,8
+random,80,7104,DQN,1,8
+random,80,7105,Always fire,2,15
+random,80,7105,Threshold rule,0,14
+random,80,7105,Hit classifier,2,5
+random,80,7105,Q-learning,1,6
+random,80,7105,DQN,0,7
+random,80,7106,Always fire,4,16
+random,80,7106,Threshold rule,7,12
+random,80,7106,Hit classifier,4,6
+random,80,7106,Q-learning,4,7
+random,80,7106,DQN,4,9
+random,80,7107,Always fire,0,10
+random,80,7107,Threshold rule,0,10
+random,80,7107,Hit classifier,1,5
+random,80,7107,Q-learning,0,3
+random,80,7107,DQN,1,6
+random,80,7108,Always fire,4,14
+random,80,7108,Threshold rule,4,11
+random,80,7108,Hit classifier,4,6
+random,80,7108,Q-learning,2,4
+random,80,7108,DQN,3,6
+random,80,7109,Always fire,9,19
+random,80,7109,Threshold rule,7,18
+random,80,7109,Hit classifier,4,12
+random,80,7109,Q-learning,5,13
+random,80,7109,DQN,5,13
+random,80,7110,Always fire,4,11
+random,80,7110,Threshold rule,4,10
+random,80,7110,Hit classifier,1,6
+random,80,7110,Q-learning,1,2
+random,80,7110,DQN,4,5
+random,80,7111,Always fire,1,12
+random,80,7111,Threshold rule,1,9
+random,80,7111,Hit classifier,0,4
+random,80,7111,Q-learning,0,3
+random,80,7111,DQN,0,3
+random,80,7112,Always fire,4,13
+random,80,7112,Threshold rule,4,13
+random,80,7112,Hit classifier,1,6
+random,80,7112,Q-learning,0,3
+random,80,7112,DQN,3,7
+random,80,7113,Always fire,5,17
+random,80,7113,Threshold rule,4,15
+random,80,7113,Hit classifier,4,11
+random,80,7113,Q-learning,3,12
+random,80,7113,DQN,3,11
+random,80,7114,Always fire,3,18
+random,80,7114,Threshold rule,3,14
+random,80,7114,Hit classifier,1,11
+random,80,7114,Q-learning,3,11
+random,80,7114,DQN,3,12
+random,80,7115,Always fire,0,9
+random,80,7115,Threshold rule,0,7
+random,80,7115,Hit classifier,0,3
+random,80,7115,Q-learning,0,3
+random,80,7115,DQN,0,2
+random,80,7116,Always fire,2,12
+random,80,7116,Threshold rule,3,12
+random,80,7116,Hit classifier,0,5
+random,80,7116,Q-learning,0,6
+random,80,7116,DQN,1,5
+random,80,7117,Always fire,6,17
+random,80,7117,Threshold rule,6,16
+random,80,7117,Hit classifier,6,12
+random,80,7117,Q-learning,5,13
+random,80,7117,DQN,5,13
+random,80,7118,Always fire,7,15
+random,80,7118,Threshold rule,7,14
+random,80,7118,Hit classifier,6,9
+random,80,7118,Q-learning,7,10
+random,80,7118,DQN,6,9
+random,80,7119,Always fire,2,15
+random,80,7119,Threshold rule,2,12
+random,80,7119,Hit classifier,4,7
+random,80,7119,Q-learning,2,7
+random,80,7119,DQN,4,8
+random,80,7120,Always fire,1,6
+random,80,7120,Threshold rule,1,6
+random,80,7120,Hit classifier,0,3
+random,80,7120,Q-learning,0,1
+random,80,7120,DQN,0,3
+random,80,7121,Always fire,1,9
+random,80,7121,Threshold rule,1,7
+random,80,7121,Hit classifier,0,1
+random,80,7121,Q-learning,1,2
+random,80,7121,DQN,1,1
+random,80,7122,Always fire,0,11
+random,80,7122,Threshold rule,2,9
+random,80,7122,Hit classifier,1,4
+random,80,7122,Q-learning,1,4
+random,80,7122,DQN,1,4
+random,80,7123,Always fire,1,10
+random,80,7123,Threshold rule,1,8
+random,80,7123,Hit classifier,0,4
+random,80,7123,Q-learning,1,5
+random,80,7123,DQN,1,5
+random,80,7124,Always fire,1,7
+random,80,7124,Threshold rule,1,7
+random,80,7124,Hit classifier,2,5
+random,80,7124,Q-learning,0,3
+random,80,7124,DQN,1,5
+random,80,7125,Always fire,1,17
+random,80,7125,Threshold rule,1,17
+random,80,7125,Hit classifier,0,9
+random,80,7125,Q-learning,0,5
+random,80,7125,DQN,2,12
+random,80,7126,Always fire,0,16
+random,80,7126,Threshold rule,0,16
+random,80,7126,Hit classifier,4,11
+random,80,7126,Q-learning,1,11
+random,80,7126,DQN,3,10
+random,80,7127,Always fire,4,19
+random,80,7127,Threshold rule,2,17
+random,80,7127,Hit classifier,4,12
+random,80,7127,Q-learning,4,12
+random,80,7127,DQN,2,13
+random,80,7128,Always fire,5,22
+random,80,7128,Threshold rule,5,22
+random,80,7128,Hit classifier,4,16
+random,80,7128,Q-learning,3,15
+random,80,7128,DQN,6,16
+random,80,7129,Always fire,5,22
+random,80,7129,Threshold rule,3,16
+random,80,7129,Hit classifier,4,12
+random,80,7129,Q-learning,4,12
+random,80,7129,DQN,5,14
+random,80,7130,Always fire,1,10
+random,80,7130,Threshold rule,1,7
+random,80,7130,Hit classifier,4,5
+random,80,7130,Q-learning,2,4
+random,80,7130,DQN,2,3
+random,80,7131,Always fire,5,22
+random,80,7131,Threshold rule,5,21
+random,80,7131,Hit classifier,4,16
+random,80,7131,Q-learning,1,12
+random,80,7131,DQN,5,16
+random,80,7132,Always fire,3,11
+random,80,7132,Threshold rule,2,11
+random,80,7132,Hit classifier,2,6
+random,80,7132,Q-learning,2,5
+random,80,7132,DQN,0,5
+random,80,7133,Always fire,0,16
+random,80,7133,Threshold rule,1,12
+random,80,7133,Hit classifier,0,3
+random,80,7133,Q-learning,0,1
+random,80,7133,DQN,0,6
+random,80,7134,Always fire,3,14
+random,80,7134,Threshold rule,2,11
+random,80,7134,Hit classifier,0,4
+random,80,7134,Q-learning,0,3
+random,80,7134,DQN,0,5
+random,80,7135,Always fire,1,10
+random,80,7135,Threshold rule,1,9
+random,80,7135,Hit classifier,0,2
+random,80,7135,Q-learning,0,2
+random,80,7135,DQN,0,2
+random,80,7136,Always fire,4,20
+random,80,7136,Threshold rule,2,11
+random,80,7136,Hit classifier,2,4
+random,80,7136,Q-learning,0,2
+random,80,7136,DQN,3,7
+random,80,7137,Always fire,7,17
+random,80,7137,Threshold rule,7,14
+random,80,7137,Hit classifier,9,10
+random,80,7137,Q-learning,4,10
+random,80,7137,DQN,6,10
+random,80,7138,Always fire,0,9
+random,80,7138,Threshold rule,0,6
+random,80,7138,Hit classifier,0,2
+random,80,7138,Q-learning,0,2
+random,80,7138,DQN,0,2
+random,80,7139,Always fire,0,12
+random,80,7139,Threshold rule,0,12
+random,80,7139,Hit classifier,0,8
+random,80,7139,Q-learning,0,6
+random,80,7139,DQN,0,8
+random,80,7140,Always fire,1,14
+random,80,7140,Threshold rule,1,11
+random,80,7140,Hit classifier,1,2
+random,80,7140,Q-learning,1,3
+random,80,7140,DQN,0,5
+random,80,7141,Always fire,0,8
+random,80,7141,Threshold rule,0,6
+random,80,7141,Hit classifier,0,0
+random,80,7141,Q-learning,0,1
+random,80,7141,DQN,0,2
+random,80,7142,Always fire,4,17
+random,80,7142,Threshold rule,4,17
+random,80,7142,Hit classifier,6,11
+random,80,7142,Q-learning,4,8
+random,80,7142,DQN,6,12
+random,80,7143,Always fire,0,6
+random,80,7143,Threshold rule,0,5
+random,80,7143,Hit classifier,0,1
+random,80,7143,Q-learning,0,0
+random,80,7143,DQN,0,0
+random,80,7144,Always fire,6,18
+random,80,7144,Threshold rule,6,18
+random,80,7144,Hit classifier,5,13
+random,80,7144,Q-learning,4,10
+random,80,7144,DQN,7,14
+random,80,7145,Always fire,0,11
+random,80,7145,Threshold rule,0,10
+random,80,7145,Hit classifier,0,4
+random,80,7145,Q-learning,0,1
+random,80,7145,DQN,0,4
+random,80,7146,Always fire,5,10
+random,80,7146,Threshold rule,5,9
+random,80,7146,Hit classifier,3,5
+random,80,7146,Q-learning,2,3
+random,80,7146,DQN,2,4
+random,80,7147,Always fire,3,13
+random,80,7147,Threshold rule,3,11
+random,80,7147,Hit classifier,4,7
+random,80,7147,Q-learning,4,6
+random,80,7147,DQN,4,5
+random,80,7148,Always fire,2,10
+random,80,7148,Threshold rule,2,9
+random,80,7148,Hit classifier,2,5
+random,80,7148,Q-learning,0,1
+random,80,7148,DQN,2,5
+random,80,7149,Always fire,3,13
+random,80,7149,Threshold rule,3,13
+random,80,7149,Hit classifier,4,9
+random,80,7149,Q-learning,1,6
+random,80,7149,DQN,1,9
+random,80,7150,Always fire,1,11
+random,80,7150,Threshold rule,1,7
+random,80,7150,Hit classifier,0,2
+random,80,7150,Q-learning,1,2
+random,80,7150,DQN,1,2
+random,80,7151,Always fire,7,19
+random,80,7151,Threshold rule,5,14
+random,80,7151,Hit classifier,5,10
+random,80,7151,Q-learning,5,10
+random,80,7151,DQN,6,12
+random,80,7152,Always fire,3,11
+random,80,7152,Threshold rule,3,11
+random,80,7152,Hit classifier,2,4
+random,80,7152,Q-learning,3,3
+random,80,7152,DQN,2,6
+random,80,7153,Always fire,2,15
+random,80,7153,Threshold rule,2,14
+random,80,7153,Hit classifier,1,4
+random,80,7153,Q-learning,2,4
+random,80,7153,DQN,1,3
+random,80,7154,Always fire,1,11
+random,80,7154,Threshold rule,1,9
+random,80,7154,Hit classifier,0,4
+random,80,7154,Q-learning,0,3
+random,80,7154,DQN,0,4
+random,80,7155,Always fire,1,8
+random,80,7155,Threshold rule,1,8
+random,80,7155,Hit classifier,1,4
+random,80,7155,Q-learning,1,3
+random,80,7155,DQN,1,3
+random,80,7156,Always fire,8,22
+random,80,7156,Threshold rule,8,22
+random,80,7156,Hit classifier,9,16
+random,80,7156,Q-learning,9,16
+random,80,7156,DQN,9,15
+random,80,7157,Always fire,1,10
+random,80,7157,Threshold rule,1,9
+random,80,7157,Hit classifier,1,2
+random,80,7157,Q-learning,1,3
+random,80,7157,DQN,1,3
+random,80,7158,Always fire,1,6
+random,80,7158,Threshold rule,1,6
+random,80,7158,Hit classifier,0,3
+random,80,7158,Q-learning,0,1
+random,80,7158,DQN,1,3
+random,80,7159,Always fire,2,12
+random,80,7159,Threshold rule,2,12
+random,80,7159,Hit classifier,3,8
+random,80,7159,Q-learning,2,5
+random,80,7159,DQN,3,8
+random,80,7160,Always fire,2,9
+random,80,7160,Threshold rule,2,8
+random,80,7160,Hit classifier,3,5
+random,80,7160,Q-learning,1,1
+random,80,7160,DQN,1,5
+random,80,7161,Always fire,2,14
+random,80,7161,Threshold rule,2,14
+random,80,7161,Hit classifier,3,5
+random,80,7161,Q-learning,0,4
+random,80,7161,DQN,2,6
+random,80,7162,Always fire,4,7
+random,80,7162,Threshold rule,4,7
+random,80,7162,Hit classifier,2,4
+random,80,7162,Q-learning,1,2
+random,80,7162,DQN,3,4
+random,80,7163,Always fire,0,9
+random,80,7163,Threshold rule,0,8
+random,80,7163,Hit classifier,0,3
+random,80,7163,Q-learning,0,3
+random,80,7163,DQN,1,3
+random,80,7164,Always fire,5,14
+random,80,7164,Threshold rule,5,14
+random,80,7164,Hit classifier,4,7
+random,80,7164,Q-learning,2,5
+random,80,7164,DQN,3,8
+random,80,7165,Always fire,0,6
+random,80,7165,Threshold rule,0,5
+random,80,7165,Hit classifier,0,1
+random,80,7165,Q-learning,0,0
+random,80,7165,DQN,0,0
+random,80,7166,Always fire,1,10
+random,80,7166,Threshold rule,1,10
+random,80,7166,Hit classifier,1,3
+random,80,7166,Q-learning,0,1
+random,80,7166,DQN,0,3
+random,80,7167,Always fire,4,13
+random,80,7167,Threshold rule,3,12
+random,80,7167,Hit classifier,2,6
+random,80,7167,Q-learning,3,6
+random,80,7167,DQN,2,7
+random,80,7168,Always fire,1,13
+random,80,7168,Threshold rule,1,13
+random,80,7168,Hit classifier,2,7
+random,80,7168,Q-learning,2,5
+random,80,7168,DQN,3,8
+random,80,7169,Always fire,6,15
+random,80,7169,Threshold rule,5,15
+random,80,7169,Hit classifier,3,8
+random,80,7169,Q-learning,2,8
+random,80,7169,DQN,2,9
+random,80,7170,Always fire,6,18
+random,80,7170,Threshold rule,7,17
+random,80,7170,Hit classifier,5,11
+random,80,7170,Q-learning,7,11
+random,80,7170,DQN,6,11
+random,80,7171,Always fire,1,8
+random,80,7171,Threshold rule,1,7
+random,80,7171,Hit classifier,0,2
+random,80,7171,Q-learning,0,2
+random,80,7171,DQN,0,2
+random,80,7172,Always fire,1,11
+random,80,7172,Threshold rule,2,8
+random,80,7172,Hit classifier,0,3
+random,80,7172,Q-learning,1,3
+random,80,7172,DQN,1,3
+random,80,7173,Always fire,3,11
+random,80,7173,Threshold rule,3,10
+random,80,7173,Hit classifier,3,7
+random,80,7173,Q-learning,2,4
+random,80,7173,DQN,5,6
+random,80,7174,Always fire,1,11
+random,80,7174,Threshold rule,1,10
+random,80,7174,Hit classifier,1,6
+random,80,7174,Q-learning,2,4
+random,80,7174,DQN,2,5
+random,80,7175,Always fire,2,10
+random,80,7175,Threshold rule,1,5
+random,80,7175,Hit classifier,0,1
+random,80,7175,Q-learning,1,1
+random,80,7175,DQN,0,2
+random,80,7176,Always fire,1,4
+random,80,7176,Threshold rule,1,4
+random,80,7176,Hit classifier,0,1
+random,80,7176,Q-learning,0,0
+random,80,7176,DQN,0,0
+random,80,7177,Always fire,1,11
+random,80,7177,Threshold rule,1,7
+random,80,7177,Hit classifier,1,2
+random,80,7177,Q-learning,1,2
+random,80,7177,DQN,2,3
+random,80,7178,Always fire,5,13
+random,80,7178,Threshold rule,5,11
+random,80,7178,Hit classifier,4,8
+random,80,7178,Q-learning,3,8
+random,80,7178,DQN,3,6
+random,80,7179,Always fire,1,17
+random,80,7179,Threshold rule,3,16
+random,80,7179,Hit classifier,3,11
+random,80,7179,Q-learning,3,11
+random,80,7179,DQN,3,13
+random,80,7180,Always fire,4,13
+random,80,7180,Threshold rule,4,13
+random,80,7180,Hit classifier,3,5
+random,80,7180,Q-learning,3,4
+random,80,7180,DQN,3,5
+random,80,7181,Always fire,3,15
+random,80,7181,Threshold rule,2,13
+random,80,7181,Hit classifier,1,8
+random,80,7181,Q-learning,2,9
+random,80,7181,DQN,2,9
+random,80,7182,Always fire,4,15
+random,80,7182,Threshold rule,2,11
+random,80,7182,Hit classifier,1,7
+random,80,7182,Q-learning,2,6
+random,80,7182,DQN,2,6
+random,80,7183,Always fire,4,12
+random,80,7183,Threshold rule,2,7
+random,80,7183,Hit classifier,0,0
+random,80,7183,Q-learning,0,1
+random,80,7183,DQN,1,2
+random,80,7184,Always fire,2,11
+random,80,7184,Threshold rule,2,11
+random,80,7184,Hit classifier,1,6
+random,80,7184,Q-learning,1,6
+random,80,7184,DQN,2,5
+random,80,7185,Always fire,4,12
+random,80,7185,Threshold rule,5,12
+random,80,7185,Hit classifier,3,7
+random,80,7185,Q-learning,3,6
+random,80,7185,DQN,4,7
+random,80,7186,Always fire,2,10
+random,80,7186,Threshold rule,1,7
+random,80,7186,Hit classifier,0,3
+random,80,7186,Q-learning,2,4
+random,80,7186,DQN,0,4
+random,80,7187,Always fire,8,13
+random,80,7187,Threshold rule,9,12
+random,80,7187,Hit classifier,6,7
+random,80,7187,Q-learning,6,6
+random,80,7187,DQN,7,8
+random,80,7188,Always fire,2,14
+random,80,7188,Threshold rule,2,14
+random,80,7188,Hit classifier,4,9
+random,80,7188,Q-learning,2,6
+random,80,7188,DQN,1,8
+random,80,7189,Always fire,0,8
+random,80,7189,Threshold rule,1,8
+random,80,7189,Hit classifier,0,1
+random,80,7189,Q-learning,0,1
+random,80,7189,DQN,0,2
+random,80,7190,Always fire,7,18
+random,80,7190,Threshold rule,9,18
+random,80,7190,Hit classifier,7,10
+random,80,7190,Q-learning,5,6
+random,80,7190,DQN,11,12
+random,80,7191,Always fire,4,9
+random,80,7191,Threshold rule,4,8
+random,80,7191,Hit classifier,3,3
+random,80,7191,Q-learning,1,1
+random,80,7191,DQN,2,4
+random,80,7192,Always fire,12,18
+random,80,7192,Threshold rule,12,18
+random,80,7192,Hit classifier,8,13
+random,80,7192,Q-learning,9,12
+random,80,7192,DQN,6,13
+random,80,7193,Always fire,1,15
+random,80,7193,Threshold rule,1,14
+random,80,7193,Hit classifier,1,6
+random,80,7193,Q-learning,0,2
+random,80,7193,DQN,0,5
+random,80,7194,Always fire,1,13
+random,80,7194,Threshold rule,1,11
+random,80,7194,Hit classifier,1,4
+random,80,7194,Q-learning,0,3
+random,80,7194,DQN,1,4
+random,80,7195,Always fire,2,16
+random,80,7195,Threshold rule,2,13
+random,80,7195,Hit classifier,0,7
+random,80,7195,Q-learning,1,7
+random,80,7195,DQN,1,9
+random,80,7196,Always fire,4,12
+random,80,7196,Threshold rule,4,12
+random,80,7196,Hit classifier,1,4
+random,80,7196,Q-learning,2,5
+random,80,7196,DQN,2,4
+random,80,7197,Always fire,0,12
+random,80,7197,Threshold rule,0,10
+random,80,7197,Hit classifier,1,4
+random,80,7197,Q-learning,0,2
+random,80,7197,DQN,2,6
+random,80,7198,Always fire,0,16
+random,80,7198,Threshold rule,0,15
+random,80,7198,Hit classifier,1,8
+random,80,7198,Q-learning,1,5
+random,80,7198,DQN,1,8
+random,80,7199,Always fire,2,15
+random,80,7199,Threshold rule,2,9
+random,80,7199,Hit classifier,1,4
+random,80,7199,Q-learning,1,2
+random,80,7199,DQN,1,4
+random,100,7000,Always fire,2,16
+random,100,7000,Threshold rule,2,13
+random,100,7000,Hit classifier,2,7
+random,100,7000,Q-learning,2,7
+random,100,7000,DQN,1,5
+random,100,7001,Always fire,3,19
+random,100,7001,Threshold rule,3,16
+random,100,7001,Hit classifier,0,3
+random,100,7001,Q-learning,1,5
+random,100,7001,DQN,0,6
+random,100,7002,Always fire,0,8
+random,100,7002,Threshold rule,0,5
+random,100,7002,Hit classifier,0,0
+random,100,7002,Q-learning,0,1
+random,100,7002,DQN,0,0
+random,100,7003,Always fire,0,11
+random,100,7003,Threshold rule,0,11
+random,100,7003,Hit classifier,0,5
+random,100,7003,Q-learning,0,3
+random,100,7003,DQN,0,5
+random,100,7004,Always fire,2,14
+random,100,7004,Threshold rule,3,14
+random,100,7004,Hit classifier,0,7
+random,100,7004,Q-learning,0,8
+random,100,7004,DQN,1,9
+random,100,7005,Always fire,4,14
+random,100,7005,Threshold rule,4,14
+random,100,7005,Hit classifier,4,9
+random,100,7005,Q-learning,3,6
+random,100,7005,DQN,1,5
+random,100,7006,Always fire,0,9
+random,100,7006,Threshold rule,0,9
+random,100,7006,Hit classifier,0,3
+random,100,7006,Q-learning,0,2
+random,100,7006,DQN,0,3
+random,100,7007,Always fire,5,12
+random,100,7007,Threshold rule,5,12
+random,100,7007,Hit classifier,4,7
+random,100,7007,Q-learning,2,4
+random,100,7007,DQN,1,4
+random,100,7008,Always fire,0,9
+random,100,7008,Threshold rule,0,9
+random,100,7008,Hit classifier,0,3
+random,100,7008,Q-learning,0,1
+random,100,7008,DQN,0,3
+random,100,7009,Always fire,0,15
+random,100,7009,Threshold rule,0,15
+random,100,7009,Hit classifier,1,8
+random,100,7009,Q-learning,0,9
+random,100,7009,DQN,1,7
+random,100,7010,Always fire,0,5
+random,100,7010,Threshold rule,0,5
+random,100,7010,Hit classifier,0,0
+random,100,7010,Q-learning,0,0
+random,100,7010,DQN,0,0
+random,100,7011,Always fire,0,9
+random,100,7011,Threshold rule,0,6
+random,100,7011,Hit classifier,0,1
+random,100,7011,Q-learning,0,3
+random,100,7011,DQN,0,1
+random,100,7012,Always fire,2,14
+random,100,7012,Threshold rule,1,12
+random,100,7012,Hit classifier,1,2
+random,100,7012,Q-learning,2,5
+random,100,7012,DQN,4,6
+random,100,7013,Always fire,1,6
+random,100,7013,Threshold rule,1,6
+random,100,7013,Hit classifier,0,2
+random,100,7013,Q-learning,0,0
+random,100,7013,DQN,0,2
+random,100,7014,Always fire,4,12
+random,100,7014,Threshold rule,4,12
+random,100,7014,Hit classifier,2,6
+random,100,7014,Q-learning,3,6
+random,100,7014,DQN,3,7
+random,100,7015,Always fire,5,18
+random,100,7015,Threshold rule,5,18
+random,100,7015,Hit classifier,3,10
+random,100,7015,Q-learning,2,6
+random,100,7015,DQN,3,10
+random,100,7016,Always fire,1,20
+random,100,7016,Threshold rule,1,20
+random,100,7016,Hit classifier,2,10
+random,100,7016,Q-learning,1,6
+random,100,7016,DQN,4,11
+random,100,7017,Always fire,1,10
+random,100,7017,Threshold rule,1,10
+random,100,7017,Hit classifier,0,3
+random,100,7017,Q-learning,0,2
+random,100,7017,DQN,0,3
+random,100,7018,Always fire,4,15
+random,100,7018,Threshold rule,4,15
+random,100,7018,Hit classifier,2,10
+random,100,7018,Q-learning,2,8
+random,100,7018,DQN,0,5
+random,100,7019,Always fire,0,11
+random,100,7019,Threshold rule,0,9
+random,100,7019,Hit classifier,0,1
+random,100,7019,Q-learning,1,1
+random,100,7019,DQN,0,1
+random,100,7020,Always fire,7,21
+random,100,7020,Threshold rule,6,21
+random,100,7020,Hit classifier,6,14
+random,100,7020,Q-learning,2,9
+random,100,7020,DQN,5,13
+random,100,7021,Always fire,1,8
+random,100,7021,Threshold rule,1,6
+random,100,7021,Hit classifier,0,0
+random,100,7021,Q-learning,0,0
+random,100,7021,DQN,0,1
+random,100,7022,Always fire,0,9
+random,100,7022,Threshold rule,0,8
+random,100,7022,Hit classifier,0,3
+random,100,7022,Q-learning,0,1
+random,100,7022,DQN,1,3
+random,100,7023,Always fire,1,9
+random,100,7023,Threshold rule,1,7
+random,100,7023,Hit classifier,0,0
+random,100,7023,Q-learning,0,2
+random,100,7023,DQN,0,0
+random,100,7024,Always fire,1,10
+random,100,7024,Threshold rule,1,8
+random,100,7024,Hit classifier,2,4
+random,100,7024,Q-learning,0,4
+random,100,7024,DQN,0,3
+random,100,7025,Always fire,2,12
+random,100,7025,Threshold rule,2,10
+random,100,7025,Hit classifier,1,5
+random,100,7025,Q-learning,3,6
+random,100,7025,DQN,3,6
+random,100,7026,Always fire,1,11
+random,100,7026,Threshold rule,1,10
+random,100,7026,Hit classifier,0,3
+random,100,7026,Q-learning,0,1
+random,100,7026,DQN,1,4
+random,100,7027,Always fire,1,10
+random,100,7027,Threshold rule,1,10
+random,100,7027,Hit classifier,2,4
+random,100,7027,Q-learning,0,1
+random,100,7027,DQN,2,4
+random,100,7028,Always fire,0,10
+random,100,7028,Threshold rule,0,9
+random,100,7028,Hit classifier,0,1
+random,100,7028,Q-learning,0,0
+random,100,7028,DQN,0,2
+random,100,7029,Always fire,2,11
+random,100,7029,Threshold rule,2,10
+random,100,7029,Hit classifier,1,4
+random,100,7029,Q-learning,1,7
+random,100,7029,DQN,1,6
+random,100,7030,Always fire,4,17
+random,100,7030,Threshold rule,4,15
+random,100,7030,Hit classifier,4,6
+random,100,7030,Q-learning,1,3
+random,100,7030,DQN,2,6
+random,100,7031,Always fire,3,15
+random,100,7031,Threshold rule,3,15
+random,100,7031,Hit classifier,2,8
+random,100,7031,Q-learning,1,5
+random,100,7031,DQN,2,8
+random,100,7032,Always fire,0,10
+random,100,7032,Threshold rule,1,6
+random,100,7032,Hit classifier,0,0
+random,100,7032,Q-learning,1,2
+random,100,7032,DQN,0,1
+random,100,7033,Always fire,0,9
+random,100,7033,Threshold rule,0,4
+random,100,7033,Hit classifier,0,1
+random,100,7033,Q-learning,0,0
+random,100,7033,DQN,0,0
+random,100,7034,Always fire,1,11
+random,100,7034,Threshold rule,1,9
+random,100,7034,Hit classifier,0,1
+random,100,7034,Q-learning,0,5
+random,100,7034,DQN,0,3
+random,100,7035,Always fire,0,12
+random,100,7035,Threshold rule,0,12
+random,100,7035,Hit classifier,0,4
+random,100,7035,Q-learning,0,0
+random,100,7035,DQN,0,4
+random,100,7036,Always fire,2,11
+random,100,7036,Threshold rule,0,10
+random,100,7036,Hit classifier,2,3
+random,100,7036,Q-learning,0,0
+random,100,7036,DQN,2,3
+random,100,7037,Always fire,0,17
+random,100,7037,Threshold rule,0,15
+random,100,7037,Hit classifier,0,8
+random,100,7037,Q-learning,1,9
+random,100,7037,DQN,1,11
+random,100,7038,Always fire,2,16
+random,100,7038,Threshold rule,3,16
+random,100,7038,Hit classifier,4,9
+random,100,7038,Q-learning,3,9
+random,100,7038,DQN,5,10
+random,100,7039,Always fire,7,23
+random,100,7039,Threshold rule,6,18
+random,100,7039,Hit classifier,6,12
+random,100,7039,Q-learning,8,15
+random,100,7039,DQN,8,14
+random,100,7040,Always fire,0,12
+random,100,7040,Threshold rule,0,10
+random,100,7040,Hit classifier,1,5
+random,100,7040,Q-learning,0,5
+random,100,7040,DQN,0,5
+random,100,7041,Always fire,0,11
+random,100,7041,Threshold rule,0,9
+random,100,7041,Hit classifier,1,4
+random,100,7041,Q-learning,1,5
+random,100,7041,DQN,0,4
+random,100,7042,Always fire,3,11
+random,100,7042,Threshold rule,3,10
+random,100,7042,Hit classifier,2,5
+random,100,7042,Q-learning,3,3
+random,100,7042,DQN,3,4
+random,100,7043,Always fire,10,26
+random,100,7043,Threshold rule,8,25
+random,100,7043,Hit classifier,8,12
+random,100,7043,Q-learning,6,14
+random,100,7043,DQN,8,15
+random,100,7044,Always fire,1,13
+random,100,7044,Threshold rule,0,11
+random,100,7044,Hit classifier,0,0
+random,100,7044,Q-learning,0,0
+random,100,7044,DQN,0,1
+random,100,7045,Always fire,0,13
+random,100,7045,Threshold rule,1,10
+random,100,7045,Hit classifier,0,2
+random,100,7045,Q-learning,0,3
+random,100,7045,DQN,0,2
+random,100,7046,Always fire,1,17
+random,100,7046,Threshold rule,1,15
+random,100,7046,Hit classifier,2,8
+random,100,7046,Q-learning,2,7
+random,100,7046,DQN,3,8
+random,100,7047,Always fire,2,17
+random,100,7047,Threshold rule,3,14
+random,100,7047,Hit classifier,1,6
+random,100,7047,Q-learning,1,5
+random,100,7047,DQN,1,6
+random,100,7048,Always fire,3,13
+random,100,7048,Threshold rule,4,13
+random,100,7048,Hit classifier,1,5
+random,100,7048,Q-learning,2,8
+random,100,7048,DQN,2,6
+random,100,7049,Always fire,0,9
+random,100,7049,Threshold rule,0,8
+random,100,7049,Hit classifier,0,2
+random,100,7049,Q-learning,0,1
+random,100,7049,DQN,2,3
+random,100,7050,Always fire,5,12
+random,100,7050,Threshold rule,5,11
+random,100,7050,Hit classifier,2,6
+random,100,7050,Q-learning,3,6
+random,100,7050,DQN,1,3
+random,100,7051,Always fire,1,8
+random,100,7051,Threshold rule,1,7
+random,100,7051,Hit classifier,0,1
+random,100,7051,Q-learning,0,2
+random,100,7051,DQN,0,2
+random,100,7052,Always fire,0,8
+random,100,7052,Threshold rule,0,8
+random,100,7052,Hit classifier,0,0
+random,100,7052,Q-learning,0,1
+random,100,7052,DQN,0,1
+random,100,7053,Always fire,1,9
+random,100,7053,Threshold rule,1,7
+random,100,7053,Hit classifier,0,1
+random,100,7053,Q-learning,0,2
+random,100,7053,DQN,0,2
+random,100,7054,Always fire,2,15
+random,100,7054,Threshold rule,2,15
+random,100,7054,Hit classifier,0,8
+random,100,7054,Q-learning,1,8
+random,100,7054,DQN,2,7
+random,100,7055,Always fire,1,8
+random,100,7055,Threshold rule,1,8
+random,100,7055,Hit classifier,1,2
+random,100,7055,Q-learning,0,1
+random,100,7055,DQN,1,2
+random,100,7056,Always fire,3,11
+random,100,7056,Threshold rule,2,10
+random,100,7056,Hit classifier,1,4
+random,100,7056,Q-learning,0,2
+random,100,7056,DQN,2,4
+random,100,7057,Always fire,3,12
+random,100,7057,Threshold rule,2,8
+random,100,7057,Hit classifier,0,1
+random,100,7057,Q-learning,0,1
+random,100,7057,DQN,1,2
+random,100,7058,Always fire,3,24
+random,100,7058,Threshold rule,3,18
+random,100,7058,Hit classifier,2,7
+random,100,7058,Q-learning,4,9
+random,100,7058,DQN,4,12
+random,100,7059,Always fire,1,11
+random,100,7059,Threshold rule,1,10
+random,100,7059,Hit classifier,1,3
+random,100,7059,Q-learning,1,2
+random,100,7059,DQN,1,4
+random,100,7060,Always fire,0,8
+random,100,7060,Threshold rule,0,6
+random,100,7060,Hit classifier,0,0
+random,100,7060,Q-learning,0,1
+random,100,7060,DQN,0,0
+random,100,7061,Always fire,1,16
+random,100,7061,Threshold rule,1,16
+random,100,7061,Hit classifier,1,4
+random,100,7061,Q-learning,0,4
+random,100,7061,DQN,1,7
+random,100,7062,Always fire,1,5
+random,100,7062,Threshold rule,1,5
+random,100,7062,Hit classifier,0,1
+random,100,7062,Q-learning,0,0
+random,100,7062,DQN,0,0
+random,100,7063,Always fire,1,10
+random,100,7063,Threshold rule,1,8
+random,100,7063,Hit classifier,0,2
+random,100,7063,Q-learning,0,2
+random,100,7063,DQN,1,3
+random,100,7064,Always fire,0,11
+random,100,7064,Threshold rule,0,10
+random,100,7064,Hit classifier,0,1
+random,100,7064,Q-learning,0,1
+random,100,7064,DQN,0,0
+random,100,7065,Always fire,3,16
+random,100,7065,Threshold rule,3,16
+random,100,7065,Hit classifier,1,8
+random,100,7065,Q-learning,3,9
+random,100,7065,DQN,1,5
+random,100,7066,Always fire,1,17
+random,100,7066,Threshold rule,1,17
+random,100,7066,Hit classifier,1,6
+random,100,7066,Q-learning,0,5
+random,100,7066,DQN,1,7
+random,100,7067,Always fire,2,14
+random,100,7067,Threshold rule,2,14
+random,100,7067,Hit classifier,4,6
+random,100,7067,Q-learning,1,4
+random,100,7067,DQN,2,5
+random,100,7068,Always fire,5,16
+random,100,7068,Threshold rule,4,12
+random,100,7068,Hit classifier,4,7
+random,100,7068,Q-learning,4,8
+random,100,7068,DQN,3,7
+random,100,7069,Always fire,0,15
+random,100,7069,Threshold rule,2,13
+random,100,7069,Hit classifier,0,4
+random,100,7069,Q-learning,0,6
+random,100,7069,DQN,0,5
+random,100,7070,Always fire,1,12
+random,100,7070,Threshold rule,1,11
+random,100,7070,Hit classifier,1,6
+random,100,7070,Q-learning,0,3
+random,100,7070,DQN,1,6
+random,100,7071,Always fire,0,10
+random,100,7071,Threshold rule,0,10
+random,100,7071,Hit classifier,0,2
+random,100,7071,Q-learning,0,0
+random,100,7071,DQN,0,3
+random,100,7072,Always fire,0,9
+random,100,7072,Threshold rule,0,8
+random,100,7072,Hit classifier,0,2
+random,100,7072,Q-learning,0,2
+random,100,7072,DQN,1,3
+random,100,7073,Always fire,1,10
+random,100,7073,Threshold rule,0,8
+random,100,7073,Hit classifier,0,1
+random,100,7073,Q-learning,0,2
+random,100,7073,DQN,0,3
+random,100,7074,Always fire,2,14
+random,100,7074,Threshold rule,2,14
+random,100,7074,Hit classifier,1,7
+random,100,7074,Q-learning,1,2
+random,100,7074,DQN,2,9
+random,100,7075,Always fire,3,17
+random,100,7075,Threshold rule,2,14
+random,100,7075,Hit classifier,0,2
+random,100,7075,Q-learning,3,7
+random,100,7075,DQN,1,4
+random,100,7076,Always fire,2,11
+random,100,7076,Threshold rule,0,9
+random,100,7076,Hit classifier,0,0
+random,100,7076,Q-learning,0,0
+random,100,7076,DQN,0,1
+random,100,7077,Always fire,8,20
+random,100,7077,Threshold rule,7,20
+random,100,7077,Hit classifier,8,12
+random,100,7077,Q-learning,8,14
+random,100,7077,DQN,6,12
+random,100,7078,Always fire,9,23
+random,100,7078,Threshold rule,9,23
+random,100,7078,Hit classifier,5,12
+random,100,7078,Q-learning,5,13
+random,100,7078,DQN,5,13
+random,100,7079,Always fire,0,6
+random,100,7079,Threshold rule,0,6
+random,100,7079,Hit classifier,0,1
+random,100,7079,Q-learning,0,1
+random,100,7079,DQN,0,1
+random,100,7080,Always fire,1,10
+random,100,7080,Threshold rule,1,7
+random,100,7080,Hit classifier,0,2
+random,100,7080,Q-learning,1,4
+random,100,7080,DQN,0,3
+random,100,7081,Always fire,1,15
+random,100,7081,Threshold rule,1,15
+random,100,7081,Hit classifier,0,2
+random,100,7081,Q-learning,1,7
+random,100,7081,DQN,0,6
+random,100,7082,Always fire,4,13
+random,100,7082,Threshold rule,4,11
+random,100,7082,Hit classifier,4,7
+random,100,7082,Q-learning,3,6
+random,100,7082,DQN,4,6
+random,100,7083,Always fire,0,9
+random,100,7083,Threshold rule,0,9
+random,100,7083,Hit classifier,0,4
+random,100,7083,Q-learning,0,5
+random,100,7083,DQN,0,3
+random,100,7084,Always fire,4,13
+random,100,7084,Threshold rule,4,13
+random,100,7084,Hit classifier,3,6
+random,100,7084,Q-learning,2,5
+random,100,7084,DQN,2,5
+random,100,7085,Always fire,0,11
+random,100,7085,Threshold rule,0,9
+random,100,7085,Hit classifier,0,1
+random,100,7085,Q-learning,0,2
+random,100,7085,DQN,0,4
+random,100,7086,Always fire,3,12
+random,100,7086,Threshold rule,3,12
+random,100,7086,Hit classifier,2,6
+random,100,7086,Q-learning,0,2
+random,100,7086,DQN,2,5
+random,100,7087,Always fire,5,19
+random,100,7087,Threshold rule,7,18
+random,100,7087,Hit classifier,7,11
+random,100,7087,Q-learning,5,9
+random,100,7087,DQN,6,12
+random,100,7088,Always fire,0,6
+random,100,7088,Threshold rule,0,6
+random,100,7088,Hit classifier,1,2
+random,100,7088,Q-learning,0,0
+random,100,7088,DQN,1,1
+random,100,7089,Always fire,2,14
+random,100,7089,Threshold rule,2,14
+random,100,7089,Hit classifier,1,8
+random,100,7089,Q-learning,1,6
+random,100,7089,DQN,2,7
+random,100,7090,Always fire,1,5
+random,100,7090,Threshold rule,0,2
+random,100,7090,Hit classifier,0,0
+random,100,7090,Q-learning,0,0
+random,100,7090,DQN,0,0
+random,100,7091,Always fire,2,11
+random,100,7091,Threshold rule,1,7
+random,100,7091,Hit classifier,0,1
+random,100,7091,Q-learning,0,2
+random,100,7091,DQN,0,1
+random,100,7092,Always fire,1,13
+random,100,7092,Threshold rule,0,13
+random,100,7092,Hit classifier,1,6
+random,100,7092,Q-learning,0,5
+random,100,7092,DQN,0,4
+random,100,7093,Always fire,2,15
+random,100,7093,Threshold rule,2,15
+random,100,7093,Hit classifier,3,8
+random,100,7093,Q-learning,3,7
+random,100,7093,DQN,1,7
+random,100,7094,Always fire,2,11
+random,100,7094,Threshold rule,2,11
+random,100,7094,Hit classifier,1,5
+random,100,7094,Q-learning,0,3
+random,100,7094,DQN,1,5
+random,100,7095,Always fire,1,10
+random,100,7095,Threshold rule,2,9
+random,100,7095,Hit classifier,1,3
+random,100,7095,Q-learning,1,1
+random,100,7095,DQN,2,5
+random,100,7096,Always fire,1,10
+random,100,7096,Threshold rule,1,10
+random,100,7096,Hit classifier,1,3
+random,100,7096,Q-learning,1,3
+random,100,7096,DQN,1,4
+random,100,7097,Always fire,5,21
+random,100,7097,Threshold rule,5,20
+random,100,7097,Hit classifier,2,8
+random,100,7097,Q-learning,2,10
+random,100,7097,DQN,4,12
+random,100,7098,Always fire,3,11
+random,100,7098,Threshold rule,3,11
+random,100,7098,Hit classifier,2,5
+random,100,7098,Q-learning,0,3
+random,100,7098,DQN,2,4
+random,100,7099,Always fire,1,11
+random,100,7099,Threshold rule,2,8
+random,100,7099,Hit classifier,0,3
+random,100,7099,Q-learning,0,1
+random,100,7099,DQN,0,3
+random,100,7100,Always fire,6,15
+random,100,7100,Threshold rule,6,15
+random,100,7100,Hit classifier,3,8
+random,100,7100,Q-learning,4,8
+random,100,7100,DQN,2,5
+random,100,7101,Always fire,6,16
+random,100,7101,Threshold rule,6,15
+random,100,7101,Hit classifier,4,7
+random,100,7101,Q-learning,7,9
+random,100,7101,DQN,6,7
+random,100,7102,Always fire,8,20
+random,100,7102,Threshold rule,5,20
+random,100,7102,Hit classifier,3,11
+random,100,7102,Q-learning,4,10
+random,100,7102,DQN,6,13
+random,100,7103,Always fire,2,10
+random,100,7103,Threshold rule,1,7
+random,100,7103,Hit classifier,0,1
+random,100,7103,Q-learning,0,3
+random,100,7103,DQN,0,3
+random,100,7104,Always fire,1,13
+random,100,7104,Threshold rule,2,11
+random,100,7104,Hit classifier,0,5
+random,100,7104,Q-learning,1,7
+random,100,7104,DQN,0,6
+random,100,7105,Always fire,1,15
+random,100,7105,Threshold rule,0,14
+random,100,7105,Hit classifier,0,3
+random,100,7105,Q-learning,1,5
+random,100,7105,DQN,1,4
+random,100,7106,Always fire,5,16
+random,100,7106,Threshold rule,4,12
+random,100,7106,Hit classifier,3,4
+random,100,7106,Q-learning,5,8
+random,100,7106,DQN,3,7
+random,100,7107,Always fire,0,10
+random,100,7107,Threshold rule,0,10
+random,100,7107,Hit classifier,0,2
+random,100,7107,Q-learning,0,2
+random,100,7107,DQN,0,3
+random,100,7108,Always fire,1,14
+random,100,7108,Threshold rule,1,11
+random,100,7108,Hit classifier,2,5
+random,100,7108,Q-learning,0,2
+random,100,7108,DQN,1,3
+random,100,7109,Always fire,7,19
+random,100,7109,Threshold rule,4,18
+random,100,7109,Hit classifier,2,5
+random,100,7109,Q-learning,4,9
+random,100,7109,DQN,5,10
+random,100,7110,Always fire,3,11
+random,100,7110,Threshold rule,3,10
+random,100,7110,Hit classifier,1,4
+random,100,7110,Q-learning,0,0
+random,100,7110,DQN,0,4
+random,100,7111,Always fire,0,12
+random,100,7111,Threshold rule,0,9
+random,100,7111,Hit classifier,0,2
+random,100,7111,Q-learning,1,4
+random,100,7111,DQN,1,4
+random,100,7112,Always fire,4,13
+random,100,7112,Threshold rule,4,13
+random,100,7112,Hit classifier,1,5
+random,100,7112,Q-learning,1,2
+random,100,7112,DQN,2,6
+random,100,7113,Always fire,3,17
+random,100,7113,Threshold rule,3,15
+random,100,7113,Hit classifier,1,8
+random,100,7113,Q-learning,2,11
+random,100,7113,DQN,2,10
+random,100,7114,Always fire,1,18
+random,100,7114,Threshold rule,1,14
+random,100,7114,Hit classifier,0,8
+random,100,7114,Q-learning,0,10
+random,100,7114,DQN,0,9
+random,100,7115,Always fire,0,9
+random,100,7115,Threshold rule,0,7
+random,100,7115,Hit classifier,0,1
+random,100,7115,Q-learning,0,3
+random,100,7115,DQN,0,1
+random,100,7116,Always fire,2,12
+random,100,7116,Threshold rule,2,11
+random,100,7116,Hit classifier,1,3
+random,100,7116,Q-learning,1,5
+random,100,7116,DQN,1,4
+random,100,7117,Always fire,4,17
+random,100,7117,Threshold rule,6,16
+random,100,7117,Hit classifier,4,11
+random,100,7117,Q-learning,5,13
+random,100,7117,DQN,6,12
+random,100,7118,Always fire,7,15
+random,100,7118,Threshold rule,7,14
+random,100,7118,Hit classifier,5,8
+random,100,7118,Q-learning,5,8
+random,100,7118,DQN,5,8
+random,100,7119,Always fire,1,15
+random,100,7119,Threshold rule,2,11
+random,100,7119,Hit classifier,1,5
+random,100,7119,Q-learning,2,7
+random,100,7119,DQN,2,6
+random,100,7120,Always fire,2,6
+random,100,7120,Threshold rule,2,6
+random,100,7120,Hit classifier,0,3
+random,100,7120,Q-learning,0,1
+random,100,7120,DQN,0,2
+random,100,7121,Always fire,0,9
+random,100,7121,Threshold rule,0,7
+random,100,7121,Hit classifier,0,1
+random,100,7121,Q-learning,0,1
+random,100,7121,DQN,0,1
+random,100,7122,Always fire,0,11
+random,100,7122,Threshold rule,1,9
+random,100,7122,Hit classifier,0,3
+random,100,7122,Q-learning,0,0
+random,100,7122,DQN,2,4
+random,100,7123,Always fire,1,10
+random,100,7123,Threshold rule,0,9
+random,100,7123,Hit classifier,0,2
+random,100,7123,Q-learning,1,5
+random,100,7123,DQN,0,4
+random,100,7124,Always fire,1,7
+random,100,7124,Threshold rule,1,7
+random,100,7124,Hit classifier,1,4
+random,100,7124,Q-learning,0,1
+random,100,7124,DQN,2,2
+random,100,7125,Always fire,1,17
+random,100,7125,Threshold rule,1,17
+random,100,7125,Hit classifier,0,6
+random,100,7125,Q-learning,0,3
+random,100,7125,DQN,1,9
+random,100,7126,Always fire,0,16
+random,100,7126,Threshold rule,0,16
+random,100,7126,Hit classifier,2,8
+random,100,7126,Q-learning,2,10
+random,100,7126,DQN,1,6
+random,100,7127,Always fire,2,19
+random,100,7127,Threshold rule,2,17
+random,100,7127,Hit classifier,1,9
+random,100,7127,Q-learning,3,11
+random,100,7127,DQN,3,10
+random,100,7128,Always fire,4,22
+random,100,7128,Threshold rule,4,22
+random,100,7128,Hit classifier,3,14
+random,100,7128,Q-learning,3,15
+random,100,7128,DQN,3,15
+random,100,7129,Always fire,4,22
+random,100,7129,Threshold rule,3,16
+random,100,7129,Hit classifier,1,8
+random,100,7129,Q-learning,1,9
+random,100,7129,DQN,3,12
+random,100,7130,Always fire,1,10
+random,100,7130,Threshold rule,1,7
+random,100,7130,Hit classifier,0,1
+random,100,7130,Q-learning,1,4
+random,100,7130,DQN,1,3
+random,100,7131,Always fire,2,22
+random,100,7131,Threshold rule,2,21
+random,100,7131,Hit classifier,0,13
+random,100,7131,Q-learning,2,14
+random,100,7131,DQN,1,13
+random,100,7132,Always fire,3,11
+random,100,7132,Threshold rule,3,11
+random,100,7132,Hit classifier,0,3
+random,100,7132,Q-learning,2,5
+random,100,7132,DQN,1,4
+random,100,7133,Always fire,0,16
+random,100,7133,Threshold rule,1,12
+random,100,7133,Hit classifier,0,1
+random,100,7133,Q-learning,0,1
+random,100,7133,DQN,0,3
+random,100,7134,Always fire,2,14
+random,100,7134,Threshold rule,2,11
+random,100,7134,Hit classifier,1,3
+random,100,7134,Q-learning,1,2
+random,100,7134,DQN,0,3
+random,100,7135,Always fire,1,10
+random,100,7135,Threshold rule,1,9
+random,100,7135,Hit classifier,0,1
+random,100,7135,Q-learning,0,2
+random,100,7135,DQN,0,1
+random,100,7136,Always fire,5,20
+random,100,7136,Threshold rule,1,10
+random,100,7136,Hit classifier,0,0
+random,100,7136,Q-learning,0,1
+random,100,7136,DQN,1,3
+random,100,7137,Always fire,4,17
+random,100,7137,Threshold rule,5,14
+random,100,7137,Hit classifier,5,6
+random,100,7137,Q-learning,4,9
+random,100,7137,DQN,5,9
+random,100,7138,Always fire,0,9
+random,100,7138,Threshold rule,0,6
+random,100,7138,Hit classifier,0,1
+random,100,7138,Q-learning,0,1
+random,100,7138,DQN,0,0
+random,100,7139,Always fire,0,12
+random,100,7139,Threshold rule,0,12
+random,100,7139,Hit classifier,0,8
+random,100,7139,Q-learning,0,2
+random,100,7139,DQN,0,7
+random,100,7140,Always fire,0,14
+random,100,7140,Threshold rule,0,10
+random,100,7140,Hit classifier,0,1
+random,100,7140,Q-learning,0,1
+random,100,7140,DQN,0,2
+random,100,7141,Always fire,0,8
+random,100,7141,Threshold rule,0,6
+random,100,7141,Hit classifier,0,0
+random,100,7141,Q-learning,0,1
+random,100,7141,DQN,0,1
+random,100,7142,Always fire,2,17
+random,100,7142,Threshold rule,2,17
+random,100,7142,Hit classifier,3,9
+random,100,7142,Q-learning,2,6
+random,100,7142,DQN,2,10
+random,100,7143,Always fire,0,6
+random,100,7143,Threshold rule,0,5
+random,100,7143,Hit classifier,0,0
+random,100,7143,Q-learning,0,0
+random,100,7143,DQN,0,0
+random,100,7144,Always fire,6,18
+random,100,7144,Threshold rule,6,18
+random,100,7144,Hit classifier,4,12
+random,100,7144,Q-learning,3,5
+random,100,7144,DQN,3,11
+random,100,7145,Always fire,0,11
+random,100,7145,Threshold rule,0,10
+random,100,7145,Hit classifier,0,3
+random,100,7145,Q-learning,0,0
+random,100,7145,DQN,0,3
+random,100,7146,Always fire,4,10
+random,100,7146,Threshold rule,4,9
+random,100,7146,Hit classifier,1,4
+random,100,7146,Q-learning,1,2
+random,100,7146,DQN,1,3
+random,100,7147,Always fire,4,13
+random,100,7147,Threshold rule,4,11
+random,100,7147,Hit classifier,3,5
+random,100,7147,Q-learning,4,6
+random,100,7147,DQN,3,5
+random,100,7148,Always fire,2,10
+random,100,7148,Threshold rule,2,9
+random,100,7148,Hit classifier,1,4
+random,100,7148,Q-learning,1,1
+random,100,7148,DQN,2,4
+random,100,7149,Always fire,2,13
+random,100,7149,Threshold rule,2,13
+random,100,7149,Hit classifier,1,7
+random,100,7149,Q-learning,1,5
+random,100,7149,DQN,1,7
+random,100,7150,Always fire,0,11
+random,100,7150,Threshold rule,0,7
+random,100,7150,Hit classifier,0,0
+random,100,7150,Q-learning,0,1
+random,100,7150,DQN,1,1
+random,100,7151,Always fire,6,19
+random,100,7151,Threshold rule,5,14
+random,100,7151,Hit classifier,4,5
+random,100,7151,Q-learning,5,8
+random,100,7151,DQN,2,7
+random,100,7152,Always fire,3,11
+random,100,7152,Threshold rule,2,11
+random,100,7152,Hit classifier,2,3
+random,100,7152,Q-learning,0,1
+random,100,7152,DQN,1,2
+random,100,7153,Always fire,1,15
+random,100,7153,Threshold rule,1,14
+random,100,7153,Hit classifier,0,1
+random,100,7153,Q-learning,1,4
+random,100,7153,DQN,0,3
+random,100,7154,Always fire,1,11
+random,100,7154,Threshold rule,1,9
+random,100,7154,Hit classifier,0,2
+random,100,7154,Q-learning,0,2
+random,100,7154,DQN,0,3
+random,100,7155,Always fire,2,8
+random,100,7155,Threshold rule,2,8
+random,100,7155,Hit classifier,1,3
+random,100,7155,Q-learning,0,3
+random,100,7155,DQN,1,3
+random,100,7156,Always fire,7,22
+random,100,7156,Threshold rule,7,22
+random,100,7156,Hit classifier,6,15
+random,100,7156,Q-learning,7,16
+random,100,7156,DQN,9,13
+random,100,7157,Always fire,1,10
+random,100,7157,Threshold rule,1,8
+random,100,7157,Hit classifier,0,0
+random,100,7157,Q-learning,1,2
+random,100,7157,DQN,0,2
+random,100,7158,Always fire,0,6
+random,100,7158,Threshold rule,0,6
+random,100,7158,Hit classifier,0,2
+random,100,7158,Q-learning,0,1
+random,100,7158,DQN,1,2
+random,100,7159,Always fire,1,12
+random,100,7159,Threshold rule,1,12
+random,100,7159,Hit classifier,0,7
+random,100,7159,Q-learning,1,5
+random,100,7159,DQN,1,6
+random,100,7160,Always fire,2,9
+random,100,7160,Threshold rule,2,8
+random,100,7160,Hit classifier,1,3
+random,100,7160,Q-learning,1,1
+random,100,7160,DQN,2,4
+random,100,7161,Always fire,2,14
+random,100,7161,Threshold rule,1,14
+random,100,7161,Hit classifier,0,4
+random,100,7161,Q-learning,1,3
+random,100,7161,DQN,0,4
+random,100,7162,Always fire,3,7
+random,100,7162,Threshold rule,3,7
+random,100,7162,Hit classifier,0,4
+random,100,7162,Q-learning,0,1
+random,100,7162,DQN,1,2
+random,100,7163,Always fire,0,9
+random,100,7163,Threshold rule,0,8
+random,100,7163,Hit classifier,0,2
+random,100,7163,Q-learning,0,2
+random,100,7163,DQN,0,2
+random,100,7164,Always fire,3,14
+random,100,7164,Threshold rule,3,14
+random,100,7164,Hit classifier,3,6
+random,100,7164,Q-learning,2,4
+random,100,7164,DQN,3,3
+random,100,7165,Always fire,0,6
+random,100,7165,Threshold rule,0,5
+random,100,7165,Hit classifier,0,0
+random,100,7165,Q-learning,0,0
+random,100,7165,DQN,0,0
+random,100,7166,Always fire,1,10
+random,100,7166,Threshold rule,0,10
+random,100,7166,Hit classifier,0,1
+random,100,7166,Q-learning,0,1
+random,100,7166,DQN,1,2
+random,100,7167,Always fire,4,13
+random,100,7167,Threshold rule,3,12
+random,100,7167,Hit classifier,0,2
+random,100,7167,Q-learning,2,5
+random,100,7167,DQN,1,6
+random,100,7168,Always fire,0,13
+random,100,7168,Threshold rule,0,13
+random,100,7168,Hit classifier,1,7
+random,100,7168,Q-learning,1,3
+random,100,7168,DQN,1,7
+random,100,7169,Always fire,2,15
+random,100,7169,Threshold rule,3,15
+random,100,7169,Hit classifier,3,7
+random,100,7169,Q-learning,1,7
+random,100,7169,DQN,2,7
+random,100,7170,Always fire,5,18
+random,100,7170,Threshold rule,6,17
+random,100,7170,Hit classifier,5,10
+random,100,7170,Q-learning,6,11
+random,100,7170,DQN,6,9
+random,100,7171,Always fire,0,8
+random,100,7171,Threshold rule,0,7
+random,100,7171,Hit classifier,0,1
+random,100,7171,Q-learning,0,2
+random,100,7171,DQN,0,1
+random,100,7172,Always fire,1,11
+random,100,7172,Threshold rule,1,7
+random,100,7172,Hit classifier,0,0
+random,100,7172,Q-learning,1,3
+random,100,7172,DQN,0,2
+random,100,7173,Always fire,3,11
+random,100,7173,Threshold rule,3,10
+random,100,7173,Hit classifier,3,6
+random,100,7173,Q-learning,1,1
+random,100,7173,DQN,3,5
+random,100,7174,Always fire,1,11
+random,100,7174,Threshold rule,1,10
+random,100,7174,Hit classifier,0,5
+random,100,7174,Q-learning,1,4
+random,100,7174,DQN,0,2
+random,100,7175,Always fire,2,10
+random,100,7175,Threshold rule,0,5
+random,100,7175,Hit classifier,0,0
+random,100,7175,Q-learning,0,0
+random,100,7175,DQN,0,0
+random,100,7176,Always fire,1,4
+random,100,7176,Threshold rule,1,4
+random,100,7176,Hit classifier,0,1
+random,100,7176,Q-learning,0,0
+random,100,7176,DQN,0,1
+random,100,7177,Always fire,0,11
+random,100,7177,Threshold rule,1,7
+random,100,7177,Hit classifier,0,1
+random,100,7177,Q-learning,1,2
+random,100,7177,DQN,1,1
+random,100,7178,Always fire,2,13
+random,100,7178,Threshold rule,2,11
+random,100,7178,Hit classifier,2,6
+random,100,7178,Q-learning,1,7
+random,100,7178,DQN,2,6
+random,100,7179,Always fire,0,17
+random,100,7179,Threshold rule,1,16
+random,100,7179,Hit classifier,0,10
+random,100,7179,Q-learning,1,8
+random,100,7179,DQN,3,11
+random,100,7180,Always fire,2,13
+random,100,7180,Threshold rule,2,13
+random,100,7180,Hit classifier,0,2
+random,100,7180,Q-learning,1,3
+random,100,7180,DQN,0,2
+random,100,7181,Always fire,2,15
+random,100,7181,Threshold rule,2,13
+random,100,7181,Hit classifier,1,6
+random,100,7181,Q-learning,1,6
+random,100,7181,DQN,2,6
+random,100,7182,Always fire,5,15
+random,100,7182,Threshold rule,2,11
+random,100,7182,Hit classifier,1,5
+random,100,7182,Q-learning,2,6
+random,100,7182,DQN,2,5
+random,100,7183,Always fire,4,12
+random,100,7183,Threshold rule,2,6
+random,100,7183,Hit classifier,0,0
+random,100,7183,Q-learning,0,0
+random,100,7183,DQN,0,0
+random,100,7184,Always fire,2,11
+random,100,7184,Threshold rule,2,11
+random,100,7184,Hit classifier,1,4
+random,100,7184,Q-learning,1,6
+random,100,7184,DQN,1,5
+random,100,7185,Always fire,4,12
+random,100,7185,Threshold rule,5,12
+random,100,7185,Hit classifier,4,6
+random,100,7185,Q-learning,4,6
+random,100,7185,DQN,0,4
+random,100,7186,Always fire,2,10
+random,100,7186,Threshold rule,1,7
+random,100,7186,Hit classifier,0,2
+random,100,7186,Q-learning,1,4
+random,100,7186,DQN,1,3
+random,100,7187,Always fire,7,13
+random,100,7187,Threshold rule,6,12
+random,100,7187,Hit classifier,6,6
+random,100,7187,Q-learning,4,4
+random,100,7187,DQN,4,4
+random,100,7188,Always fire,1,14
+random,100,7188,Threshold rule,1,14
+random,100,7188,Hit classifier,1,8
+random,100,7188,Q-learning,1,4
+random,100,7188,DQN,2,9
+random,100,7189,Always fire,0,8
+random,100,7189,Threshold rule,1,8
+random,100,7189,Hit classifier,0,0
+random,100,7189,Q-learning,0,1
+random,100,7189,DQN,0,1
+random,100,7190,Always fire,6,18
+random,100,7190,Threshold rule,6,18
+random,100,7190,Hit classifier,6,9
+random,100,7190,Q-learning,4,6
+random,100,7190,DQN,5,8
+random,100,7191,Always fire,3,9
+random,100,7191,Threshold rule,4,8
+random,100,7191,Hit classifier,0,2
+random,100,7191,Q-learning,0,1
+random,100,7191,DQN,2,4
+random,100,7192,Always fire,10,18
+random,100,7192,Threshold rule,10,18
+random,100,7192,Hit classifier,7,12
+random,100,7192,Q-learning,7,12
+random,100,7192,DQN,9,12
+random,100,7193,Always fire,1,15
+random,100,7193,Threshold rule,1,14
+random,100,7193,Hit classifier,0,3
+random,100,7193,Q-learning,0,1
+random,100,7193,DQN,1,3
+random,100,7194,Always fire,1,13
+random,100,7194,Threshold rule,1,11
+random,100,7194,Hit classifier,1,3
+random,100,7194,Q-learning,0,1
+random,100,7194,DQN,1,4
+random,100,7195,Always fire,1,16
+random,100,7195,Threshold rule,0,14
+random,100,7195,Hit classifier,0,5
+random,100,7195,Q-learning,0,6
+random,100,7195,DQN,0,4
+random,100,7196,Always fire,3,12
+random,100,7196,Threshold rule,3,12
+random,100,7196,Hit classifier,0,1
+random,100,7196,Q-learning,1,5
+random,100,7196,DQN,2,4
+random,100,7197,Always fire,0,12
+random,100,7197,Threshold rule,1,10
+random,100,7197,Hit classifier,0,3
+random,100,7197,Q-learning,0,0
+random,100,7197,DQN,2,5
+random,100,7198,Always fire,0,16
+random,100,7198,Threshold rule,0,15
+random,100,7198,Hit classifier,0,6
+random,100,7198,Q-learning,1,5
+random,100,7198,DQN,1,5
+random,100,7199,Always fire,4,15
+random,100,7199,Threshold rule,2,9
+random,100,7199,Hit classifier,1,2
+random,100,7199,Q-learning,1,2
+random,100,7199,DQN,1,2

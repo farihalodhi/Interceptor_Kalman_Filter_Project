@@ -1,0 +1,7 @@
+Means over conditions; hits and shots are relative to always firing
+policy            hit rate  hits kept   shots
+Always fire          32.6%     100.0%  100.0%
+Threshold rule       35.8%      97.8%   89.2%
+Hit classifier       44.7%      89.2%   60.1%
+Q-learning           46.9%      84.9%   53.8%
+DQN                  47.6%      90.1%   57.6%
