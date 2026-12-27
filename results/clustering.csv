@@ -1,0 +1,16 @@
+measure,setting,value
+silhouette,k=2,0.550
+silhouette,k=3,0.578
+silhouette,k=4,0.687
+silhouette,k=5,0.653
+silhouette,k=6,0.623
+silhouette,k=7,0.518
+silhouette,k=8,0.425
+ARI train,K-Means,0.992
+ARI train,Gaussian mixture,0.976
+ARI train,Agglomerative,0.997
+ARI test,noise=15,1.000
+ARI test,noise=40,0.956
+ARI test,noise=60,0.896
+ARI test,noise=80,0.749
+ARI test,noise=100,0.548
