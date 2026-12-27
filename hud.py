@@ -12,20 +12,61 @@ from theme import (SPACE, PANEL, PANEL_LIGHT, OUTLINE, WHITE, MUTED, GOLD,
 TURRETS = (("Raw radar", "RAW", ORANGE), ("Least squares", "LSQ", GREEN),
            ("Kalman", "KALMAN", PURPLE), ("IMM", "IMM", GOLD),
            ("GRU", "GRU", CYAN), ("RL trigger", "RL", WHITE))
+PLAYER = "You"
 COLOURS = {name: colour for name, _, colour in TURRETS}
+COLOURS[PLAYER] = (170, 255, 90)
 
 # (title, what it shows, lab topic, colour)
 MODES = (("PATHS", "STRAIGHT, DIAGONAL, TURNING", "KALMAN + ML", GREEN),
          ("CITY", "DRONES ROUTE PAST BUILDINGS", "SEARCH + CSP", BLUE),
          ("BEHAVE", "THE AI NAMES THE FLIGHT", "CLUSTERING", PURPLE),
          ("EVADE", "A DRONE BRED TO SURVIVE", "GENETIC ALGO", ORANGE),
-         ("DUEL", "ACE DRONE VS THE TURRETS", "ALPHA-BETA", RED))
+         ("DUEL", "ACE DRONE VS THE TURRETS", "ALPHA-BETA", RED),
+         ("YOU VS AI", "SHOOT IT DOWN BEFORE THE AI", "CAN YOU WIN?", GOLD))
 
 HELP = (("1 - 6", "TURRETS ON / OFF"), ("TAB", "NEXT VARIANT"),
+        ("F", "WATCH ANOTHER AI"), ("CLICK", "FIRE (YOU VS AI)"),
         ("UP / DOWN", "RADAR NOISE"), ("C", "CAMERA"),
         ("ARROWS", "ORBIT"), ("P", "PAUSE"), ("M", "SOUND"),
         ("B", "GLOW"), ("F11", "FULL SCREEN"), ("F12", "SCREENSHOT"),
         ("ESC", "MENU"))
+
+
+def caption(state):
+    """One plain sentence saying what the extra marks on screen mean."""
+    mode, watched = MODES[state["mode"]][0], state.get("watched")
+    short = next((s for n, s, _ in TURRETS if n == watched), "")
+    if mode in ("PATHS", "BEHAVE", "EVADE"):
+        return (f"LINE: WHERE {short} THINKS IT IS    "
+                "GHOST: WHERE IT WILL AIM    F: NEXT AI")
+    if mode == "CITY":
+        return f"PLACES CHECKED TO FIND THIS ROUTE: {state.get('searched', 0)}"
+    if mode == "DUEL":
+        return "DRONE'S OPTIONS    GREEN: CHOSEN    RED: WOULD BE HIT"
+    return "CLICK TO FIRE.  AIM AHEAD OF THE DRONE."
+
+
+def draw_caption(surface, state):
+    width, height = surface.get_size()
+    text = caption(state)
+    box = pygame.Rect(0, 0, len(text) * 12 + 36, 34)
+    box.center = (width // 2, height - 92)
+    draw_panel(surface, box, alpha=200)
+    draw_text(surface, text, 12, WHITE, box.center, shadow=False)
+
+
+def draw_result(surface, you, rival):
+    width, height = surface.get_size()
+    title, colour = (("VICTORY", GOLD) if you > rival else
+                     ("DEFEAT", RED) if you < rival else ("DRAW", WHITE))
+    box = pygame.Rect(0, 0, 560, 250)
+    box.center = (width // 2, height // 2)
+    draw_panel(surface, box, fill=SPACE, border=colour, alpha=240)
+    draw_outlined_text(surface, title, 48, colour, (box.centerx, box.y + 66))
+    draw_text(surface, f"YOU {you}   -   BEST AI {rival}", 24, WHITE,
+              (box.centerx, box.y + 140))
+    draw_text(surface, "CLICK OR ENTER: PLAY AGAIN    ESC: MENU", 12, MUTED,
+              (box.centerx, box.bottom - 36))
 
 
 def scanlines(size):
@@ -102,7 +143,8 @@ def draw_game(surface, state):
     draw_text(surface, state["variant"].upper(), 12, WHITE, (30, 54),
               anchor="topleft")
 
-    rows = [t for t in TURRETS if t[0] in state["turrets"]]
+    rows = [t for t in TURRETS + ((PLAYER, "YOU", COLOURS[PLAYER]),)
+            if t[0] in state["turrets"]]
     if rows:
         board = pygame.Rect(width - 316, 16, 300, 40 + 26 * len(rows))
         draw_panel(surface, board, alpha=205)
@@ -141,6 +183,18 @@ def draw_game(surface, state):
     draw_text(surface, right, 12, WHITE, (width - 18, height - 31),
               anchor="midright")
 
+    draw_caption(surface, state)
+    if state.get("time_left") is not None:
+        left = int(state["time_left"] + .99)
+        draw_outlined_text(surface, f"0:{left:02d}", 32,
+                           RED if left <= 10 else WHITE, (width // 2, 40))
+    if state.get("count_in"):
+        draw_text(surface, "GET READY", 24, WHITE,
+                  (width // 2, height // 2 - 100))
+        draw_outlined_text(surface, str(int(state["count_in"] + .99)), 96,
+                           GOLD, (width // 2, height // 2), thickness=5)
+    if state.get("result"):
+        draw_result(surface, *state["result"])
     if state["paused"]:
         draw_outlined_text(surface, "PAUSED", 48, CYAN,
                            (width // 2, height // 2), thickness=4)
