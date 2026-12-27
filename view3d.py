@@ -7,9 +7,11 @@ from direct.showbase.ShowBase import ShowBase
 from panda3d.core import TextNode
 
 import scene3d
-from core import config as c, mission
+from core import config as c, firing, mission
+from core.city import SITE
 from core.csp import MAST
-from core.entities import PATTERNS
+from core.entities import PATTERNS, Turret3D
+from core.gru import GRUEstimator
 from core.simulation import Simulation
 from core.tracks import (BEHAVIOURS, ReplayDrone, TrackClusterer,
                          TrackMonitor)
@@ -17,7 +19,17 @@ from core.tracks import (BEHAVIOURS, ReplayDrone, TrackClusterer,
 COLOURS = {"Raw radar": (1, .55, .1, 1), "Least squares": (.2, 1, .5, 1),
            "Kalman": (.75, .35, 1, 1),
            "IMM": (1, .9, .2, 1),
-           "GRU": (.2, .95, 1, 1)}
+           "GRU": (.2, .95, 1, 1),
+           "RL trigger": (1, 1, 1, 1)}
+
+
+def add_rl_turret(sim):
+    """GRU aim plus the Q-learning trigger, next to the other turrets."""
+    site = sim.turrets[0].position if sim.turrets else SITE
+    sim.turrets.append(Turret3D("RL trigger", site,
+                                GRUEstimator(sim.radar.noise),
+                                firing.load_policy("qtable")))
+    return sim
 
 
 class View(ShowBase):
@@ -25,7 +37,8 @@ class View(ShowBase):
         super().__init__()
         self.disableMouse()
         # hits do not restart the round, so there is time to read the track
-        self.sim = Simulation(pattern="straight", auto_reset=False)
+        self.sim = add_rl_turret(
+            Simulation(pattern="straight", auto_reset=False))
         self.pattern = 0
         self.route = -1
         self.behaviour = -1
@@ -46,7 +59,7 @@ class View(ShowBase):
             self.aims[t.name] = self.ball(COLOURS[t.name], 5)
         scene3d.make_turret(self)
         self.barrels = {
-            t.name: scene3d.make_barrel(self, i * 9 - 9, COLOURS[t.name][:3])
+            t.name: scene3d.make_barrel(self, i * 7 - 17.5, COLOURS[t.name][:3])
             for i, t in enumerate(self.sim.turrets)}
         self.bullets = []
         self.hud = OnscreenText(pos=(-1.3, .9), scale=.05, fg=(1, 1, 1, 1),
@@ -90,10 +103,10 @@ class View(ShowBase):
 
     def use(self, sim):
         sim.auto_reset = False
-        self.sim, self.trail = sim, []
+        self.sim, self.trail = add_rl_turret(sim), []
         self.monitor.reset()
         for i, t in enumerate(sim.turrets):
-            self.barrels[t.name].setPos(*(t.position + (i * 9 - 9, 0, 24
+            self.barrels[t.name].setPos(*(t.position + (i * 7 - 17.5, 0, 24
                                         if t.position[2] == 0 else 10)))
 
     def next_behaviour(self):

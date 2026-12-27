@@ -47,6 +47,8 @@ class Simulation:
         for turret in self.turrets:
             turret.estimator.reset()
             turret.aim_point = None
+            if turret.policy is not None:
+                turret.policy.reset()
 
     def update(self, dt=c.DT):
         old_drone = self.drone.position
@@ -61,8 +63,11 @@ class Simulation:
             if (self.frames >= c.KALMAN_WARMUP_FRAMES
                     and self.drone.position[0] > 0):
                 turret.aim_point = turret.lead_point()
-                if not self.buildings or line_of_sight(
-                        turret.position, turret.aim_point, self.buildings):
+                # the policy is asked every frame, so it can watch the target
+                approved = (turret.policy is None or turret.policy.step(
+                    turret, reading, self.radar.noise))
+                if approved and (not self.buildings or line_of_sight(
+                        turret.position, turret.aim_point, self.buildings)):
                     turret.fire_at(turret.aim_point)
             for p in turret.projectiles:
                 old = p.position

@@ -68,8 +68,9 @@ class Projectile3D:
 
 
 class Turret3D:
-    def __init__(self, name, position, estimator):
+    def __init__(self, name, position, estimator, policy=None):
         self.name = name
+        self.policy = policy          # None = fire whenever reloaded
         self.position = np.array(position, dtype=float)
         self.estimator = estimator
         self.timer = 0.0
