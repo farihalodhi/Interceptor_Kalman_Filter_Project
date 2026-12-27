@@ -9,21 +9,25 @@ from panda3d.core import (CardMaker, Point2, Point3, Texture,
                           TransparencyAttrib, WindowProperties,
                           loadPrcFileData)
 
+import drama3d
 import hud
 import scene3d
+import thinking3d
 from core import config as c, evasion, firing, mission
 from core.city import SITE
 from core.csp import MAST
 from core.duel import AceDrone
 from core.entities import PATTERNS, Turret3D
+from core.estimators import RawEstimator
 from core.gru import GRUEstimator
+from core.player import Trigger, aim_along
+from core.search import search
 from core.simulation import Simulation, default_turrets
 from core.tracks import (BEHAVIOURS, ReplayDrone, TrackClusterer,
                          TrackMonitor)
 from music import Music
 from sounds import SoundFX
 from sprites import Effects, draw_reticle
-from theme import GOLD
 
 loadPrcFileData("", """
 window-title Interceptor 3D
@@ -31,12 +35,17 @@ win-size 1280 720
 audio-library-name null
 """)          # the 2D game's mixer plays the sound, not Panda3D
 
-MODE_PATHS, MODE_CITY, MODE_BEHAVE, MODE_EVADE, MODE_DUEL = range(5)
+(MODE_PATHS, MODE_CITY, MODE_BEHAVE, MODE_EVADE, MODE_DUEL,
+ MODE_YOU) = range(6)
 VARIANTS = (PATTERNS, mission.METHODS, tuple(BEHAVIOURS),
             ("genetic", "weave", "random_search"),
-            ("depth 1", "depth 2", "depth 3"))
-FIRST_VARIANT = (0, 2, 0, 0, 1)          # CITY opens on A*, DUEL on depth 2
+            ("depth 1", "depth 2", "depth 3"),
+            PATTERNS)
+FIRST_VARIANT = (0, 2, 0, 0, 1, 0)       # CITY opens on A*, DUEL on depth 2
 DEFAULT_ON = ("Kalman", "GRU", "RL trigger")
+YOU_ON = ("Kalman",)                     # one rival, to keep it a fair race
+PLAYER = hud.PLAYER
+ROUND_TIME, COUNTDOWN, SEARCH_TIME = 30.0, 3.0, 3.5
 ROUTE_COLOUR = {"bfs": (1, .83, .31), "ucs": (.31, .86, 1),
                 "astar": (.74, .47, 1)}
 
@@ -50,7 +59,9 @@ class View(ShowBase):
         self.sfx, self.music = SoundFX(), Music()
         self.music.start()
 
-        self.on = set(DEFAULT_ON)
+        self.on, self.rivals = set(DEFAULT_ON), set(YOU_ON)
+        self.focus_name = "Kalman"
+        _, _, self.grid, _ = mission.plan()
         self.variant = list(FIRST_VARIANT)
         self.mode, self.menu = MODE_PATHS, True
         self.noise, self.paused, self.help = 15, False, False
@@ -64,6 +75,9 @@ class View(ShowBase):
         self.drone, self.rotors = scene3d.make_drone(self)
         self.dots = [scene3d.make_dot(self) for _ in range(12)]
         self.base_node = self.defences = self.route_node = None
+        self.belief_node = self.branch_node = self.search_node = None
+        self.ghost = thinking3d.make_ghost(self)
+        self.drama = drama3d.Drama(self)
         self.turret_nodes, self.bullet_nodes, self.trail_node = {}, [], None
 
         self.overlay = Texture("hud")
@@ -75,6 +89,7 @@ class View(ShowBase):
                 ("space", self.toggle_pause), ("m", self.toggle_sound),
                 ("c", self.next_camera), ("b", self.toggle_glow),
                 ("h", self.toggle_help), ("f11", self.toggle_fullscreen),
+                ("f", self.next_focus), ("enter", self.play_again),
                 ("mouse1", self.click)):
             self.accept(key, action)
         self.accept("arrow_up", self.change_noise, [5])
@@ -92,12 +107,16 @@ class View(ShowBase):
             sim = mission.routed_simulation(variant, self.noise)
         else:
             sim = Simulation(self.noise, pattern=(
-                variant if self.mode == MODE_PATHS else "straight"))
+                variant if self.mode in (MODE_PATHS, MODE_YOU)
+                else "straight"))
         site = sim.turrets[0].position
         everyone = default_turrets(self.noise, site) + [Turret3D(
             "RL trigger", site, GRUEstimator(self.noise),
             firing.load_policy("qtable"))]
-        sim.turrets = [t for t in everyone if t.name in self.on]
+        sim.turrets = [t for t in everyone if t.name in self.active()]
+        if self.mode == MODE_YOU:
+            sim.turrets.append(Turret3D(PLAYER, site, RawEstimator(),
+                                        Trigger()))
         sim.auto_reset = False
         if self.mode == MODE_BEHAVE:
             sim.drone = ReplayDrone(variant)
@@ -115,15 +134,23 @@ class View(ShowBase):
         self.effects = Effects()
         self.counts = {t.name: (0, 0) for t in self.sim.turrets}
 
+        self.drama.clear()
+        self.drone.setHpr(0, 0, 0)
+        self.belief, self.clock_left, self.count_in = [], ROUND_TIME, 0.0
+        self.count_in = COUNTDOWN if self.mode == MODE_YOU else 0.0
+        self.result, self.intro = None, None
+        self.cursor(self.mode != MODE_YOU or self.menu)
         for node in [*self.turret_nodes.values(), self.base_node,
-                     self.defences, self.route_node]:
+                     self.defences, self.route_node, self.search_node]:
             if node is not None:
                 node.removeNode()
         self.base_node = scene3d.make_turret_base(self, site)
         self.turret_nodes, self.defences, self.route_node = {}, None, None
+        self.search_node = None
         count = len(self.sim.turrets)
         for i, t in enumerate(self.sim.turrets):
             node = scene3d.make_turret(self, hud.COLOURS[t.name])
+            node.setHpr(0, 0, 0)
             spread = (i - (count - 1) / 2) * min(24, 66 / max(count - 1, 1))
             node.setPos(site[0] + spread, site[1], site[2] + 24)
             node.lookAt(site[0] - 200, site[1], site[2] + 100)
@@ -138,11 +165,59 @@ class View(ShowBase):
             line = [tuple(mission.point(n)) for n in self.routes[method][0]]
             self.route_node = scene3d.polyline(self.render, line,
                                                ROUTE_COLOUR[method], 3)
+            self.route_node.hide()      # appears when the search is done
+            order = []
+            search(self.grid, mission.START, mission.GOAL, method, order)
+            self.intro = {"order": order, "shown": 0, "age": 0.0}
+            self.search_node = self.render.attachNewNode("search")
             self.defences = scene3d.make_defences(self, self.placement, MAST)
 
     def start(self, mode):
         self.mode, self.menu, self.help, self.paused = mode, False, False, False
         self.reload()
+
+    def active(self):
+        return self.rivals if self.mode == MODE_YOU else self.on
+
+    def cursor(self, visible):
+        wanted = WindowProperties()
+        wanted.setCursorHidden(not visible)
+        if hasattr(self.win, "requestProperties"):    # not offscreen
+            self.win.requestProperties(wanted)
+
+    def focus(self):
+        """The one turret whose thinking is drawn."""
+        rivals = [t for t in self.sim.turrets if t.name != PLAYER]
+        return next((t for t in rivals if t.name == self.focus_name),
+                    rivals[0] if rivals else None)
+
+    def next_focus(self):
+        names = [t.name for t in self.sim.turrets if t.name != PLAYER]
+        if not self.menu and names:
+            current = self.focus().name
+            self.focus_name = names[(names.index(current) + 1) % len(names)]
+            self.belief = []
+
+    def play_again(self):
+        if not self.menu and self.result:
+            self.reload()
+
+    def fire(self):
+        """Shoot from the player's turret at what is under the mouse."""
+        ready = not (self.menu or self.paused or self.help or self.count_in
+                     or self.result or self.drama.falling)
+        if not ready or not self.mouseWatcherNode.hasMouse():
+            return
+        near, far = Point3(), Point3()
+        self.camLens.extrude(self.mouseWatcherNode.getMouse(), near, far)
+        start = self.render.getRelativePoint(self.cam, near)
+        end = self.render.getRelativePoint(self.cam, far)
+        player = self.sim.turrets[-1]
+        target = aim_along(tuple(start), tuple(end), player.position,
+                           self.sim.drone.position, self.sim.drone.velocity)
+        if target is not None:
+            self.turret_nodes[PLAYER].lookAt(*target)
+            player.fire_at(target)
 
     def number(self, index):
         if self.menu:
@@ -150,13 +225,17 @@ class View(ShowBase):
                 self.start(index)
             return
         name = hud.TURRETS[index][0]
-        if name in self.on and len(self.on) == 1:
+        chosen = self.active()
+        if name in chosen and len(chosen) == 1:
             return                          # keep at least one turret
-        self.on ^= {name}
+        chosen ^= {name}
         self.reload()
 
     def click(self):
         if not self.mouseWatcherNode.hasMouse() or self.surface is None:
+            return
+        if self.result:
+            self.play_again()
             return
         mouse = self.mouse_position()
         size = self.surface.get_size()
@@ -165,6 +244,8 @@ class View(ShowBase):
             if rect.collidepoint(mouse):
                 self.number(i)
                 return
+        if not self.menu and self.mode == MODE_YOU:
+            self.fire()
 
     def back(self):
         if self.menu:
@@ -173,6 +254,7 @@ class View(ShowBase):
             self.help = False
         else:
             self.menu = True
+            self.cursor(True)
 
     def next_variant(self):
         if not self.menu:
@@ -220,12 +302,7 @@ class View(ShowBase):
             if self.mouseWatcherNode and self.mouseWatcherNode.isButtonDown(key):
                 self.angle += way * dt
         if not (self.paused or self.help):
-            # fixed time steps, so the viewer behaves like the experiments
-            self.accumulator += dt
-            while self.accumulator >= c.DT:
-                self.step()
-                self.accumulator -= c.DT
-            self.effects.update(dt)
+            self.advance(dt)
             for rotor in self.rotors:
                 rotor.setH(rotor, 1400 * dt)
         if self.menu:
@@ -235,10 +312,60 @@ class View(ShowBase):
         self.draw_overlay()
         return task.cont
 
+    def advance(self, dt):
+        """One screen frame of game time."""
+        rate = self.drama.time_rate()           # slow motion after a hit
+        if self.drama.update(dt, dt * rate, self.drone):
+            self.new_flight()
+        self.effects.update(dt * rate)
+        if self.intro:
+            self.spread_search(dt)
+        elif self.count_in and not self.menu:
+            self.count_in = max(0.0, self.count_in - dt)
+        elif not (self.drama.falling or self.result):
+            # fixed time steps, so the viewer behaves like the experiments
+            self.accumulator += dt * rate
+            while self.accumulator >= c.DT and not self.drama.falling:
+                self.step()
+                self.accumulator -= c.DT
+        if (self.mode == MODE_YOU and not self.menu and not self.count_in
+                and not self.result):
+            self.clock_left = max(0.0, self.clock_left - dt * rate)
+            if not self.clock_left:
+                self.finish()
+
+    def finish(self):
+        scores = {t.name: t.hits for t in self.sim.turrets}
+        you = scores.pop(PLAYER)
+        self.result = (you, max(scores.values()))
+        self.cursor(True)
+
+    def spread_search(self, dt):
+        intro, order = self.intro, self.intro["order"]
+        intro["age"] += dt
+        upto = min(len(order), int(len(order) * intro["age"] / SEARCH_TIME))
+        method = VARIANTS[MODE_CITY][self.variant[MODE_CITY]]
+        if upto > intro["shown"]:
+            thinking3d.explored(self.search_node,
+                                order[intro["shown"]:upto],
+                                ROUTE_COLOUR[method])
+            intro["shown"] = upto
+        if intro["age"] >= SEARCH_TIME + .6:
+            self.route_node.show()
+            self.search_node.hide()
+            self.checked, self.intro = len(order), None
+
+    def new_flight(self):
+        self.sim.reset_round()
+        for t in self.sim.turrets:
+            t.projectiles, t.aim_point = [], None
+        self.trail, self.belief = [], []
+        self.monitor.reset()
+
     def step(self):
         before = tuple(self.sim.drone.position)
         self.sim.update()
-        heard = set()
+        heard, was_hit = set(), False
         for t in self.sim.turrets:
             hits, shots = self.counts[t.name]
             events = [e for e, new in (("fire", t.shots > shots),
@@ -246,6 +373,9 @@ class View(ShowBase):
             self.counts[t.name] = (t.hits, t.shots)
             if self.menu:
                 continue                    # the title screen is quiet
+            if "fire" in events:
+                self.drama.flash(self.turret_nodes[t.name])
+            was_hit = was_hit or "hit" in events
             for event in events:
                 if event not in heard:
                     self.sfx.play(event, t.name)
@@ -255,12 +385,17 @@ class View(ShowBase):
                     if spot:
                         self.effects.explode(*spot, hud.COLOURS[t.name],
                                              "HIT!")
-        if self.sim.drone.is_out():
-            self.sim.reset_round()
-            self.trail = []
-            self.monitor.reset()
+        # the flight ends at the first hit, except while the AI is naming it
+        if was_hit and self.mode != MODE_BEHAVE:
+            self.drama.down(self.sim.drone.position, self.sim.drone.velocity)
+        elif self.sim.drone.is_out():
+            self.new_flight()
         else:
             self.monitor.step(self.sim.readings[-1])
+            watched = self.focus()
+            if watched is not None:
+                self.belief = (self.belief + [
+                    tuple(watched.estimator.predict_ahead(0.0))])[-70:]
 
     def move_camera(self):
         x, y, z = self.sim.drone.position
@@ -270,21 +405,53 @@ class View(ShowBase):
         elif self.camera_mode == 2 and not self.menu:        # top, like 2D
             self.camera.setPos(c.SIZE_X / 2, 300, 1350)
             self.camera.setHpr(0, -90, 0)
+        elif self.mode == MODE_DUEL and not self.menu:   # close on the drone
+            self.camera.setPos(x + 420 * math.sin(self.angle),
+                               y - 420 * math.cos(self.angle), z + 230)
+            self.camera.lookAt(x + 40, y, z)
         else:
             cx = c.SIZE_X / 2
             self.camera.setPos(cx + 1000 * math.sin(self.angle),
                                300 - 1000 * math.cos(self.angle),
                                600 if self.mode == MODE_CITY else 430)
             self.camera.lookAt(cx, 300, 80)
+        self.drama.jolt(self.camera)
+
+    def draw_thinking(self):
+        """One idea per mode: the tracker's belief, or the drone's options."""
+        for node in (self.belief_node, self.branch_node):
+            if node:
+                node.removeNode()
+        self.belief_node = self.branch_node = None
+        self.ghost.hide()
+        if self.drama.falling or self.intro:
+            return
+        if self.mode == MODE_DUEL:
+            self.branch_node = thinking3d.branches(self.render, self.sim.drone)
+        elif self.mode in (MODE_PATHS, MODE_BEHAVE, MODE_EVADE):
+            watched = self.focus()
+            colour = hud.COLOURS[watched.name]
+            if len(self.belief) > 1:
+                self.belief_node = scene3d.polyline(
+                    self.render, self.belief, scene3d.rgb(colour), 3)
+            if watched.aim_point is not None and not self.menu:
+                thinking3d.tint(self.ghost, colour)
+                self.ghost.setPos(*watched.aim_point)
+                vx, vy, _ = self.sim.drone.velocity
+                self.ghost.setH(math.degrees(math.atan2(vy, vx)))
+                self.ghost.show()
 
     def draw_world(self):
         sim = self.sim
         here = tuple(sim.drone.position)
-        self.drone.setPos(*here)
-        vx, vy, _ = sim.drone.velocity
-        self.drone.setH(math.degrees(math.atan2(vy, vx)))
+        if not self.drama.falling:
+            self.drone.setPos(*here)
+            vx, vy, _ = sim.drone.velocity
+            self.drone.setH(math.degrees(math.atan2(vy, vx)))
+        self.draw_thinking()
 
-        if not (self.paused or self.help):
+        if not (self.paused or self.help or self.drama.falling or self.intro
+                or self.count_in or self.result):
             self.trail = (self.trail + [here])[-70:]
         if self.trail_node:
             self.trail_node.removeNode()
@@ -294,7 +461,7 @@ class View(ShowBase):
                                                (1, .32, .36), 3)
         readings = sim.readings[-len(self.dots):]
         for i, dot in enumerate(self.dots):
-            if i < len(readings):
+            if i < len(readings) and self.mode != MODE_DUEL:
                 dot.setPos(*readings[i])
                 dot.show()
             else:
@@ -304,9 +471,9 @@ class View(ShowBase):
             node.removeNode()
         self.bullet_nodes = []
         for t in sim.turrets:
-            if t.aim_point is not None:
+            if t.aim_point is not None and t.name != PLAYER:
                 self.turret_nodes[t.name].lookAt(*t.aim_point)
-            for p in t.projectiles:
+            for p in t.projectiles if not self.drama.falling else ():
                 node = scene3d.make_bullet(self, hud.COLOURS[t.name])
                 node.setPos(*p.position)
                 self.bullet_nodes.append(node)
@@ -342,7 +509,13 @@ class View(ShowBase):
                 "noise": self.noise, "paused": self.paused,
                 "muted": self.sfx.muted, "help": self.help,
                 "turrets": {t.name: (t.hits, t.shots)
-                            for t in self.sim.turrets}}
+                            for t in self.sim.turrets},
+                "watched": (self.focus().name if self.focus() else None),
+                "searched": (self.intro["shown"] if self.intro else
+                             getattr(self, "checked", 0)),
+                "count_in": self.count_in, "result": self.result,
+                "time_left": (self.clock_left if self.mode == MODE_YOU
+                              else None)}
 
     def make_hud_card(self, size):
         """Full-window card. The texture has power-of-two sides, which every
@@ -372,11 +545,18 @@ class View(ShowBase):
         if self.menu:
             hud.draw_menu(self.surface, self.mouse_position())
         else:
-            for t in self.sim.turrets:                # where each one aims
-                spot = t.aim_point is not None and self.to_screen(t.aim_point)
+            now = self.clock.getFrameTime()
+            watched = self.focus()
+            if (self.mode in (MODE_PATHS, MODE_BEHAVE, MODE_EVADE)
+                    and watched.aim_point is not None
+                    and not self.drama.falling):
+                spot = self.to_screen(watched.aim_point)
                 if spot:
-                    draw_reticle(self.surface, *spot, self.clock.getFrameTime(),
-                                 hud.COLOURS.get(t.name, GOLD))
+                    draw_reticle(self.surface, *spot, now,
+                                 hud.COLOURS[watched.name])
+            if self.mode == MODE_YOU and not (self.result or self.help):
+                draw_reticle(self.surface, *self.mouse_position(), 0.0,
+                             hud.COLOURS[PLAYER])
             self.effects.draw(self.surface)
             hud.draw_game(self.surface, self.state())
         self.surface.blit(self.lines, (0, 0))

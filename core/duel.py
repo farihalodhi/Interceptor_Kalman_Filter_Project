@@ -60,16 +60,17 @@ class Search:
         """bullets: tuples (x, y, z, vx, vy, vz). Returns (move, value)."""
         state = tuple((b, math.inf) for b in bullets)
         best, value = 0, math.inf
+        self.root = []               # per move; above the best = lower bound
         for move in range(len(MANOEUVRES)):
             score = self.after_move(position, flip, state, move, 1,
                                     -math.inf, value)
+            self.root.append(score)
             if score < value:
                 best, value = move, score
         return best, value
 
-    def after_move(self, position, flip, bullets, move, depth, alpha, beta):
-        """The drone flies `move`; returns the value of what follows."""
-        self.nodes += 1
+    def advance(self, position, flip, move):
+        """Where one manoeuvre ends, with its velocity and wall bounces."""
         duration = PLY * c.DT
         velocity = list(velocity_of(move, flip, self.speed))
         flip = list(flip)
@@ -79,6 +80,13 @@ class Search:
                 velocity[axis] *= -1
                 flip[axis - 1] *= -1
         moved = tuple(position[i] + velocity[i] * duration for i in range(3))
+        return moved, velocity, flip
+
+    def after_move(self, position, flip, bullets, move, depth, alpha, beta):
+        """The drone flies `move`; returns the value of what follows."""
+        self.nodes += 1
+        duration = PLY * c.DT
+        moved, velocity, flip = self.advance(position, flip, move)
         flown = []
         for bullet, miss in bullets:
             miss = min(miss, closest(bullet, position, velocity, duration))

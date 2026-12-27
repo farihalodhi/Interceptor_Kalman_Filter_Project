@@ -65,7 +65,7 @@ class Grid:
         return CELL * math.dist(a, b) * (1 + self.danger * self.exposure[b])
 
 
-def search(grid, start, goal, method="astar"):
+def search(grid, start, goal, method="astar", order=None):
     """Returns (path, cost, nodes expanded). path is None if unreachable."""
     if method not in ("bfs", "ucs", "astar"):
         raise ValueError(method)
@@ -81,6 +81,8 @@ def search(grid, start, goal, method="astar"):
         if node in done:
             continue
         done.add(node)
+        if order is not None:
+            order.append(node)           # for showing the search spread
         if node == goal:
             path = []
             while node is not None:
