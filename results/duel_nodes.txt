@@ -1,0 +1,4 @@
+depth      minimax  alpha-beta   saved
+1                5           5      0%
+2              130          65     50%
+3             3255         531     84%

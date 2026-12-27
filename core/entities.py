@@ -40,6 +40,9 @@ class Drone3D:
             self.turned = True
         self.position = self.position + self.velocity * dt
 
+    def see(self, bullets):
+        """Bullets in the air. Only drones that dodge look at them."""
+
     def is_out(self):
         x, y, z = self.position
         return (x > c.SIZE_X + c.DRONE_RADIUS or not 0 <= y <= c.SIZE_Y
