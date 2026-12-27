@@ -7,7 +7,7 @@ from direct.showbase.ShowBase import ShowBase
 from panda3d.core import TextNode
 
 import scene3d
-from core import config as c, firing, mission
+from core import config as c, evasion, firing, mission
 from core.city import SITE
 from core.csp import MAST
 from core.entities import PATTERNS, Turret3D
@@ -42,6 +42,7 @@ class View(ShowBase):
         self.pattern = 0
         self.route = -1
         self.behaviour = -1
+        self.evader = -1
         self.clusterer = TrackClusterer()
         self.monitor = TrackMonitor(self.sim.radar.noise)
         _, placement, _, routes = mission.plan()
@@ -68,6 +69,7 @@ class View(ShowBase):
         self.accept("t", self.next_pattern)
         self.accept("r", self.next_route)
         self.accept("v", self.next_behaviour)
+        self.accept("g", self.next_evader)
         colours = {"bfs": (1, .9, .2), "ucs": (.2, 1, .9), "astar": (1, .3, .9)}
         for i, m in enumerate(mission.METHODS):
             line = [tuple(mission.point(n) + (0, 0, i * 3)) for n in routes[m][0]]
@@ -113,6 +115,14 @@ class View(ShowBase):
         self.behaviour = (self.behaviour + 1) % len(BEHAVIOURS)
         sim = Simulation()
         sim.drone = ReplayDrone(list(BEHAVIOURS)[self.behaviour])
+        self.use(sim)
+
+    def next_evader(self):
+        names = ("genetic", "weave", "random_search")
+        self.evader = (self.evader + 1) % len(names)
+        sim = Simulation()
+        sim.drone = evasion.EvasiveDrone(
+            evasion.load_plan(names[self.evader]), names[self.evader])
         self.use(sim)
 
     def next_pattern(self):
@@ -197,7 +207,7 @@ class View(ShowBase):
         row = self.monitor.features()
         kind = "observing..." if row is None else self.clusterer.classify(row)
         self.hud.setText(f"Path: {sim.drone.pattern}\nBehaviour: {kind}\n{score}\n"
-                         "Arrows orbit | T path | R route | V behaviour | C camera | B glow | Space pause | F12 screenshot")
+                         "Arrows orbit | T path | R route | V behaviour | G evasion | C camera | B glow | Space pause | F12 screenshot")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,11 @@
+method,setting,seed,hits_per_crossing
+genetic,mutation=0.03,0,0.140
+genetic,mutation=0.1,0,0.100
+genetic,mutation=0.25,0,0.160
+genetic,mutation=0.1,1,0.060
+genetic,mutation=0.1,2,0.120
+genetic,mutation=0.1,3,0.080
+genetic,mutation=0.1,4,0.040
+random_search,,0,0.440
+weave,"(60, 0.4, 3)",0,0.380
+straight,,0,6.540
