@@ -14,7 +14,8 @@ from core.simulation import Simulation
 
 COLOURS = {"Raw radar": (1, .55, .1, 1), "Least squares": (.2, 1, .5, 1),
            "Kalman": (.75, .35, 1, 1),
-           "IMM": (1, .9, .2, 1)}
+           "IMM": (1, .9, .2, 1),
+           "GRU": (.2, .95, 1, 1)}
 
 
 class View(ShowBase):
