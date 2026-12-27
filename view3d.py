@@ -11,6 +11,8 @@ from core import config as c, mission
 from core.csp import MAST
 from core.entities import PATTERNS
 from core.simulation import Simulation
+from core.tracks import (BEHAVIOURS, ReplayDrone, TrackClusterer,
+                         TrackMonitor)
 
 COLOURS = {"Raw radar": (1, .55, .1, 1), "Least squares": (.2, 1, .5, 1),
            "Kalman": (.75, .35, 1, 1),
@@ -22,9 +24,13 @@ class View(ShowBase):
     def __init__(self):
         super().__init__()
         self.disableMouse()
-        self.sim = Simulation(pattern="straight")
+        # hits do not restart the round, so there is time to read the track
+        self.sim = Simulation(pattern="straight", auto_reset=False)
         self.pattern = 0
         self.route = -1
+        self.behaviour = -1
+        self.clusterer = TrackClusterer()
+        self.monitor = TrackMonitor(self.sim.radar.noise)
         _, placement, _, routes = mission.plan()
         self.placement, self.routes = placement, routes
         self.accumulator = 0.0
@@ -48,6 +54,7 @@ class View(ShowBase):
         self.accept("space", self.toggle_pause)
         self.accept("t", self.next_pattern)
         self.accept("r", self.next_route)
+        self.accept("v", self.next_behaviour)
         colours = {"bfs": (1, .9, .2), "ucs": (.2, 1, .9), "astar": (1, .3, .9)}
         for i, m in enumerate(mission.METHODS):
             line = [tuple(mission.point(n) + (0, 0, i * 3)) for n in routes[m][0]]
@@ -82,10 +89,18 @@ class View(ShowBase):
         self.use(mission.routed_simulation(mission.METHODS[self.route]))
 
     def use(self, sim):
+        sim.auto_reset = False
         self.sim, self.trail = sim, []
+        self.monitor.reset()
         for i, t in enumerate(sim.turrets):
             self.barrels[t.name].setPos(*(t.position + (i * 9 - 9, 0, 24
                                         if t.position[2] == 0 else 10)))
+
+    def next_behaviour(self):
+        self.behaviour = (self.behaviour + 1) % len(BEHAVIOURS)
+        sim = Simulation()
+        sim.drone = ReplayDrone(list(BEHAVIOURS)[self.behaviour])
+        self.use(sim)
 
     def next_pattern(self):
         self.pattern = (self.pattern + 1) % len(PATTERNS)
@@ -101,6 +116,12 @@ class View(ShowBase):
             self.accumulator += min(dt, .25)
             while self.accumulator >= c.DT:
                 self.sim.update()
+                if self.sim.drone.is_out():
+                    self.sim.reset_round()
+                    self.trail = []
+                    self.monitor.reset()
+                else:
+                    self.monitor.step(self.sim.readings[-1])
                 self.accumulator -= c.DT
         self.draw()
         self.move_camera()
@@ -160,8 +181,10 @@ class View(ShowBase):
                 self.bullets.append(node)
         score = "\n".join(f"{t.name}: {t.hits}/{t.shots} ({t.hit_rate():.0f}%)"
                           for t in sim.turrets)
-        self.hud.setText(f"Path: {sim.drone.pattern}\n{score}\n"
-                         "Arrows orbit | T path | R route | C camera | B glow | Space pause | F12 screenshot")
+        row = self.monitor.features()
+        kind = "observing..." if row is None else self.clusterer.classify(row)
+        self.hud.setText(f"Path: {sim.drone.pattern}\nBehaviour: {kind}\n{score}\n"
+                         "Arrows orbit | T path | R route | V behaviour | C camera | B glow | Space pause | F12 screenshot")
 
 
 if __name__ == "__main__":

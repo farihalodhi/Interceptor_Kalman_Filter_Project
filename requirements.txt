@@ -3,3 +3,4 @@ numpy
 matplotlib
 panda3d==1.10.16
 torch
+scikit-learn
