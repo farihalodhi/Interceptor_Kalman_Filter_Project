@@ -19,6 +19,7 @@ def main():
     with open("results/results3d.csv", "w", newline="") as f:
         out = csv.writer(f)
         out.writerow(["pattern", "noise", "seed", "turret", "hits", "shots"])
+        rates = {}
         for pattern in PATTERNS:
             for noise in NOISE_LEVELS:
                 totals = {}
@@ -27,9 +28,15 @@ def main():
                         out.writerow([pattern, noise, seed, name, hits, shots])
                         h, s = totals.get(name, (0, 0))
                         totals[name] = (h + hits, s + shots)
+                for name, (h, s) in totals.items():
+                    rates.setdefault(name, []).append(100 * h / max(s, 1))
                 print(pattern, noise, "  ".join(
                     f"{n}: {100 * h / max(s, 1):.1f}%"
                     for n, (h, s) in totals.items()))
+
+        print("\nMean over all conditions")
+        for name, values in rates.items():
+            print(f"  {name}: {sum(values) / len(values):.1f}%")
 
 
 if __name__ == "__main__":

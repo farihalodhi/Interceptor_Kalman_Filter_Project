@@ -7,6 +7,7 @@ from core.search import line_of_sight
 from core.entities import Drone3D, Radar3D, Turret3D
 from core.estimators import (KalmanFilter3D, LeastSquaresEstimator,
                              RawEstimator)
+from core.gru import GRUEstimator
 from core.imm import IMMEstimator
 
 
@@ -15,7 +16,8 @@ def default_turrets(noise, site=SITE):
     return [Turret3D("Raw radar", site, RawEstimator()),
             Turret3D("Least squares", site, LeastSquaresEstimator(c.LS_WINDOW)),
             Turret3D("Kalman", site, KalmanFilter3D(noise, c.KALMAN_ACCEL)),
-            Turret3D("IMM", site, IMMEstimator(noise, **c.IMM_PARAMS))]
+            Turret3D("IMM", site, IMMEstimator(noise, **c.IMM_PARAMS)),
+            Turret3D("GRU", site, GRUEstimator(noise))]
 
 
 def segment_hit(a0, a1, b0, b1, radius):

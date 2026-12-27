@@ -3,7 +3,8 @@ __pycache__/
 .venv/
 .idea/
 .DS_Store
-scores.json__pycache__/
+scores.json
+__pycache__/
 .pytest_cache/
 .coverage
 htmlcov/

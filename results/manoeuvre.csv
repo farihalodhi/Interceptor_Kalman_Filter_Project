@@ -1,0 +1,21 @@
+noise,tracker,mean_miss_px
+15,Least squares,70.48
+15,Kalman,43.02
+15,IMM,40.57
+15,GRU,30.50
+40,Least squares,81.05
+40,Kalman,65.46
+40,IMM,62.47
+40,GRU,44.46
+60,Least squares,89.98
+60,Kalman,78.68
+60,IMM,75.78
+60,GRU,53.95
+80,Least squares,99.23
+80,Kalman,89.39
+80,IMM,86.88
+80,GRU,62.37
+100,Least squares,108.73
+100,Kalman,98.36
+100,IMM,96.35
+100,GRU,70.06
