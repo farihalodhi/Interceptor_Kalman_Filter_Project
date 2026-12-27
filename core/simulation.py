@@ -52,6 +52,7 @@ class Simulation:
 
     def update(self, dt=c.DT):
         old_drone = self.drone.position
+        self.drone.see([p for t in self.turrets for p in t.projectiles])
         self.drone.update(dt)
         reading = self.radar.measure(self.drone)
         self.readings = (self.readings + [reading])[-30:]

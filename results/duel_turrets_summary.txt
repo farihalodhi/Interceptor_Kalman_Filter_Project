@@ -1,0 +1,6 @@
+Hits per crossing, reaction delay 0.75 s
+turret             depth 1   depth 3
+Least squares         0.82      0.00
+IMM                   1.40      0.02
+GRU                   1.75      0.01
+RL trigger            1.61      0.00

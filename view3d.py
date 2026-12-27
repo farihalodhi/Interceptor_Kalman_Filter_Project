@@ -10,6 +10,7 @@ import scene3d
 from core import config as c, evasion, firing, mission
 from core.city import SITE
 from core.csp import MAST
+from core.duel import AceDrone
 from core.entities import PATTERNS, Turret3D
 from core.gru import GRUEstimator
 from core.simulation import Simulation
@@ -70,6 +71,7 @@ class View(ShowBase):
         self.accept("r", self.next_route)
         self.accept("v", self.next_behaviour)
         self.accept("g", self.next_evader)
+        self.accept("h", self.ace)
         colours = {"bfs": (1, .9, .2), "ucs": (.2, 1, .9), "astar": (1, .3, .9)}
         for i, m in enumerate(mission.METHODS):
             line = [tuple(mission.point(n) + (0, 0, i * 3)) for n in routes[m][0]]
@@ -123,6 +125,12 @@ class View(ShowBase):
         sim = Simulation()
         sim.drone = evasion.EvasiveDrone(
             evasion.load_plan(names[self.evader]), names[self.evader])
+        self.use(sim)
+
+    def ace(self):
+        """The minimax drone; depth 2 keeps the frame rate smooth."""
+        sim = Simulation()
+        sim.drone = AceDrone(SITE, depth=2)
         self.use(sim)
 
     def next_pattern(self):
@@ -207,7 +215,7 @@ class View(ShowBase):
         row = self.monitor.features()
         kind = "observing..." if row is None else self.clusterer.classify(row)
         self.hud.setText(f"Path: {sim.drone.pattern}\nBehaviour: {kind}\n{score}\n"
-                         "Arrows orbit | T path | R route | V behaviour | G evasion | C camera | B glow | Space pause | F12 screenshot")
+                         "Arrows orbit | T path | R route | V behaviour | G evasion | H ace | C camera | B glow | Space pause | F12 screenshot")
 
 
 if __name__ == "__main__":
