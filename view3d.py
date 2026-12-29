@@ -75,7 +75,7 @@ class View(ShowBase):
         self.clusterer = TrackClusterer()
         self.effects = Effects()
 
-        self.towers = scene3d.build_world(self)
+        self.towers, self.outer = scene3d.build_world(self)
         self.filters, self.glow = CommonFilters(self.win, self.cam), False
         self.drone, self.rotors = scene3d.make_drone(self)
         self.dots = [scene3d.make_dot(self) for _ in range(12)]
@@ -162,9 +162,13 @@ class View(ShowBase):
             self.turret_nodes[t.name] = node
         if self.mode == MODE_CITY:
             self.towers.show()
-            self.towers.setSz(.3)           # low blocks, so it reads as a map
+            for group in (self.towers, self.outer):
+                group.setSz(.3)             # low blocks, so it reads as a map
+                group.setColorScale(1.6, 1.6, 1.7, 1)
         else:
             self.towers.hide()                  # open sky around the action
+            self.outer.setSz(1)
+            self.outer.clearColorScale()
         if self.mode == MODE_CITY:
             # only the route being flown, so the city stays readable
             method = VARIANTS[MODE_CITY][self.variant[MODE_CITY]]
@@ -458,12 +462,12 @@ class View(ShowBase):
             city = self.mode == MODE_CITY and not self.menu
             cx = c.SIZE_X / 2
             # CITY looks down steeply, like a map
-            far, high = (620, 1500) if city else (1000, 430)
+            far, high = (620, 1500) if city else (1020, 290)
             if city:
                 cx -= 40
             self.camera.setPos(cx + far * math.sin(self.angle),
                                300 - far * math.cos(self.angle), high)
-            self.camera.lookAt(cx, 300 if not city else 330, 20)
+            self.camera.lookAt(cx, 330 if city else 300, 20 if city else 105)
         self.drama.jolt(self.camera)
 
     def draw_thinking(self):
