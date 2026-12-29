@@ -64,6 +64,8 @@ def test_leading_the_target_with_the_mouse_hits(pattern):
 
 def test_every_mode_has_a_plain_caption():
     for mode in range(len(hud.MODES)):
-        text = hud.caption({"mode": mode, "watched": "Kalman",
-                            "searched": 10})
-        assert text and len(text) * 12 + 36 <= 1280
+        for variant in hud.LABELS:
+            story, key = hud.captions({"mode": mode, "watched": "Kalman",
+                                       "variant": variant})
+            assert story and key
+            assert max(len(story), len(key)) * hud.TEXT + 36 <= 960

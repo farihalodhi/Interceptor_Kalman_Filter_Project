@@ -62,6 +62,7 @@ class View(ShowBase):
         self.on, self.rivals = set(DEFAULT_ON), set(YOU_ON)
         self.focus_name = "Kalman"
         _, _, self.grid, _ = mission.plan()
+        self.route_facts = mission.route_facts()
         self.variant = list(FIRST_VARIANT)
         self.mode, self.menu = MODE_PATHS, True
         self.noise, self.paused, self.help = 15, False, False
@@ -163,14 +164,18 @@ class View(ShowBase):
             # only the route being flown, so the city stays readable
             method = VARIANTS[MODE_CITY][self.variant[MODE_CITY]]
             line = [tuple(mission.point(n)) for n in self.routes[method][0]]
-            self.route_node = scene3d.polyline(self.render, line,
-                                               ROUTE_COLOUR[method], 3)
+            self.route_node = scene3d.thick_line(self, line,
+                                                 ROUTE_COLOUR[method])
             self.route_node.hide()      # appears when the search is done
             order = []
             search(self.grid, mission.START, mission.GOAL, method, order)
             self.intro = {"order": order, "shown": 0, "age": 0.0}
             self.search_node = self.render.attachNewNode("search")
             self.defences = scene3d.make_defences(self, self.placement, MAST)
+            for node, colour in ((mission.START, (.35, 1, .5)),
+                                 (mission.GOAL, (1, .3, .35))):
+                scene3d.make_flag(self, self.defences, mission.point(node),
+                                  colour)
 
     def start(self, mode):
         self.mode, self.menu, self.help, self.paused = mode, False, False, False
@@ -238,6 +243,13 @@ class View(ShowBase):
             self.play_again()
             return
         mouse = self.mouse_position()
+        if not self.menu:
+            labels = [hud.LABELS[v] for v in VARIANTS[self.mode]]
+            for i, rect in enumerate(hud.variant_rects(labels)):
+                if rect.collidepoint(mouse):
+                    self.variant[self.mode] = i
+                    self.reload()
+                    return
         size = self.surface.get_size()
         rects = hud.card_rects(size) if self.menu else hud.toggle_rects(size)
         for i, rect in enumerate(rects):
@@ -353,7 +365,7 @@ class View(ShowBase):
         if intro["age"] >= SEARCH_TIME + .6:
             self.route_node.show()
             self.search_node.hide()
-            self.checked, self.intro = len(order), None
+            self.intro = None
 
     def new_flight(self):
         self.sim.reset_round()
@@ -410,11 +422,14 @@ class View(ShowBase):
                                y - 420 * math.cos(self.angle), z + 230)
             self.camera.lookAt(x + 40, y, z)
         else:
+            city = self.mode == MODE_CITY and not self.menu
             cx = c.SIZE_X / 2
-            self.camera.setPos(cx + 1000 * math.sin(self.angle),
-                               300 - 1000 * math.cos(self.angle),
-                               600 if self.mode == MODE_CITY else 430)
-            self.camera.lookAt(cx, 300, 80)
+            # CITY stands further back so the panels do not cover the route
+            far, high = (1420, 940) if city else (1000, 430)
+            self.camera.setPos(cx + far * math.sin(self.angle),
+                               300 - far * math.cos(self.angle), high)
+            self.camera.lookAt(cx - (140 if city else 0), 300,
+                               80 if city else 20)
         self.drama.jolt(self.camera)
 
     def draw_thinking(self):
@@ -504,15 +519,15 @@ class View(ShowBase):
             behaviour = ("observing..." if row is None
                          else self.clusterer.classify(row))
         return {"mode": self.mode, "behaviour": behaviour,
-                "variant": VARIANTS[self.mode][self.variant[self.mode]]
-                .replace("_", " ").replace("astar", "A*"),
+                "variant": VARIANTS[self.mode][self.variant[self.mode]],
+                "variants": VARIANTS[self.mode],
+                "routes": (self.route_facts
+                           if self.mode == MODE_CITY else None),
                 "noise": self.noise, "paused": self.paused,
                 "muted": self.sfx.muted, "help": self.help,
                 "turrets": {t.name: (t.hits, t.shots)
                             for t in self.sim.turrets},
                 "watched": (self.focus().name if self.focus() else None),
-                "searched": (self.intro["shown"] if self.intro else
-                             getattr(self, "checked", 0)),
                 "count_in": self.count_in, "result": self.result,
                 "time_left": (self.clock_left if self.mode == MODE_YOU
                               else None)}
@@ -533,10 +548,38 @@ class View(ShowBase):
         self.hud_node.setTransparency(TransparencyAttrib.MAlpha)
         self.hud_node.setTexture(self.overlay)
 
+    def world_labels(self):
+        """Name tags for the things on the ground."""
+        if self.mode == MODE_CITY:
+            points = [(mission.point(mission.START), "START", (90, 255, 130)),
+                      (mission.point(mission.GOAL), "GOAL", (255, 90, 100))]
+            points = [((*p[:2], 75), text, col) for p, text, col in points]
+            for name, (x, y) in self.placement.items():
+                if name == "Radar":
+                    points.append(((x, y, MAST + 12), "RADAR", (80, 220, 255)))
+                else:
+                    # under the platform for T1, so RADAR stays readable
+                    z = MAST - 50 if name == "T1" else MAST + 30
+                    points.append(((x, y, z), "GUN SITE", (255, 210, 80)))
+        else:
+            sim_site = self.base_node.getPos()
+            points = [((sim_site[0], sim_site[1] - 45, sim_site[2]), "GUNS",
+                       (190, 120, 255))]
+        if not self.drama.falling:
+            x, y, z = self.sim.drone.position
+            points.append(((x, y, z + 22), "DRONE", (255, 90, 100)))
+        labels = []
+        for place, text, colour in points:
+            spot = self.to_screen(place)
+            if spot:
+                labels.append((*spot, text, colour))
+        return labels
+
     def draw_overlay(self):
-        size = (self.win.getXSize(), self.win.getYSize())
-        if min(size) < 1:
+        window = (self.win.getXSize(), self.win.getYSize())
+        if min(window) < 1:
             return                                    # minimised
+        size = hud.layout_size(window)
         if self.surface is None or self.surface.get_size() != size:
             self.surface = pygame.Surface(size, pygame.SRCALPHA)
             self.lines = hud.scanlines(size)
@@ -558,6 +601,7 @@ class View(ShowBase):
                 draw_reticle(self.surface, *self.mouse_position(), 0.0,
                              hud.COLOURS[PLAYER])
             self.effects.draw(self.surface)
+            hud.draw_labels(self.surface, self.world_labels())
             hud.draw_game(self.surface, self.state())
         self.surface.blit(self.lines, (0, 0))
         self.padded.fill((0, 0, 0, 0))
