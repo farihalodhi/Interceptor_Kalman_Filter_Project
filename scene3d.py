@@ -3,15 +3,12 @@ import math
 import random
 
 from direct.filter.CommonFilters import CommonFilters  # noqa: F401
-from panda3d.core import (AmbientLight, DirectionalLight, Fog, Geom,
-                          GeomNode, GeomPoints, GeomVertexData,
-                          GeomVertexFormat, GeomVertexWriter, LineSegs,
-                          PNMImage, SamplerState, Texture, TextureStage)
+from panda3d.core import AmbientLight, DirectionalLight, Fog, LineSegs
 
+import cityscape
 from core import city, config as c
 from theme import CYAN, GOLD, OUTLINE, PURPLE, RED, VISOR, WHITE
 
-SKY = (.035, .045, .10)
 
 
 def rgb(colour):
@@ -54,82 +51,19 @@ def polyline(parent, points, colour, thickness=2):
     return node
 
 
-def window_texture(seed):
-    """Dark towers with only a few lit windows, so the action stands out."""
-    rng = random.Random(seed)
-    image = PNMImage(64, 64)
-    image.fill(.07, .08, .17)
-    for wx in range(4, 60, 10):
-        for wy in range(4, 60, 10):
-            lit = rng.random()
-            colour = ((.85, .68, .30) if lit < .10 else
-                      (.22, .55, .70) if lit < .15 else (.10, .12, .24))
-            for x in range(wx, wx + 5):
-                for y in range(wy, wy + 6):
-                    image.setXel(x, y, *colour)
-    texture = Texture()
-    texture.load(image)
-    texture.setMagfilter(SamplerState.FT_nearest)
-    texture.setMinfilter(SamplerState.FT_linear_mipmap_linear)
-    return texture
-
-
-def stars(parent, count=420, seed=3):
-    """The 2D game's star field, wrapped around the city."""
-    rng = random.Random(seed)
-    data = GeomVertexData("stars", GeomVertexFormat.getV3c4(), Geom.UHStatic)
-    vertex = GeomVertexWriter(data, "vertex")
-    colour = GeomVertexWriter(data, "color")
-    points = GeomPoints(Geom.UHStatic)
-    for i in range(count):
-        angle, lift = rng.uniform(0, 2 * math.pi), rng.uniform(.02, .9)
-        flat = math.cos(lift) * 3200
-        vertex.addData3(450 + flat * math.cos(angle),
-                        300 + flat * math.sin(angle), math.sin(lift) * 2200)
-        level = rng.uniform(.4, 1)
-        colour.addData4(level * .85, level * .9, level, 1)
-        points.addVertex(i)
-    geom = Geom(data)
-    geom.addPrimitive(points)
-    node = GeomNode("stars")
-    node.addGeom(geom)
-    path = parent.attachNewNode(node)
-    path.setRenderModeThickness(2)
-    path.setLightOff(1)
-    path.setFogOff(1)
-    return path
-
-
 def build_world(base):
-    base.setBackgroundColor(*SKY, 1)
+    """Returns the (arena, outer) tower groups so a mode can hide or flatten
+    them."""
+    base.setBackgroundColor(*cityscape.ZENITH, 1)
     world = base.render.attachNewNode("world")
-    stars(world)
-    box(base.loader, world, (3000, 2400, 2), (450, 700, -2), (.04, .05, .10))
-
-    grid = (.13, .19, .42)
-    for x in range(-300, 1201, int(city.BLOCK)):
-        polyline(world, [(x, 0, 0), (x, 975, 0)], grid, 1)
-    for y in range(0, 976, int(city.BLOCK)):
-        polyline(world, [(-300, y, 0), (1200, y, 0)], grid, 1)
+    cityscape.sky(world)
+    cityscape.horizon(world)
+    cityscape.ground(world)
     for radius in (150, 300, 450):          # radar rings round the turrets
         polyline(world, [(city.SITE[0] + radius * math.cos(a / 30 * math.pi),
                           city.SITE[1] + radius * math.sin(a / 30 * math.pi), 1)
-                         for a in range(61)], (.16, .42, .62))
-
-    textures = [window_texture(i) for i in range(5)]
-    towers = world.attachNewNode("arena-towers")
-    for i, b in enumerate(city.generate()):
-        # towers inside the arena are only drawn when they matter (CITY mode)
-        inside = b.y < c.SIZE_Y and b.x + b.width > 0 and b.x < c.SIZE_X
-        parent = towers if inside else world
-        centre = (b.x + b.width / 2, b.y + b.depth / 2, b.height / 2)
-        node = box(base.loader, parent, (b.width, b.depth, b.height), centre,
-                   (1, 1, 1), glow=True)
-        node.setTexture(textures[i % 5], 2)
-        node.setTexScale(TextureStage.getDefault(), b.width / 45,
-                         max(b.height / 45, .4))
-        box(base.loader, parent, (b.width, b.depth, 1.5),
-            (centre[0], centre[1], b.height), (.30, .22, .55), glow=True)
+                         for a in range(61)], (.20, .55, .80))
+    towers = cityscape.buildings(world)
 
     ambient = AmbientLight("ambient")
     ambient.setColor((.5, .52, .66, 1))
@@ -141,8 +75,8 @@ def build_world(base):
     base.render.setLight(node)
 
     fog = Fog("haze")
-    fog.setColor(*SKY)
-    fog.setExpDensity(.0002)
+    fog.setColor(.10, .065, .20)
+    fog.setExpDensity(.00018)
     base.render.setFog(fog)
     return towers
 
