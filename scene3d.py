@@ -219,3 +219,27 @@ def make_defences(base, placement, mast):
         size = (34, 34, 4) if name == "Radar" else (16, 16, 12)
         box(base.loader, root, size, (x, y, mast), colour, glow=True)
     return root
+
+
+def make_flag(base, parent, position, colour):
+    """A pole with a banner, marking the start or the goal."""
+    x, y = position[0], position[1]
+    box(base.loader, parent, (4, 4, 70), (x, y, 35), (.85, .88, 1), glow=True)
+    box(base.loader, parent, (30, 3, 20), (x + 16, y, 60), colour, glow=True)
+
+
+def thick_line(base, points, colour, width=5):
+    """A route built from bars, so every graphics driver shows it thick."""
+    root = base.render.attachNewNode("route")
+    for a, b in zip(points, points[1:]):
+        length = math.dist(a, b)
+        bar = base.loader.loadModel("models/box")
+        bar.reparentTo(root)
+        bar.setTextureOff(1)
+        bar.setScale(width, length, 2)
+        bar.setPos(*a)
+        bar.lookAt(*b)
+    root.setColor(*colour, 1)
+    root.setLightOff(1)
+    root.flattenStrong()
+    return root

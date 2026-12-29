@@ -1,4 +1,5 @@
 """Puts placement, routing and the simulation together."""
+import math
 from functools import lru_cache
 
 import numpy as np
@@ -21,6 +22,21 @@ def plan():
     grid = Grid(buildings, turrets)
     routes = {m: search(grid, START, GOAL, m) for m in METHODS}
     return buildings, placement, grid, routes
+
+
+@lru_cache(maxsize=1)
+def route_facts():
+    """(method, places checked, % of the route within a gun's reach)."""
+    _, _, grid, routes = plan()
+    facts = []
+    for method in METHODS:
+        path, _, checked = routes[method]
+        steps = [(math.dist(a, b), grid.exposure[b])
+                 for a, b in zip(path, path[1:])]
+        under = sum(length for length, seen in steps if seen)
+        facts.append((method, checked,
+                      round(100 * under / sum(s[0] for s in steps))))
+    return facts
 
 
 class RoutedDrone(Drone3D):
