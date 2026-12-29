@@ -228,18 +228,28 @@ def make_flag(base, parent, position, colour):
     box(base.loader, parent, (30, 3, 20), (x + 16, y, 60), colour, glow=True)
 
 
-def thick_line(base, points, colour, width=5):
-    """A route built from bars, so every graphics driver shows it thick."""
+def route_line(base, points, exposed, width=7):
+    """The route as bars: red where a gun can reach it, green where not."""
     root = base.render.attachNewNode("route")
-    for a, b in zip(points, points[1:]):
-        length = math.dist(a, b)
+    for a, b, seen in zip(points, points[1:], exposed):
         bar = base.loader.loadModel("models/box")
         bar.reparentTo(root)
         bar.setTextureOff(1)
-        bar.setScale(width, length, 2)
+        bar.setScale(width, math.dist(a, b), 2)
         bar.setPos(*a)
         bar.lookAt(*b)
-    root.setColor(*colour, 1)
+        bar.setColor(*((1, .25, .28) if seen else (.3, 1, .5)), 1)
     root.setLightOff(1)
-    root.flattenStrong()
+    root.setDepthTest(False)          # never hidden behind a block
+    root.setBin("fixed", 1)
     return root
+
+
+def range_ring(parent, centre, radius):
+    """How far one gun site reaches."""
+    ring = polyline(parent, [(centre[0] + radius * math.cos(a / 30 * math.pi),
+                              centre[1] + radius * math.sin(a / 30 * math.pi),
+                              4) for a in range(61)], (.85, .2, .3), 3)
+    ring.setDepthTest(False)
+    ring.setBin("fixed", 0)
+    return ring

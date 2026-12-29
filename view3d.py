@@ -13,7 +13,7 @@ import drama3d
 import hud
 import scene3d
 import thinking3d
-from core import config as c, evasion, firing, mission
+from core import config as c, evasion, firing, mission, showcase
 from core.city import SITE
 from core.csp import MAST
 from core.duel import AceDrone
@@ -21,7 +21,7 @@ from core.entities import PATTERNS, Turret3D
 from core.estimators import RawEstimator
 from core.gru import GRUEstimator
 from core.player import Trigger, aim_along
-from core.search import search
+from core.search import RANGE, search
 from core.simulation import Simulation, default_turrets
 from core.tracks import (BEHAVIOURS, ReplayDrone, TrackClusterer,
                          TrackMonitor)
@@ -38,10 +38,12 @@ audio-library-name null
 (MODE_PATHS, MODE_CITY, MODE_BEHAVE, MODE_EVADE, MODE_DUEL,
  MODE_YOU) = range(6)
 VARIANTS = (PATTERNS, mission.METHODS, tuple(BEHAVIOURS),
-            ("genetic", "weave", "random_search"),
-            ("depth 1", "depth 2", "depth 3"),
+            ("normal", "genetic", "weave", "random_search"),
+            ("normal", "depth 1", "depth 3"),
             PATTERNS)
-FIRST_VARIANT = (0, 2, 0, 0, 1, 0)       # CITY opens on A*, DUEL on depth 2
+FIRST_VARIANT = (0, 2, 0, 0, 0, 0)       # CITY opens on A*
+# EVADE and DUEL open on a normal drone, then switch to the one that wins
+HERO = {MODE_EVADE: 1, MODE_DUEL: 2}
 DEFAULT_ON = ("Kalman", "GRU", "RL trigger")
 YOU_ON = ("Kalman",)                     # one rival, to keep it a fair race
 PLAYER = hud.PLAYER
@@ -63,6 +65,8 @@ class View(ShowBase):
         self.focus_name = "Kalman"
         _, _, self.grid, _ = mission.plan()
         self.route_facts = mission.route_facts()
+        self.times_hit = showcase.times_hit()
+        self.trips, self.banner = {}, None     # escapes seen on screen
         self.variant = list(FIRST_VARIANT)
         self.mode, self.menu = MODE_PATHS, True
         self.noise, self.paused, self.help = 15, False, False
@@ -121,11 +125,11 @@ class View(ShowBase):
         sim.auto_reset = False
         if self.mode == MODE_BEHAVE:
             sim.drone = ReplayDrone(variant)
-        elif self.mode == MODE_EVADE:
+        elif self.mode == MODE_EVADE and variant != "normal":
             sim.drone = evasion.EvasiveDrone(evasion.load_plan(variant),
                                              variant)
-        elif self.mode == MODE_DUEL:
-            sim.drone = AceDrone(SITE, depth=int(variant[-1]))
+        elif self.mode == MODE_DUEL and variant != "normal":
+            sim.drone = AceDrone(SITE, int(variant[-1]), showcase.LATE)
         return sim, site
 
     def reload(self):
@@ -158,26 +162,34 @@ class View(ShowBase):
             self.turret_nodes[t.name] = node
         if self.mode == MODE_CITY:
             self.towers.show()
+            self.towers.setSz(.3)           # low blocks, so it reads as a map
         else:
             self.towers.hide()                  # open sky around the action
         if self.mode == MODE_CITY:
             # only the route being flown, so the city stays readable
             method = VARIANTS[MODE_CITY][self.variant[MODE_CITY]]
             line = [tuple(mission.point(n)) for n in self.routes[method][0]]
-            self.route_node = scene3d.thick_line(self, line,
-                                                 ROUTE_COLOUR[method])
+            exposed = [bool(self.grid.exposure[n])
+                       for n in self.routes[method][0][1:]]
+            self.route_node = scene3d.route_line(self, line, exposed)
             self.route_node.hide()      # appears when the search is done
             order = []
             search(self.grid, mission.START, mission.GOAL, method, order)
             self.intro = {"order": order, "shown": 0, "age": 0.0}
             self.search_node = self.render.attachNewNode("search")
             self.defences = scene3d.make_defences(self, self.placement, MAST)
+            for name, place in self.placement.items():
+                if name != "Radar":
+                    scene3d.range_ring(self.defences, place, RANGE)
             for node, colour in ((mission.START, (.35, 1, .5)),
                                  (mission.GOAL, (1, .3, .35))):
                 scene3d.make_flag(self, self.defences, mission.point(node),
                                   colour)
 
     def start(self, mode):
+        if mode in HERO:
+            self.variant[mode] = 0
+        self.banner = None
         self.mode, self.menu, self.help, self.paused = mode, False, False, False
         self.reload()
 
@@ -328,7 +340,10 @@ class View(ShowBase):
         """One screen frame of game time."""
         rate = self.drama.time_rate()           # slow motion after a hit
         if self.drama.update(dt, dt * rate, self.drone):
-            self.new_flight()
+            self.trip_over(escaped=False)
+        if self.banner:
+            left = self.banner[2] - dt
+            self.banner = (*self.banner[:2], left) if left > 0 else None
         self.effects.update(dt * rate)
         if self.intro:
             self.spread_search(dt)
@@ -367,6 +382,24 @@ class View(ShowBase):
             self.search_node.hide()
             self.intro = None
 
+    def trip_over(self, escaped):
+        """A flight ended: note it, and move on from the normal drone."""
+        if self.mode not in HERO or self.menu:
+            self.new_flight()
+            return
+        variant = VARIANTS[self.mode][self.variant[self.mode]]
+        record = self.trips.setdefault(variant, [0, 0])
+        record[0] += escaped
+        record[1] += 1
+        if variant == "normal" and not escaped:
+            self.variant[self.mode] = HERO[self.mode]
+            self.reload()
+            self.banner = ("NOW THE SMART DRONE", True, 2.0)
+        else:
+            self.banner = (("DRONE ESCAPED!", True, 1.5) if escaped else
+                           ("SHOT DOWN", False, 1.5))
+            self.new_flight()
+
     def new_flight(self):
         self.sim.reset_round()
         for t in self.sim.turrets:
@@ -401,7 +434,7 @@ class View(ShowBase):
         if was_hit and self.mode != MODE_BEHAVE:
             self.drama.down(self.sim.drone.position, self.sim.drone.velocity)
         elif self.sim.drone.is_out():
-            self.new_flight()
+            self.trip_over(escaped=True)
         else:
             self.monitor.step(self.sim.readings[-1])
             watched = self.focus()
@@ -418,18 +451,19 @@ class View(ShowBase):
             self.camera.setPos(c.SIZE_X / 2, 300, 1350)
             self.camera.setHpr(0, -90, 0)
         elif self.mode == MODE_DUEL and not self.menu:   # close on the drone
-            self.camera.setPos(x + 420 * math.sin(self.angle),
-                               y - 420 * math.cos(self.angle), z + 230)
+            self.camera.setPos(x + 640 * math.sin(self.angle),
+                               y - 640 * math.cos(self.angle), z + 350)
             self.camera.lookAt(x + 40, y, z)
         else:
             city = self.mode == MODE_CITY and not self.menu
             cx = c.SIZE_X / 2
-            # CITY stands further back so the panels do not cover the route
-            far, high = (1420, 940) if city else (1000, 430)
+            # CITY looks down steeply, like a map
+            far, high = (620, 1500) if city else (1000, 430)
+            if city:
+                cx -= 40
             self.camera.setPos(cx + far * math.sin(self.angle),
                                300 - far * math.cos(self.angle), high)
-            self.camera.lookAt(cx - (140 if city else 0), 300,
-                               80 if city else 20)
+            self.camera.lookAt(cx, 300 if not city else 330, 20)
         self.drama.jolt(self.camera)
 
     def draw_thinking(self):
@@ -442,7 +476,8 @@ class View(ShowBase):
         if self.drama.falling or self.intro:
             return
         if self.mode == MODE_DUEL:
-            self.branch_node = thinking3d.branches(self.render, self.sim.drone)
+            if hasattr(self.sim.drone, "search"):   # not the normal drone
+                self.branch_node = thinking3d.branches(self.render, self.sim.drone)
         elif self.mode in (MODE_PATHS, MODE_BEHAVE, MODE_EVADE):
             watched = self.focus()
             colour = hud.COLOURS[watched.name]
@@ -521,6 +556,11 @@ class View(ShowBase):
         return {"mode": self.mode, "behaviour": behaviour,
                 "variant": VARIANTS[self.mode][self.variant[self.mode]],
                 "variants": VARIANTS[self.mode],
+                "banner": self.banner[:2] if self.banner else None,
+                "record": ([(v, self.times_hit[v],
+                             *self.trips.get(v, (0, 0)))
+                            for v in VARIANTS[self.mode]]
+                           if self.mode in HERO else None),
                 "routes": (self.route_facts
                            if self.mode == MODE_CITY else None),
                 "noise": self.noise, "paused": self.paused,
@@ -557,14 +597,8 @@ class View(ShowBase):
             for name, (x, y) in self.placement.items():
                 if name == "Radar":
                     points.append(((x, y, MAST + 12), "RADAR", (80, 220, 255)))
-                else:
-                    # under the platform for T1, so RADAR stays readable
-                    z = MAST - 50 if name == "T1" else MAST + 30
-                    points.append(((x, y, z), "GUN SITE", (255, 210, 80)))
         else:
-            sim_site = self.base_node.getPos()
-            points = [((sim_site[0], sim_site[1] - 45, sim_site[2]), "GUNS",
-                       (190, 120, 255))]
+            points = []
         if not self.drama.falling:
             x, y, z = self.sim.drone.position
             points.append(((x, y, z + 22), "DRONE", (255, 90, 100)))
